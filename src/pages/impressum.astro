@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Impressum" privat>
+  <header class="page-head wrap"><div class="kopf-schild"><h1>Impressum</h1></div></header>
+  <article class="recht wrap">
+    <h2>Angaben gemäß § 5 DDG</h2>
+    <p>Kevin Grisch<br />Rosa-Luxemburg-Straße 85<br />08058 Zwickau<br />E-Mail: <a href="mailto:hondosonstiges@gmail.com">hondosonstiges@gmail.com</a></p>
+    <h2>Verantwortlich für den Inhalt</h2>
+    <p>Kevin Grisch, Anschrift wie oben.</p>
+    <h2>Rechte</h2>
+    <p>Texte, eigene Bilder und Gestaltung von Kestrel Press sind urheberrechtlich geschützt. Kopieren, Nachbauen und Weiterverwenden, auch in Auszügen, ist ohne schriftliche Erlaubnis nicht gestattet. Text- und Data-Mining und KI-Training mit dieser Seite sind ebenfalls nicht gestattet (Nutzungsvorbehalt nach § 44b UrhG).</p>
+    <p>Namen von Spielen, Filmen und Serien sind Marken ihrer Rechteinhaber. Kestrel Press ist mit keinem Hersteller, Studio oder Sender verbunden.</p>
+    <p>Termine und Filmplakate auf „Demnächst“ stammen von <a href="https://www.themoviedb.org/" rel="noopener noreferrer">TMDB</a>. Diese Seite nutzt die TMDB-API, ist aber nicht von TMDB bestätigt oder zertifiziert.</p>
+    <h2>Links</h2>
+    <p>Für Inhalte externer Seiten sind deren Betreiber verantwortlich.</p>
+  </article>
+</Base>
+
+<style>
+  .recht { max-width: 692px; margin-bottom: clamp(64px, 9vw, 110px); }
+  .recht h2 { font-size: 21px; line-height: 1.19; font-weight: 600; margin: 36px 0 8px; }
+  .recht p, .recht li { font-size: 17px; line-height: 1.47; margin: 0 0 12px; color: var(--ink); }
+</style>

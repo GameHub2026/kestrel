@@ -3,14 +3,17 @@ import Falke from './Falke.astro';
 // Navigation nach Kevins Video vom 28.10.2026: eine schmale Symbolleiste links (schwebendes Glas).
 // Ein einziges dunkles Schild mit Name und Kürzel gleitet zum Symbol unter der Maus; der Text darin rollt
 // beim Wechsel nach oben weg und der neue von unten herein, die Breite wächst mit.
-// Felder: Start, Sammlung (Spiele, Filme, Serien), Demnächst, Archiv; dann Suchen, Hell/Dunkel und
+// Felder: Start, Sammlung (Spiele, Filme, Serien), Guides, Demnächst, Archiv; dann Suchen, Hell/Dunkel und
 // unten „Kevin“ (Wie ich werte). Merkliste und „Ich folge“ nur auf Kevins Geräten (Schlüssel im Browser).
-// Kürzel ⌥1 … ⌥6 (⌘-Ziffern gehören im Browser den Tabs), „/“ öffnet die Suche.
+// Kürzel ⌥1 … ⌥7 (⌘-Ziffern gehören im Browser den Tabs), „/“ öffnet die Suche.
 // Unter 834 px wird die Leiste zur Tab-Leiste unten wie bei iOS, mit Beschriftung unter dem Symbol.
-// Oben links steht das Wort „Kestrel“ in einem kleinen Glasschild; auf der Startseite fliegt es dort hinein.
+// Oben links steht die Wortmarke „Kestrel Press“ in einem kleinen Glasschild; auf der Startseite fliegt sie dort hinein,
+// das Schild blendet dabei erst mit ein (vorher stand oben links ein leeres Schild).
+// Am Handy zeigt die Tab-Leiste Start, Sammlung, Guides, Demnächst; Archiv steht unter „Mehr“ in der Suche.
 const path = Astro.url.pathname;
 const I = {
   start: '<circle cx="12" cy="12" r="8" class="spur" /><path d="M12 4a8 8 0 1 1-7.6 10.47" />',
+  guides: '<path d="M9 4.5 3.5 6.6v13l5.5-2.1 6 2.1 5.5-2.1v-13L15 6.6 9 4.5Z" /><path d="M9 4.5v13M15 6.6v13" />',
   sammlung: '<rect x="4" y="9" width="16" height="11" rx="2.5" /><path d="M6.5 6h11M9 3h6" />',
   demnaechst: '<rect x="3.5" y="5" width="17" height="15.5" rx="3" /><path d="M8 3v4M16 3v4M3.5 10h17" /><path d="M8.5 14h.01M12 14h.01M15.5 14h.01M8.5 17.5h.01M12 17.5h.01" />',
   archiv: '<path d="M3.6 12a8.4 8.4 0 1 0 2.5-6L3.6 8.4" /><path d="M3.6 3.8v4.6h4.6" /><path d="M12 7.6V12l3 1.9" />',
@@ -21,6 +24,7 @@ const I = {
 const felder = [
   { id: 'start', href: '/', text: 'Start', icon: I.start, aktiv: path === '/' },
   { id: 'sammlung', href: '/texte/', text: 'Sammlung', icon: I.sammlung, aktiv: path.startsWith('/texte') },
+  { id: 'guides', href: '/guides/', text: 'Guides', icon: I.guides, aktiv: path.startsWith('/guides') },
   { id: 'demnaechst', href: '/demnaechst/', text: 'Demnächst', icon: I.demnaechst, aktiv: path.startsWith('/demnaechst') },
   { id: 'archiv', href: '/archiv/', text: 'Archiv', icon: I.archiv, aktiv: path.startsWith('/archiv') },
   { id: 'merkliste', href: '/merkliste/', text: 'Merkliste', icon: I.merk, aktiv: path.startsWith('/merkliste'), privat: true, zaehler: 'merk' },
@@ -31,9 +35,9 @@ const sonne = `<svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle
 const mond = `<svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.3 6.3 0 0 0 10.5 10.5Z" /></svg>`;
 ---
 <div id="gn">
-  <a class="gn-wort-schild" href="/" aria-label="Kestrel, Startseite">
+  <a class:list={['gn-wort-schild', { 'gn-wort-schild--start': path === '/' }]} href="/" aria-label="Kestrel Press, Startseite">
     <Falke class="gn-marke" klein />
-    <span id="gn-wort" class:list={[{ 'gn-wort--start': path === '/' }]}>Kestrel</span>
+    <span id="gn-wort" class:list={[{ 'gn-wort--start': path === '/' }]}>Kestrel <span class="press">Press</span></span>
   </a>
 
   <nav class="leiste" aria-label="Hauptnavigation" data-leiste>
@@ -86,6 +90,7 @@ const mond = `<svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="
       <a href="/texte/?medium=film"><span class="punkt" data-medium="film"></span>Filme</a>
       <a href="/texte/?medium=serie"><span class="punkt" data-medium="serie"></span>Serien</a>
       <p class="nur-handy">Mehr</p>
+      <a class="nur-handy" href="/archiv/">Archiv</a>
       <a class="nur-handy" href="/wie-ich-werte/">Wie ich werte</a>
       <a class="nur-handy" href="/merkliste/" data-privat hidden>Merkliste</a>
       <a class="nur-handy" href="/serien/" data-privat hidden>Ich folge</a>
@@ -237,7 +242,10 @@ const mond = `<svg class="mond" viewBox="0 0 24 24" aria-hidden="true"><path d="
   }
   .gn-wort-schild:hover { text-decoration: none; }
   .gn-wort-schild :global(.gn-marke) { width: 20px; height: auto; margin-right: 7px; flex: none; }
-  .gn-wort-schild span { font-size: 17px; font-weight: 600; letter-spacing: -0.02em; line-height: 1; }
+  .gn-wort-schild > span { font-size: 17px; font-weight: 600; letter-spacing: -0.02em; line-height: 1; white-space: nowrap; }
+  .gn-wort-schild .press, :global(.marke-flug .press), :global(.held-marke .press) { font-weight: 400; color: var(--ink-2); }
+  /* Startseite: Schild erst sichtbar, wenn die Wortmarke beim Scrollen ankommt (Skript in index.astro setzt --da) */
+  .gn-wort-schild--start { opacity: var(--da, 0); }
   /* Startseite: das Wort fliegt beim Scrollen aus dem Seitenkopf hierher (siehe index.astro); bis dahin bleibt das Schild leer */
   .gn-wort--start { opacity: 0; }
 

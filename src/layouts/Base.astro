@@ -10,13 +10,13 @@ interface Props {
   description?: string;
   privat?: boolean; // nicht in Suchmaschinen
 }
-const { title, privat = false, description = 'Kevin schreibt über Spiele, Filme und Serien. Eine Skala von 1 bis 10 für alles, alte Wertungen bleiben stehen, Nachträge kommen dazu.' } = Astro.props;
-const fullTitle = title ? `${title} · Kestrel` : 'Kestrel · Spiele, Filme und Serien von Kevin';
+const { title, privat = false, description = 'Spiele, Filme und Serien, ehrlich bewertet auf einer Skala von 1 bis 10. Dazu kostenlose Guides und Karten zum Abhaken.' } = Astro.props;
+const fullTitle = title ? `${title} · Kestrel Press` : 'Kestrel Press · On point.';
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site);
 ---
 <!doctype html>
-<html lang="de">
+<html lang="de" data-schutz="1" data-schutz-hinweis="Inhalte von Kestrel Press sind urheberrechtlich geschützt. Kopieren und Weiterverwenden ist nicht gestattet.">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
@@ -26,6 +26,7 @@ const canonical = new URL(path, Astro.site);
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
     <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Kestrel Press" />
     <meta property="og:locale" content="de_DE" />
     <meta name="theme-color" content="#fafafc" media="(prefers-color-scheme: light)" data-hell />
     <meta name="theme-color" content="#161617" media="(prefers-color-scheme: dark)" data-dunkel />
@@ -34,7 +35,8 @@ const canonical = new URL(path, Astro.site);
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="sitemap" href="/sitemap-index.xml" />
-    {privat && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="robots" content={privat ? 'noindex, nofollow, noai, noimageai' : 'noai, noimageai, noimageindex, noarchive'} />
+    <meta name="tdm-reservation" content="1" />
     <script is:inline>
       // Hell/Dunkel vor dem ersten Zeichnen: gespeicherte Wahl, sonst Systemeinstellung.
       try { var t = localStorage.getItem('kestrel-theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
@@ -49,6 +51,8 @@ const canonical = new URL(path, Astro.site);
     </main>
     <Fuss />
     <Kante />
+    <!-- Kopierschutz, gemeinsamer Baustein aller öffentlichen Seiten (Spiele-Bibliothek: oeffentlich/_bausteine/) -->
+    <script is:inline src="/kopierschutz.js" defer></script>
   </body>
 </html>
 

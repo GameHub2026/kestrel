@@ -1,6 +1,6 @@
 # Bildprompts für die Bildstrecke auf der Startseite
 
-Die Startseite zeigt unter der Überschrift fünf riesige Bildkarten, die beim Scrollen ineinander übergehen. Für jede Karte gibt es hier einen Hauptprompt und eine Alternative.
+Die Startseite zeigt unter der Überschrift sechs riesige Bildkarten, die beim Scrollen ineinander übergehen. Für jede Karte gibt es hier einen Hauptprompt und eine Alternative.
 
 ## So kommen die Bilder auf die Seite
 
@@ -12,6 +12,7 @@ Die Startseite zeigt unter der Überschrift fünf riesige Bildkarten, die beim S
 | Spiele | `spiele.jpg` |
 | Filme | `filme.jpg` |
 | Serien | `serien.jpg` |
+| Guides | `guides.jpg` |
 | Demnächst | `demnaechst.jpg` |
 | Rückblick / Archiv | `archiv.jpg` |
 
@@ -21,7 +22,7 @@ Die Startseite zeigt unter der Überschrift fünf riesige Bildkarten, die beim S
 
 - **Unten links bleibt Ruhe:** Dort steht weiß die Überschrift. Hauptmotiv ins rechte Drittel, unten links dunkle, ruhige Fläche.
 - **Funktioniert auch hochkant:** Am Handy wird das Bild als schmaler Streifen aus der Mitte geschnitten. Das Motiv soll deshalb zwischen Mitte und rechtem Drittel liegen, nicht am Rand.
-- **Dunkel und edel:** Weiße Schrift muss lesbar sein. Tiefe Schatten, ein klares Lichtmotiv, wenig Farbe; die Akzentfarbe passt zur Medienfarbe der Seite (Spiele grün, Filme rot, Serien türkis).
+- **Dunkel und edel:** Weiße Schrift muss lesbar sein. Tiefe Schatten, ein klares Lichtmotiv, wenig Farbe; die Akzentfarbe passt zur Medienfarbe der Seite (Spiele grün, Filme rot, Serien türkis, Guides warmes Bernstein).
 - **Keine echten Marken, Figuren oder Schauspieler:** Die Seite ist öffentlich; erkennbare Figuren aus Spielen und Filmen wären ein Urheberrechtsproblem. Die Bilder erzählen das Thema über Gegenstände, Licht und Räume.
 - **Kein Text im Bild**, keine Logos, keine Wasserzeichen.
 
@@ -83,7 +84,23 @@ A cozy dark living room late at night, a large thin television on the right glow
 Overhead view of a dark sofa cushion with a remote control and a blanket, lit only by a cool teal light from a screen out of frame on the right, soft gradients of light across the fabric texture, minimal, quiet, late-night mood, ultra-detailed textile, 16:9, 3840x2160
 ```
 
-## 4. Demnächst: „Bald auf der Leinwand.“
+## 4. Guides: „Nichts verpassen.“ (`guides.jpg`)
+
+Thema: Karten und Checklisten zum Abhaken. Erzählt über Papier, Stecknadeln und Licht, nicht über ein bestimmtes Spiel. Keine erkennbare Spielkarte, kein lesbarer Ortsname.
+
+**Hauptprompt**
+
+```
+A large folded paper map of a fictional coastal region spread across a dark walnut desk at night, the map has no readable text, only coastlines, roads and small hand-drawn icons, a few brass map pins pushed into it, one pin catches a warm amber spotlight from the upper right, a fine graphite pencil and a small leather notebook with neat tick marks lie on the right side of the map, soft dust in the light beam, the lower left fades into deep velvety black, cinematic, Apple keynote product shot aesthetic, 16:9, 3840x2160
+```
+
+**Alternative**
+
+```
+Macro shot of a single brass map pin standing on a dark paper map, only blurred coastlines and dotted routes visible, no readable text, warm amber rim light from the right, a soft glowing trail of small checked circles leading away into the dark, extremely shallow depth of field, deep black background, minimal premium still life, 16:9, 3840x2160
+```
+
+## 5. Demnächst: „Bald auf der Leinwand.“
 
 **Hauptprompt**
 
@@ -97,7 +114,7 @@ The facade of an old cinema at blue hour, a glowing marquee with warm amber ligh
 A single golden cinema ticket stub lying on a dark wooden surface, lit by a warm amber spotlight from the right, soft shadow, shallow depth of field, a hint of a blurred marquee glow in the background, minimal, premium product photography, no text printed on the ticket, 16:9, 3840x2160
 ```
 
-## 5. Rückblick: „Alles bleibt stehen.“
+## 6. Rückblick: „Alles bleibt stehen.“
 
 **Hauptprompt**
 
@@ -122,6 +139,7 @@ Im hellen Design blendet jede Karte auf ein eigenes helles Bild über und zeigt 
 | Spiele | `spiele-hell.png` |
 | Filme | `filme-hell.png` |
 | Serien | `serien-hell.png` |
+| Guides | `guides-hell.png` |
 | Demnächst | `demnaechst-hell.png` |
 | Rückblick / Archiv | `archiv-hell.png` |
 
@@ -185,7 +203,21 @@ A bright minimal living room on a calm afternoon, a large thin television on the
 Overhead view of a light linen sofa cushion with a white remote control and a soft cream knitted blanket, gentle teal light reflecting from a screen out of frame on the right, soft daylight gradients across the fabric texture, minimal, cozy, high-key, ultra-detailed textile, 16:9, 3840x2160
 ```
 
-## 4. Demnächst hell: `demnaechst-hell.png`
+## 4. Guides hell: `guides-hell.png`
+
+**Hauptprompt**
+
+```
+A large unfolded paper map of a fictional coastal region on a pale oak desk in a bright minimal room, the map has no readable text, only soft coastlines, roads and small hand-drawn icons, a few brass map pins, warm morning sunlight from a window on the right casting soft long shadows, a graphite pencil and a small cream notebook with neat tick marks on the right side, a delicate amber accent in the light, off-white and warm grey tones, the lower left a calm bright paper surface, Apple keynote product shot aesthetic, 16:9, 3840x2160
+```
+
+**Alternative**
+
+```
+Overhead view of a cream notebook with a hand-drawn checklist of small circles, some ticked, next to a folded paper map with blurred coastlines and no readable text, one brass map pin, soft daylight from the right, gentle shadows, light linen surface, airy and calm, high-key, minimal, ultra-detailed paper texture, 16:9, 3840x2160
+```
+
+## 5. Demnächst hell: `demnaechst-hell.png`
 
 **Hauptprompt**
 
@@ -199,7 +231,7 @@ The facade of an elegant old cinema on a bright clear morning, a classic marquee
 A single golden cinema ticket stub lying on a light marble surface, lit by soft warm sunlight from the right, delicate shadow, shallow depth of field, a hint of blurred warm bulb lights in the bright background, minimal, premium product photography, no text printed on the ticket, 16:9, 3840x2160
 ```
 
-## 5. Rückblick hell: `archiv-hell.png`
+## 6. Rückblick hell: `archiv-hell.png`
 
 **Hauptprompt**
 

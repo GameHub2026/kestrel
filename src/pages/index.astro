@@ -5,14 +5,15 @@ import Falke from '../components/Falke.astro';
 import Reel, { type Karte } from '../components/Reel.astro';
 import { alleTexte, url, jahr } from '../lib';
 import termine from '../data/demnaechst.json';
+import { GUIDES } from '../data/guides';
 
 const texte = await alleTexte();
 const [neuester, ...rest] = texte;
 const weitere = rest.slice(0, 6);
 const saetze = [
-  'Kestrel ist meine Sammlung. Alles, was ich spiele und schaue, landet hier mit einer Wertung von 1 bis 10.',
-  'Eine Skala für Spiele, Filme und Serien. Jede Zahl bedeutet immer dasselbe, und alte Wertungen bleiben stehen.',
-  'Sehe ich etwas später anders, kommt ein datierter Nachtrag dazu. So bleibt sichtbar, wie ein Eindruck gewachsen ist.',
+  'Alles, was ich spiele und schaue, bekommt hier eine Zahl.',
+  'Eine 8 ist bei Spielen dieselbe 8 wie bei Filmen und Serien.',
+  'Sehe ich es später anders, kommt ein Nachtrag dazu. Die alte Zahl bleibt stehen.',
 ];
 
 // Je Medium: Anzahl der Texte und durchschnittliche Wertung (auf ganze Zahlen gerundet).
@@ -32,28 +33,31 @@ const m = Object.fromEntries(medien.map((x) => [x.key, x]));
 const heute = new Date().toISOString().slice(0, 10);
 const kommend = (termine.eintraege as { datum: string; typ: string }[]).filter((e) => e.datum >= heute);
 const jahre = new Set(texte.map((t) => jahr(t.data.datum)));
+const texteZahl = (n: number) => (n ? anz(n, 'Text', 'Texte') : 'Erster Text folgt');
 const karten: Karte[] = [
-  { id: 'spiele', medium: 'spiel', eyebrow: 'Spiele', titel: 'Bis zum Abspann.', text: 'Tests und Ersteindrücke zu allem, was ich spiele. Von der ersten Stunde bis zur letzten Trophäe.',
-    fakten: [m.spiel.anzahl ? anz(m.spiel.anzahl, 'Text', 'Texte') : 'Erster Test folgt bald', 'Eine Skala von 1 bis 10'], schnitt: m.spiel.anzahl ? m.spiel.schnitt : undefined, href: '/texte/?medium=spiel', knopf: 'Spiele ansehen', fokus: '74% 55%', fokusHell: '74% 60%' },
-  { id: 'filme', medium: 'film', eyebrow: 'Filme', titel: 'Licht aus. Film ab.', text: 'Kritiken zu Kino und Streaming. Eine Zahl, ein Satz, und für wen es sich lohnt.',
-    fakten: [m.film.anzahl ? anz(m.film.anzahl, 'Text', 'Texte') : 'Erste Kritik folgt bald', 'Kino und Streaming'], schnitt: m.film.anzahl ? m.film.schnitt : undefined, href: '/texte/?medium=film', knopf: 'Filme ansehen', fokus: '48% 50%', fokusHell: '68% 55%' },
-  { id: 'serien', medium: 'serie', eyebrow: 'Serien', titel: 'Nur noch eine Folge.', text: 'Von der ersten Folge bis zum Finale. Was sich lohnt, und was man getrost auslassen kann.',
-    fakten: [m.serie.anzahl ? anz(m.serie.anzahl, 'Text', 'Texte') : 'Erste Kritik folgt bald', 'Ganze Staffeln'], schnitt: m.serie.anzahl ? m.serie.schnitt : undefined, href: '/texte/?medium=serie', knopf: 'Serien ansehen', fokus: '80% 50%', fokusHell: '72% 50%' },
-  { id: 'demnaechst', eyebrow: 'Demnächst', titel: 'Bald auf der Leinwand.', text: 'Kinostarts und neue Staffeln in Deutschland, jeden Tag aktuell.',
+  { id: 'spiele', medium: 'spiel', eyebrow: 'Spiele', titel: 'Bis zum Abspann.', text: 'Von der ersten Stunde bis zur letzten Trophäe.',
+    fakten: [texteZahl(m.spiel.anzahl)], schnitt: m.spiel.anzahl ? m.spiel.schnitt : undefined, href: '/texte/?medium=spiel', knopf: 'Spiele ansehen', fokus: '74% 55%', fokusHell: '74% 60%' },
+  { id: 'filme', medium: 'film', eyebrow: 'Filme', titel: 'Licht aus. Film ab.', text: 'Kino und Streaming. Was taugt der Film, und für wen?',
+    fakten: [texteZahl(m.film.anzahl)], schnitt: m.film.anzahl ? m.film.schnitt : undefined, href: '/texte/?medium=film', knopf: 'Filme ansehen', fokus: '48% 50%', fokusHell: '68% 55%' },
+  { id: 'serien', medium: 'serie', eyebrow: 'Serien', titel: 'Nur noch eine Folge.', text: 'Ganze Staffeln bis zum Finale. Was sich lohnt und was du auslassen kannst.',
+    fakten: [texteZahl(m.serie.anzahl)], schnitt: m.serie.anzahl ? m.serie.schnitt : undefined, href: '/texte/?medium=serie', knopf: 'Serien ansehen', fokus: '80% 50%', fokusHell: '72% 50%' },
+  { id: 'guides', eyebrow: 'Guides', titel: 'Nichts verpassen.', text: 'Karten und Checklisten zum Abhaken. Kostenlos, ohne Konto.',
+    fakten: [anz(GUIDES.length, 'Guide', 'Guides'), GUIDES.map((g) => g.spiel).join(' · ')], href: '/guides/', knopf: 'Guides ansehen', fokus: '70% 50%', fokusHell: '70% 55%' },
+  { id: 'demnaechst', eyebrow: 'Demnächst', titel: 'Bald auf der Leinwand.', text: 'Kinostarts und neue Staffeln in Deutschland. Jeden Tag aktuell.',
     fakten: [anz(kommend.length, 'Termin', 'Termine'), anz(kommend.filter((e) => e.datum === heute).length, 'Start heute', 'Starts heute')], href: '/demnaechst/', knopf: 'Termine ansehen', fokus: '72% 50%', fokusHell: '72% 60%' },
-  { id: 'archiv', eyebrow: 'Rückblick', titel: 'Alles bleibt stehen.', text: 'Das Archiv nach Jahr und Monat. Alte Wertungen werden nie geändert, nur ergänzt.',
+  { id: 'archiv', eyebrow: 'Rückblick', titel: 'Alles bleibt stehen.', text: 'Jeder Text nach Jahr und Monat. Alte Wertungen bleiben, wie sie sind.',
     fakten: [anz(texte.length, 'Text', 'Texte'), anz(jahre.size, 'Jahr', 'Jahre')], href: '/archiv/', knopf: 'Zum Archiv', fokus: '62% 50%', fokusHell: '72% 55%' },
 ];
 ---
 <Base>
   <section class="held wrap" aria-labelledby="held-h">
     <Falke class="falke" />
-    <p class="held-marke"><span id="held-marke">Kestrel</span></p>
-    <h1 id="held-h">Ehrlich bewertet.</h1>
-    <p class="unter">Was ich spiele und schaue. Eine Skala von 1 bis 10, gleich für alle drei Medien.</p>
+    <p class="held-marke"><span id="held-marke">Kestrel <span class="press">Press</span></span></p>
+    <h1 id="held-h">On point.</h1>
+    <p class="unter">Spiele, Filme und Serien, ehrlich bewertet. Dazu Guides zum Abhaken.</p>
     <p class="knoepfe">
-      {neuester && <a class="btn" href={url(neuester)}>Neuesten Text lesen</a>}
-      <a class="mehr" href="/texte/">Zur Sammlung</a>
+      {neuester && <a class="btn" href={url(neuester)}>Neuester Text</a>}
+      <a class="mehr" href="/guides/">Zu den Guides</a>
     </p>
   </section>
 
@@ -96,11 +100,12 @@ const karten: Karte[] = [
     const wort = document.getElementById('held-marke');
     const ziel = document.getElementById('gn-wort');
     const gn = document.getElementById('gn');
-    if (!wort || !ziel || !gn) return;
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { ziel.classList.remove('gn-wort--start'); return; }
+    const schild = ziel?.closest<HTMLElement>('.gn-wort-schild');
+    if (!wort || !ziel || !gn || !schild) return;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { ziel.classList.remove('gn-wort--start'); schild.style.setProperty('--da', '1'); return; }
 
     const flug = document.createElement('div');
-    flug.className = 'marke-flug'; flug.setAttribute('aria-hidden', 'true'); flug.textContent = 'Kestrel';
+    flug.className = 'marke-flug'; flug.setAttribute('aria-hidden', 'true'); flug.innerHTML = wort.innerHTML;
     document.body.append(flug);
     wort.style.visibility = 'hidden';
 
@@ -124,6 +129,8 @@ const karten: Karte[] = [
       const x = start.left + (end.left - start.left) * e;
       const sc = 1 + (end.s - 1) * e;
       flug.style.transform = `translate3d(${x.toFixed(2)}px, ${y.toFixed(2)}px, 0) scale(${sc.toFixed(4)})`;
+      // Glasschild blendet im letzten Drittel des Flugs ein, vorher stand es leer oben links
+      schild.style.setProperty('--da', Math.max(0, (p - 0.66) / 0.34).toFixed(3));
       // Menü oder Suche offen: unterwegs ausblenden, damit nichts über dem Menü schwebt
       const offen = gn.classList.contains('menue-offen') || gn.classList.contains('suche-offen');
       flug.style.opacity = offen && p < 1 ? '0' : '1';
@@ -166,7 +173,7 @@ const karten: Karte[] = [
     transform-origin: 0 0; will-change: transform; transition: opacity 200ms var(--ease);
   }
   h1 { margin: 0; font-size: clamp(48px, 8vw, 96px); line-height: 1.04; font-weight: 600; letter-spacing: -0.015em; }
-  .unter { margin: 14px auto 0; max-width: 24ch; font-size: clamp(21px, 2.6vw, 28px); line-height: 1.14; font-weight: 400; letter-spacing: 0.007em; text-wrap: balance; }
+  .unter { margin: 14px auto 0; max-width: 26ch; font-size: clamp(21px, 2.6vw, 28px); line-height: 1.14; font-weight: 400; letter-spacing: 0.007em; text-wrap: balance; }
   .knoepfe { margin: 30px 0 0; display: flex; justify-content: center; align-items: center; gap: 14px 30px; flex-wrap: wrap; }
   .knoepfe .mehr { font-size: 17px; }
 

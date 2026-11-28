@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="Datenschutz" privat>
+  <header class="page-head wrap"><div class="kopf-schild"><h1>Datenschutz</h1><p>Kurz gesagt: kein Konto, keine Cookies, keine Werbung, keine Besucheranalyse.</p></div></header>
+  <article class="recht wrap">
+    <h2>Verantwortlich</h2>
+    <p>Kevin Grisch<br />Rosa-Luxemburg-Straße 85<br />08058 Zwickau<br />E-Mail: <a href="mailto:hondosonstiges@gmail.com">hondosonstiges@gmail.com</a></p>
+
+    <h2>Was im Browser gespeichert wird</h2>
+    <p>Die Seite merkt sich in deinem Browser (localStorage), ob du das helle oder dunkle Design gewählt hast und welche Ansicht (Liste oder Kacheln) du auf „Demnächst“ nutzt. Diese Angaben verlassen deinen Browser nie. Das Speichern ist für die gewünschte Funktion unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG), deshalb braucht es keine Einwilligung. Löschst du die Browserdaten, ist alles weg.</p>
+
+    <h2>Hosting</h2>
+    <p>Die Seite liegt bei Cloudflare Pages (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). Beim Aufruf verarbeitet Cloudflare technisch notwendige Verbindungsdaten wie deine IP-Adresse, um die Seite auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren, stabilen Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare ist unter dem EU-US Data Privacy Framework zertifiziert. Mehr dazu: <a href="https://www.cloudflare.com/de-de/privacypolicy/" rel="noopener noreferrer">Datenschutzerklärung von Cloudflare</a>.</p>
+
+    <h2>Filmplakate von TMDB</h2>
+    <p>Auf „Demnächst“ lädt dein Browser die Plakate direkt von den Servern von TMDB (image.tmdb.org). Dabei erhält TMDB deine IP-Adresse und die Adresse dieser Seite. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (Anzeige der Termine). Mehr dazu: <a href="https://www.themoviedb.org/privacy-policy" rel="noopener noreferrer">Datenschutz von TMDB</a>.</p>
+
+    <h2>Guides</h2>
+    <p>Die Guides sind eigene Seiten mit eigener Datenschutzerklärung. Auch dort bleibt dein Fortschritt nur in deinem Browser.</p>
+
+    <h2>Links zu anderen Seiten</h2>
+    <p>Links zu Trailern, Nachrichten oder anderen Seiten sind einfache Links. Erst wenn du einen anklickst, verlässt du diese Seite, und dort gilt die Datenschutzerklärung des jeweiligen Anbieters.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner Daten, auf Datenübertragbarkeit und auf Widerspruch (Art. 15 bis 21 DSGVO). Wende dich dafür an die oben genannte Adresse. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+    <p class="stand">Stand: 28.11.2026</p>
+  </article>
+</Base>
+
+<style>
+  .recht { max-width: 692px; margin-bottom: clamp(64px, 9vw, 110px); }
+  .recht h2 { font-size: 21px; line-height: 1.19; font-weight: 600; margin: 36px 0 8px; }
+  .recht p { font-size: 17px; line-height: 1.47; margin: 0 0 12px; color: var(--ink); }
+  .recht .stand { color: var(--ink-2); font-size: 14px; margin-top: 28px; }
+</style>

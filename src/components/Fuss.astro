@@ -7,23 +7,25 @@ import '@fontsource-variable/source-serif-4';
 import '@fontsource-variable/source-serif-4/wght-italic.css';
 import Reiter from './Reiter.astro';
 import { ic } from '../icons';
+import { GUIDES } from '../data/guides';
 const jahr = new Date().getFullYear();
 ---
 <footer class="fuss" aria-labelledby="fuss-marke">
   <div class="fuss-innen wrap">
     <div class="fuss-marke">
-      <a class="fuss-logo" href="/" id="fuss-marke" aria-label="Kestrel, Startseite">
+      <a class="fuss-logo" href="/" id="fuss-marke" aria-label="Kestrel Press, Startseite">
         <svg class="fuss-stern" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 1.5c.9 8.8 3.4 14.2 7.4 16.2 2.4 1.2 6.1 1.9 11.1 2.3-5 .4-8.7 1.1-11.1 2.3-4 2-6.5 7.4-7.4 16.2-.9-8.8-3.4-14.2-7.4-16.2C10.2 21.1 6.5 20.4 1.5 20c5-.4 8.7-1.1 11.1-2.3 4-2 6.5-7.4 7.4-16.2Z"/></svg>
-        <span>kestrel</span>
+        <span>kestrel press</span>
       </a>
-      <p class="fuss-leit">Spiele, Filme und Serien, ehrlich bewertet. Eine Skala für alles, und alte Wertungen bleiben stehen.</p>
+      <p class="fuss-leit">On point. Spiele, Filme und Serien, ehrlich bewertet, dazu Guides zum Abhaken.</p>
       <ul class="fuss-fakten">
-        <li><Fragment set:html={ic('stern')} />Wertung von 1 bis 10</li>
+        <li><Fragment set:html={ic('stern')} />Skala von 1 bis 10</li>
+        <li><Fragment set:html={ic('karte')} />Guides kostenlos</li>
         <li><Fragment set:html={ic('kalender')} />Termine täglich aktuell</li>
-        <li><Fragment set:html={ic('ort')} />Deutschland</li>
       </ul>
       <p class="fuss-symbole">
         <a href="/texte/" aria-label="Sammlung" title="Sammlung"><Fragment set:html={ic('text')} /></a>
+        <a href="/guides/" aria-label="Guides" title="Guides"><Fragment set:html={ic('karte')} /></a>
         <a href="/demnaechst/" aria-label="Demnächst" title="Demnächst"><Fragment set:html={ic('kalender')} /></a>
         <a href="/archiv/" aria-label="Archiv" title="Archiv"><Fragment set:html={ic('rueckblick')} /></a>
         <a href="/wie-ich-werte/" aria-label="Wie ich werte" title="Wie ich werte"><Fragment set:html={ic('waage')} /></a>
@@ -31,12 +33,13 @@ const jahr = new Date().getFullYear();
     </div>
 
     <nav class="fuss-spalte" aria-label="Lesen"><h2>Lesen</h2><a href="/">Neueste</a><a href="/texte/">Sammlung</a><a href="/texte/?textform=test">Tests</a><a href="/texte/?textform=kurzkritik">Kurzkritiken</a></nav>
+    <nav class="fuss-spalte" aria-label="Guides"><h2>Guides</h2><a href="/guides/">Alle Guides</a>{GUIDES.map((g) => <a href={g.href}>{g.titel}</a>)}</nav>
     <nav class="fuss-spalte" aria-label="Termine"><h2>Termine</h2><a href="/demnaechst/">Demnächst</a><a href="/demnaechst/?f=kino">Kinostarts</a><a href="/demnaechst/?f=serie">Serienstarts</a></nav>
     <nav class="fuss-spalte" aria-label="Rückblick"><h2>Rückblick</h2><a href="/archiv/">Archiv</a><a href="/archiv/spiele/">Spiele A–Z</a><a href="/archiv/filme/">Filme A–Z</a><a href="/archiv/serien/">Serien A–Z</a></nav>
 
     <form class="fuss-suche" action="/texte/" method="get" role="search">
       <h2>Suchen</h2>
-      <p>Einen Titel in der Sammlung finden, ob Spiel, Film oder Serie.</p>
+      <p>Spiel, Film oder Serie finden.</p>
       <div class="fuss-feld">
         <label class="visually-hidden" for="fuss-q">Titel suchen</label>
         <input id="fuss-q" name="q" type="search" placeholder="Titel eingeben" autocomplete="off" required />
@@ -44,7 +47,8 @@ const jahr = new Date().getFullYear();
       </div>
     </form>
 
-    <p class="fuss-recht"><a href="/wie-ich-werte/">Wie ich werte</a><span aria-hidden="true">|</span><a href="/archiv/">Archiv</a><span aria-hidden="true">|</span><span>Termine: TMDB</span><span aria-hidden="true">|</span><span>© {jahr} Kestrel</span></p>
+    <p class="fuss-recht"><a href="/wie-ich-werte/">Wie ich werte</a><span aria-hidden="true">|</span><a href="/archiv/">Archiv</a><span aria-hidden="true">|</span><span>Termine: TMDB</span><span aria-hidden="true">|</span><span>© {jahr} Kestrel Press</span><span aria-hidden="true">|</span><a href="/impressum/">Impressum</a><span aria-hidden="true">|</span><a href="/datenschutz/">Datenschutz</a></p>
+    <p class="fuss-rechte">Texte, Bilder und Gestaltung sind urheberrechtlich geschützt. Kopieren und Weiterverwenden, auch in Auszügen, nur mit schriftlicher Erlaubnis. Text- und Data-Mining und KI-Training sind nicht gestattet (Nutzungsvorbehalt nach § 44b UrhG).</p>
   </div>
   <div class="fuss-landschaft" aria-hidden="true">
     <canvas class="fuss-land"></canvas>
@@ -175,7 +179,7 @@ const jahr = new Date().getFullYear();
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E");
   }
   .fuss-innen {
-    display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr 1.7fr; gap: 40px 36px; align-items: start;
+    display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr 1fr 1.6fr; gap: 40px 36px; align-items: start;
     padding-top: clamp(48px, 7vw, 76px); padding-bottom: 28px;
   }
   .fuss a { color: inherit; text-decoration: none; }
@@ -195,6 +199,8 @@ const jahr = new Date().getFullYear();
     letter-spacing: 0.16em; font-size: 0.8rem; line-height: 1.2;
   }
   .fuss h2::after { content: ''; position: absolute; left: 0; bottom: -10px; width: 24px; height: 1px; background: var(--creme); }
+  .fuss-rechte { grid-column: 1 / -1; justify-self: end; max-width: 62ch; margin: -18px 0 0; text-align: right; font-size: 0.78rem; line-height: 1.45; color: color-mix(in srgb, var(--creme) 70%, transparent); }
+  @media (max-width: 980px) { .fuss-rechte { justify-self: start; text-align: left; margin-top: -10px; } }
   .fuss-spalte { display: grid; align-content: start; gap: 9px; padding-top: 6px; }
   .fuss-spalte a { font-size: 0.95rem; color: color-mix(in srgb, var(--creme) 88%, transparent); width: fit-content; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size 260ms cubic-bezier(0.16, 1, 0.3, 1), color 150ms; }
   .fuss-spalte a:hover { color: var(--creme); background-size: 100% 1px; }
@@ -229,6 +235,13 @@ const jahr = new Date().getFullYear();
   @media (max-width: 560px) { .fuss-recht { gap: 6px 18px; } .fuss-recht span[aria-hidden] { display: none; } }
   .fuss :focus-visible { outline: 2px solid var(--creme); outline-offset: 3px; }
 
+  /* Bis 1180 px: Marke und Suche über die ganze Breite, darunter vier Linkspalten (mit Guides waren sechs Spalten zu eng) */
+  @media (max-width: 1180px) {
+    .fuss-innen { grid-template-columns: repeat(4, 1fr); }
+    .fuss-marke { grid-column: 1 / -1; }
+    .fuss-suche { grid-column: 1 / -1; max-width: 420px; }
+    .fuss-recht, .fuss-rechte { justify-self: start; text-align: left; }
+  }
   @media (max-width: 980px) {
     .fuss-innen { grid-template-columns: 1fr 1fr 1fr; }
     .fuss-marke { grid-column: 1 / -1; }

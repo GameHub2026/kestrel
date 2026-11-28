@@ -17,11 +17,11 @@ for (const t of texte) {
 const zaehle = (liste: Text[], medium: string) => liste.filter((t) => t.data.medium === medium).length;
 const plural = { spiel: ['Spiel', 'Spiele'], film: ['Film', 'Filme'], serie: ['Serie', 'Serien'] } as const;
 ---
-<Base title="Archiv" description="Die ganze Sammlung nach Jahr und Monat, als Rückblick: was Kevin wann gespielt und geschaut hat.">
+<Base title="Archiv" description="Alle Kritiken zu Spielen, Filmen und Serien nach Jahr und Monat.">
   <header class="page-head wrap">
     <div class="kopf-schild">
       <h1>Archiv</h1>
-      <p>Nach Jahr und Monat, in der Reihenfolge, in der ich geschrieben habe.</p>
+      <p>Jeder Text nach Jahr und Monat.</p>
       <p class="kopf-fakt mono">{texte.length} {texte.length === 1 ? 'Text' : 'Texte'}{texte.length ? ` · seit ${Math.min(...texte.map((t) => jahr(t.data.datum)))}` : ''}</p>
     </div>
   </header>

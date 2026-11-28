@@ -225,3 +225,16 @@ html.theme-wechsel, html.theme-wechsel *, html.theme-wechsel *::before, html.the
 
 /* Icons: 24er-Raster, eine Linie. Die Seiten setzen Farbe und Füllung ihrer Knöpfe selbst. */
 .ic { width: 17px; height: 17px; flex: none; display: block; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Kopierschutz (Kevin 27.11.2026): Markieren, Ziehen und Langdruck-Menü gesperrt, Eingabefelder frei, Druckbild nur mit Hinweis.
+   Gleiche Regeln wie auf allen öffentlichen Seiten (Spiele-Bibliothek: oeffentlich/_bausteine/schutz.py). */
+html[data-schutz]{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html[data-schutz] input,html[data-schutz] textarea,html[data-schutz] select,html[data-schutz] [contenteditable]{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+html[data-schutz] img,html[data-schutz] svg,html[data-schutz] canvas{-webkit-user-drag:none;user-drag:none}
+.ks-toast{position:fixed;left:50%;bottom:22px;z-index:2147483647;max-width:min(92vw,520px);padding:10px 16px;transform:translate(-50%,12px);opacity:0;pointer-events:none;border-radius:10px;background:rgba(18,18,22,.94);color:#fff;font:600 14px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35);transition:opacity .18s,transform .18s}
+.ks-toast.ks-an{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){.ks-toast{transition:none}
+}
+@media print{html[data-schutz] body>*{display:none!important}
+html[data-schutz] body::before{content:"Inhalte dieser Seite sind urheberrechtlich geschützt. Kopieren und Weiterverwenden ist nicht gestattet.";display:block;padding:40px;font:18px/1.5 Georgia,serif;color:#000}
+}
