@@ -140,6 +140,7 @@ const zwei = (n: number) => String(n).padStart(2, '0');
   }
   .reel-karte[data-art='demnaechst'] { --r-akzent: #ffb340; }
   .reel-karte[data-art='archiv'] { --r-akzent: #a1a1a6; }
+  .reel-karte[data-art='guides'] { --r-akzent: #f0b35a; }
   .reel-karte.hat-hell {
     --r-ink: var(--reel-ink); --r-ink-2: var(--reel-ink-2); --r-ink-3: var(--reel-ink-3);
     --r-boden: var(--reel-boden); --r-knopf: var(--reel-knopf); --r-knopf-ink: var(--reel-knopf-ink);
@@ -150,6 +151,7 @@ const zwei = (n: number) => String(n).padStart(2, '0');
   .hat-hell[data-medium='serie'] { --r-akzent: var(--reel-serie); }
   .hat-hell[data-art='demnaechst'] { --r-akzent: var(--reel-demnaechst); }
   .hat-hell[data-art='archiv'] { --r-akzent: var(--reel-archiv); }
+  .hat-hell[data-art='guides'] { --r-akzent: var(--reel-guides); }
   .reel-punkte, .reel-rast { display: none; }
 
   /* Mit Bewegung: Bühne klebt, die Spur gleitet */
@@ -180,6 +182,7 @@ const zwei = (n: number) => String(n).padStart(2, '0');
   [data-art='filme'] .reel-ersatz { background: radial-gradient(120% 90% at 76% 18%, #a3342b 0%, #43110d 40%, #0b0303 78%); }
   [data-art='serien'] .reel-ersatz { background: radial-gradient(120% 90% at 74% 24%, #1d8a85 0%, #0b3634 40%, #030b0b 78%); }
   [data-art='demnaechst'] .reel-ersatz { background: radial-gradient(120% 90% at 72% 20%, #c08a3e 0%, #4a2f12 40%, #0d0905 78%); }
+  [data-art='guides'] .reel-ersatz { background: radial-gradient(120% 90% at 72% 26%, #b07a2a 0%, #3e2810 40%, #0c0804 78%); }
   [data-art='archiv'] .reel-ersatz { background: radial-gradient(120% 90% at 70% 24%, #6e6e78 0%, #26262b 42%, #08080a 80%); }
 
   /* Lesbarkeit: dunkler Verlauf unten links; Nachbarkarten werden zusätzlich abgedunkelt */
@@ -188,6 +191,14 @@ const zwei = (n: number) => String(n).padStart(2, '0');
     background:
       linear-gradient(to top, rgb(var(--r-boden) / 0.72), rgb(var(--r-boden) / 0.2) 45%, transparent 70%),
       linear-gradient(to right, rgb(var(--r-boden) / 0.45), transparent 60%),
+      rgb(var(--r-boden) / calc(var(--a, 0) * 0.45));
+  }
+
+  /* Guides: die Karte im Bild ist bis in die Ecke unten links gezeichnet, deshalb ein kräftigerer Schleier hinter der Schrift */
+  [data-art='guides'] .reel-dunkel {
+    background:
+      linear-gradient(to top, rgb(var(--r-boden) / 0.9), rgb(var(--r-boden) / 0.45) 45%, transparent 75%),
+      linear-gradient(to right, rgb(var(--r-boden) / 0.7), rgb(var(--r-boden) / 0.2) 50%, transparent 70%),
       rgb(var(--r-boden) / calc(var(--a, 0) * 0.45));
   }
 

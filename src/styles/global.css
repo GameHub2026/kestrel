@@ -47,6 +47,7 @@
   --reel-serie: #0c7c78;
   --reel-demnaechst: #b25000;
   --reel-archiv: #6e6e73;
+  --reel-guides: #8a5200;
 
   --sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Inter Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
   --display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -102,6 +103,7 @@
     --reel-serie: var(--serie);
     --reel-demnaechst: #ffb340;
     --reel-archiv: #a1a1a6;
+    --reel-guides: #f0b35a;
   }
 }
 :root[data-theme='dark'] {
@@ -142,6 +144,7 @@
   --reel-serie: var(--serie);
   --reel-demnaechst: #ffb340;
   --reel-archiv: #a1a1a6;
+  --reel-guides: #f0b35a;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
