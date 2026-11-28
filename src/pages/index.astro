@@ -148,13 +148,19 @@ const karten: Karte[] = [
     p.replaceChildren(...teile.map((w) => { if (/^\s+$/.test(w)) return document.createTextNode(w); const s = document.createElement('span'); s.className = 'wort'; s.textContent = w; return s; }));
     return [...p.querySelectorAll<HTMLElement>('.wort')];
   });
-  let geplant = false;
+  // Leistung: erst alle Positionen lesen, dann Klassen setzen (vorher erzwang jedes Umschalten ein neues Layout
+  // für das nächste Wort). Gerechnet wird nur, solange das Manifest im Bild ist.
+  let geplant = false, sichtbar = true;
+  const an = woerter.map((w) => w.classList.contains('an'));
   const rechne = () => {
     geplant = false;
     const linie = innerHeight * 0.72;
-    for (const w of woerter) w.classList.toggle('an', w.getBoundingClientRect().top < linie);
+    const oben = woerter.map((w) => w.getBoundingClientRect().top);
+    oben.forEach((t, i) => { const soll = t < linie; if (soll !== an[i]) { an[i] = soll; woerter[i].classList.toggle('an', soll); } });
   };
-  addEventListener('scroll', () => { if (!geplant) { geplant = true; requestAnimationFrame(rechne); } }, { passive: true });
+  const manifest = document.querySelector('.manifest');
+  if (manifest && 'IntersectionObserver' in window) new IntersectionObserver(([e]) => { sichtbar = e.isIntersecting; if (sichtbar) rechne(); }, { rootMargin: '20% 0px' }).observe(manifest);
+  addEventListener('scroll', () => { if (sichtbar && !geplant) { geplant = true; requestAnimationFrame(rechne); } }, { passive: true });
   addEventListener('resize', rechne);
   addEventListener('load', rechne);
   rechne();

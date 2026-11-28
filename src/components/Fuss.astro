@@ -155,11 +155,15 @@ const jahr = new Date().getFullYear();
   const fuss = document.querySelector<HTMLElement>('.fuss');
   const land = document.querySelector<HTMLElement>('.fuss-landschaft');
   if (fuss && land) {
-    let geplant = false;
+    // Nur bei Wechsel schreiben: --kante-ton steht am <html> und vererbt sich an die ganze Seite. Jedes Setzen
+    // (auch mit gleichem Wert) löste vorher bei jedem Scrollbild eine Stilberechnung für alle Elemente aus.
+    let geplant = false, alt: string | null = null;
     const ton = () => {
       geplant = false;
       const unten = innerHeight - 40;
       const wert = land.getBoundingClientRect().top < unten ? CREME : fuss.getBoundingClientRect().top < unten ? BLAU : '';
+      if (wert === alt) return;
+      alt = wert;
       if (wert) document.documentElement.style.setProperty('--kante-ton', wert); else document.documentElement.style.removeProperty('--kante-ton');
     };
     addEventListener('scroll', () => { if (!geplant) { geplant = true; requestAnimationFrame(ton); } }, { passive: true });
