@@ -1,119 +1,7 @@
 {
- "von": "2026-11-26",
- "bis": "2027-03-28",
+ "von": "2026-11-27",
+ "bis": "2027-03-29",
  "eintraege": [
-  {
-   "id": "movie-1608012-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Aşk Tesadüfleri Sever 3",
-   "datum": "2026-11-26",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/7yUyo0Z0DMuCDYn7Mrkug40UmuT.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1608012",
-   "info": "movie-1608012"
-  },
-  {
-   "id": "tv-302837-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Die Entführung von Toos van der Valk",
-   "datum": "2026-11-26",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/usQebuQK5xsGuF3RMd6q920dX0H.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/302837",
-   "info": "tv-302837"
-  },
-  {
-   "id": "tv-338930-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Die Notaufnahme",
-   "datum": "2026-11-26",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/oQUJId55qF6YZ3bhPZ12WP1c5m4.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/338930",
-   "info": "tv-338930"
-  },
-  {
-   "id": "tv-326247-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Fool Night",
-   "datum": "2026-11-26",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/mlha1PlRjfjPMtpJN73lGT21V15.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/326247",
-   "info": "tv-326247"
-  },
-  {
-   "id": "movie-1286656-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "I Play Rocky",
-   "datum": "2026-11-26",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/fViZxjUGsR6IQD77FP22PIMfk0R.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1286656",
-   "info": "movie-1286656"
-  },
-  {
-   "id": "movie-1400336-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Meine Frau, unsere Schwiegertochter und ich",
-   "datum": "2026-11-26",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1400336",
-   "info": "movie-1400336"
-  },
-  {
-   "id": "tv-313701-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Paskong Pinoy",
-   "datum": "2026-11-26",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/ftE4IYNyCYeymnIyFcKUFZOQDPI.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/313701",
-   "info": "tv-313701"
-  },
-  {
-   "id": "movie-1538497-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Wie verhext",
-   "datum": "2026-11-26",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1538497",
-   "info": "movie-1538497"
-  },
   {
    "id": "tv-341492-s1",
    "art": "serie",
@@ -224,6 +112,21 @@
    "info": "movie-1209723"
   },
   {
+   "id": "tv-341600-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Salish's 12 Games of Christmas",
+   "datum": "2026-11-28",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/341600",
+   "info": "tv-341600"
+  },
+  {
    "id": "tv-456-s38-2026-11-29",
    "art": "serie",
    "typ": "folge",
@@ -253,22 +156,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/65334",
    "info": "tv-65334"
-  },
-  {
-   "id": "tv-85077-s6-2026-11-29",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "The Chosen",
-   "datum": "2026-11-29",
-   "text": "S6E5",
-   "jahr": "2019",
-   "bild": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "anbieter": [
-    "Netflix",
-    "Amazon Prime Video"
-   ],
-   "link": "https://www.themoviedb.org/tv/85077",
-   "info": "tv-85077"
   },
   {
    "id": "tv-81723-s4-2026-11-29",
@@ -586,22 +473,6 @@
    "info": "tv-3034"
   },
   {
-   "id": "tv-85077-s6-2026-12-06",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "The Chosen",
-   "datum": "2026-12-06",
-   "text": "S6E6",
-   "jahr": "2019",
-   "bild": "https://image.tmdb.org/t/p/w342/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "anbieter": [
-    "Netflix",
-    "Amazon Prime Video"
-   ],
-   "link": "https://www.themoviedb.org/tv/85077",
-   "info": "tv-85077"
-  },
-  {
    "id": "tv-81723-s4-2026-12-06",
    "art": "serie",
    "typ": "folge",
@@ -666,21 +537,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/44006",
    "info": "tv-44006"
-  },
-  {
-   "id": "tv-62650-s12-2026-12-09",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Chicago Med",
-   "datum": "2026-12-09",
-   "text": "S12E8",
-   "jahr": "2015",
-   "bild": "https://image.tmdb.org/t/p/w342/nw8jlrALg0m1PQbxNNLrDNAdxZj.jpg",
-   "anbieter": [
-    "WOW"
-   ],
-   "link": "https://www.themoviedb.org/tv/62650",
-   "info": "tv-62650"
   },
   {
    "id": "tv-58841-s14-2026-12-09",
@@ -782,22 +638,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/456",
    "info": "tv-456"
-  },
-  {
-   "id": "tv-65334-s7-2026-12-13",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
-   "datum": "2026-12-13",
-   "text": "S7E8",
-   "jahr": "2015",
-   "bild": "https://image.tmdb.org/t/p/w342/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
-   "anbieter": [
-    "Netflix",
-    "Disney+"
-   ],
-   "link": "https://www.themoviedb.org/tv/65334",
-   "info": "tv-65334"
   },
   {
    "id": "tv-3034-s57-2026-12-13",
@@ -1005,6 +845,19 @@
    "info": "tv-334919"
   },
   {
+   "id": "movie-1496491-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Comédie Française",
+   "datum": "2026-12-24",
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/tmfj0vwLuFRPeyGXWAYCyZ2zxHQ.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1496491",
+   "info": "movie-1496491"
+  },
+  {
    "id": "tv-224377-s1",
    "art": "serie",
    "typ": "serienstart",
@@ -1120,21 +973,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/44006",
    "info": "tv-44006"
-  },
-  {
-   "id": "tv-62650-s12-2027-01-06",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Chicago Med",
-   "datum": "2027-01-06",
-   "text": "S12E9",
-   "jahr": "2015",
-   "bild": "https://image.tmdb.org/t/p/w342/nw8jlrALg0m1PQbxNNLrDNAdxZj.jpg",
-   "anbieter": [
-    "WOW"
-   ],
-   "link": "https://www.themoviedb.org/tv/62650",
-   "info": "tv-62650"
   },
   {
    "id": "tv-58841-s14-2027-01-06",
@@ -1266,6 +1104,38 @@
    "info": "tv-4614"
   },
   {
+   "id": "tv-44006-s15-2027-01-13",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Chicago Fire",
+   "datum": "2027-01-13",
+   "text": "S15E10",
+   "jahr": "2012",
+   "bild": "https://image.tmdb.org/t/p/w342/c1gvOG6a4UWkP4d6IUomYdwGs4G.jpg",
+   "anbieter": [
+    "WOW"
+   ],
+   "link": "https://www.themoviedb.org/tv/44006",
+   "info": "tv-44006"
+  },
+  {
+   "id": "tv-58841-s14-2027-01-13",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Chicago P.D.",
+   "datum": "2027-01-13",
+   "text": "S14E10",
+   "jahr": "2014",
+   "bild": "https://image.tmdb.org/t/p/w342/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
+   "anbieter": [
+    "Netflix",
+    "WOW",
+    "RTL+"
+   ],
+   "link": "https://www.themoviedb.org/tv/58841",
+   "info": "tv-58841"
+  },
+  {
    "id": "tv-243214-s1",
    "art": "serie",
    "typ": "serienstart",
@@ -1322,6 +1192,19 @@
    ],
    "link": "https://www.themoviedb.org/tv/285887",
    "info": "tv-285887"
+  },
+  {
+   "id": "movie-621304-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Children of Blood and Bone",
+   "datum": "2027-01-21",
+   "text": "Kinostart",
+   "jahr": "2027",
+   "bild": "https://image.tmdb.org/t/p/w342/qxUPu92DF5Bo6jcCDhnMTHFPEEc.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/621304",
+   "info": "movie-621304"
   },
   {
    "id": "movie-1391239-kino",
@@ -1523,6 +1406,19 @@
    "info": "movie-1517333"
   },
   {
+   "id": "movie-1297467-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Der Exorzist: Märtyrer",
+   "datum": "2027-03-11",
+   "text": "Kinostart",
+   "jahr": "2027",
+   "bild": "https://image.tmdb.org/t/p/w342/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1297467",
+   "info": "movie-1297467"
+  },
+  {
    "id": "movie-1476614-kino",
    "art": "film",
    "typ": "kino",
@@ -1560,1529 +1456,22 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/539745",
    "info": "movie-539745"
+  },
+  {
+   "id": "movie-1288438-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Godzilla x Kong: Supernova",
+   "datum": "2027-03-25",
+   "text": "Kinostart",
+   "jahr": "2027",
+   "bild": "https://image.tmdb.org/t/p/w342/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1288438",
+   "info": "movie-1288438"
   }
  ],
  "infos": {
-  "tv-326247": {
-   "titel": "Fool Night",
-   "original": "フールナイト",
-   "leitsatz": null,
-   "handlung": "In einer Zukunft ohne Sonne werden Menschen zu Pflanzen, um Sauerstoff zu produzieren. Während ein junger Mann mit seiner Umwandlung beginnt, deckt er eine Verschwörung auf.",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Sci-Fi & Fantasy",
-    "Mystery"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 12 Folgen"
-    ],
-    [
-     "Mit",
-     "Koki Uchiyama, Minako Kotobuki, Junya Enoki, Aya Endo"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2Qg_AfPF2sM",
-   "link": "https://www.themoviedb.org/tv/326247",
-   "bild": "https://image.tmdb.org/t/p/w500/vTTr4YG3qIUq6E5uahU0fWSWch7.jpg",
-   "news": []
-  },
-  "tv-338930": {
-   "titel": "Die Notaufnahme",
-   "original": "Legevakta",
-   "leitsatz": null,
-   "handlung": "In der größten Notaufnahme Norwegens, mitten in Oslo, zählt nur eines: Wer Hilfe braucht, bekommt diese auch. Doch aufgrund des Personalmangels und enormen Zeitdrucks ist das Team aus Ärzten und Krankenschwestern teils am Ende seiner Grenzen. In diesem chaotischen Umfeld landet die Chirurgin Sofia (Sara Khorami), um ihre Karriere zu retten. Doch obwohl sie über großes Talent verfügt, mangelt es ihr an Geduld. Was sie dort erwartet, ist ein hektischer Alltag mit anspruchsvollen Patienten, Intrigen und Kollegen, die auch außerhalb ihrer Arbeit mit Herausforderungen zu kämpfen haben. Doch trotz der Unordnung und des Widerstands entdeckt Sofia etwas, womit sie nicht gerechnet hat: Wärme, Gemeinschaft und Liebe. Schnell merkt sie, dass sie sich einem Umfeld behaupten muss, in dem nicht nur medizinisches Können zählt, sondern auch Teamgeist und Vertrauen.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 7 Folgen"
-    ],
-    [
-     "Von",
-     "Harald Rosenløw-Eeg, Jan Trygve Røyneland"
-    ],
-    [
-     "Mit",
-     "Sara Khorami, Thorbjørn Harr, Jan Gunnar Røise, Silje Storstein"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=fqZR2dreobc",
-   "link": "https://www.themoviedb.org/tv/338930",
-   "bild": "https://image.tmdb.org/t/p/w500/oFoT6GRACWN9X6fFvtCys0ViDUl.jpg",
-   "news": []
-  },
-  "tv-302837": {
-   "titel": "Die Entführung von Toos van der Valk",
-   "original": "Toos: De van der valk ontvoering",
-   "leitsatz": null,
-   "handlung": "1982. Als die Matriarchin eines niederländischen Hotelimperiums entführt wird, versucht ihre Familie verzweifelt, sie zu befreien.",
-   "genres": [
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Von",
-     "Inti Calfat"
-    ],
-    [
-     "Mit",
-     "Lies Visschedijk, Frank Lammers, Gijs Blom, Victor Löw"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/302837",
-   "bild": "https://image.tmdb.org/t/p/w500/rzCIrLP9Vuxbvn53rTmsQ2g80cY.jpg",
-   "news": []
-  },
-  "tv-224377": {
-   "titel": "Harry Potter",
-   "original": "Harry Potter",
-   "leitsatz": null,
-   "handlung": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 1 Folgen"
-    ],
-    [
-     "Mit",
-     "Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO, HBO Max"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=SJVmeJaS44s",
-   "link": "https://www.themoviedb.org/tv/224377",
-   "bild": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
-   "news": [
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "We Officially Ranked Every Harry Potter Book",
-     "link": "https://collider.com/we-officially-ranked-every-harry-potter-book/",
-     "datum": "2026-11-28T21:38:12.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "Boycotting HBO’s ‘Harry Potter’ Won’t Change J.K. Rowling’s Actions, Historian Says",
-     "link": "https://collider.com/harry-potter-hbo-series-jk-rowling-boycott-melissa-anelli/",
-     "datum": "2026-11-28T12:16:12.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Er hat den besten Harry Potter-Film gedreht: Heute wird er 65 Jahre alt",
-     "link": "https://www.moviepilot.de/news/er-hat-den-besten-harry-potter-film-gedreht-heute-wird-er-65-jahre-alt-1165702",
-     "datum": "2026-11-28T07:00:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "J.K. Rowling’s Foreword Officially Removed From Bestselling Harry Potter Companion Book",
-     "link": "https://collider.com/harry-potter-jk-rowling-foreword-removed-harry-a-history/",
-     "datum": "2026-11-27T13:31:12.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Harry Potter-Star Warwick Davis, der Professor Flitwick spielt, äußert sich dazu, dass er der einzige Schauspieler aus den Filmen ist, der in der HBO-Serie mitwirkt: \"Es ist eine Ehre\"",
-     "link": "https://www.moviepilot.de/news/harry-potter-star-warwick-davis-professor-flitwick-serie-1165699",
-     "datum": "2026-11-27T10:00:00.000Z"
-    }
-   ]
-  },
-  "tv-288672": {
-   "titel": "Pride and Prejudice",
-   "original": "Pride and Prejudice",
-   "leitsatz": null,
-   "handlung": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Von",
-     "Dolly Alderton"
-    ],
-    [
-     "Mit",
-     "Emma Corrin, Jack Lowden, Olivia Colman, Rufus Sewell"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KuRYRhP6kag",
-   "link": "https://www.themoviedb.org/tv/288672",
-   "bild": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-   "news": [
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "’Pride and Prejudice’s 10-Part Spin-Off Is the Perfect Binge Before Its Christmas Special",
-     "link": "https://collider.com/britbox-pride-and-prejudice-replacement-the-other-bennet-sister-christmas-special/",
-     "datum": "2026-11-18T19:41:34.000Z"
-    }
-   ],
-   "sprache": "en"
-  },
-  "tv-313701": {
-   "titel": "Paskong Pinoy",
-   "original": "Paskong Pinoy",
-   "leitsatz": null,
-   "handlung": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 4 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/313701",
-   "bild": "https://image.tmdb.org/t/p/w500/zYUsYASG6gLiSnddKEj2fNRS4R3.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-270596": {
-   "titel": "The Murder of JonBenét Ramsey",
-   "original": "The Murder of JonBenét Ramsey",
-   "leitsatz": null,
-   "handlung": "The series centers on one of the most infamous unsolved murder cases in American history, and the devastating personal and public reckoning that followed the death of JonBenet Ramsey on Christmas night in 1996.",
-   "genres": [
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 8 Folgen"
-    ],
-    [
-     "Von",
-     "Harrison Query, Tommy Wallach"
-    ],
-    [
-     "Mit",
-     "Melissa McCarthy, Clive Owen, Emily Mitchell, Garrett Hedlund"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/270596",
-   "bild": "https://image.tmdb.org/t/p/w500/jhYhx8vR2tFf83D8yb9rwpRlpCb.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘The Murder of JonBenét Ramsey’: Melissa McCarthy  Clive Owen Play Grieving, Overly Scrutinized Parents In Trailer For Netflix Series",
-     "link": "https://deadline.com/2026/11/the-murder-of-jonbenet-ramsey-trailer-netflix-series-1237232085/",
-     "datum": "2026-11-24T15:00:00.000Z"
-    }
-   ],
-   "sprache": "en"
-  },
-  "tv-335251": {
-   "titel": "Sztuka oszustwa",
-   "original": "Sztuka oszustwa",
-   "leitsatz": null,
-   "handlung": "The series tells the extraordinary story of Joanna Segelström, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe’s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 3 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO Max"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/335251",
-   "bild": "https://image.tmdb.org/t/p/w500/q1E5HTPqClJuRcxVHb8tdC0bt50.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-294607": {
-   "titel": "Trinity",
-   "original": "Trinity",
-   "leitsatz": null,
-   "handlung": "A heroic female naval officer becomes involved with the outwardly charismatic Secretary of Defense, only to discover that he may be at the heart of a dangerous conspiracy.",
-   "genres": [
-    "Drama",
-    "War & Politics",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 7 Folgen"
-    ],
-    [
-     "Von",
-     "Jed Mercurio"
-    ],
-    [
-     "Mit",
-     "Gugu Mbatha-Raw, Richard Madden, Marcia Gay Harden, J. D. Pardo"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
-   "link": "https://www.themoviedb.org/tv/294607",
-   "bild": "https://image.tmdb.org/t/p/w500/4V1DsqIwLmEKsgfzQayDF60eRYc.jpg",
-   "news": [
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "Netflix’s ‘Trinity’ Sets December Release Date, Drops Tense New Trailer (TV News Roundup)",
-     "link": "https://variety.com/2026/tv/news/tv-news-roundup-week-of-nov-2-1236937906/",
-     "datum": "2026-11-04T19:22:55.000Z"
-    }
-   ],
-   "sprache": "en"
-  },
-  "tv-274395": {
-   "titel": "The Land",
-   "original": "The Land",
-   "leitsatz": null,
-   "handlung": "The story of two families, in which the high-stakes drama plays out not only on the field but also in the front offices of this NFL franchise, as a loyal fanbase wants a winning season now ... or face big changes if they don't.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 10 Folgen"
-    ],
-    [
-     "Von",
-     "Dan Fogelman"
-    ],
-    [
-     "Mit",
-     "Christopher Meloni, Mandy Moore, Chace Crawford, Sam Corlett"
-    ],
-    [
-     "Sender/Dienst",
-     "Hulu"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_xnU6YVrCpA",
-   "link": "https://www.themoviedb.org/tv/274395",
-   "bild": "https://image.tmdb.org/t/p/w500/klcJ21KUgkDFQBQuECYr2FJYR5z.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-341492": {
-   "titel": "Alan Carr's Great Big Bucket List",
-   "original": "Alan Carr's Great Big Bucket List",
-   "leitsatz": null,
-   "handlung": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
-   "genres": [
-    "Reality"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 4 Folgen"
-    ],
-    [
-     "Mit",
-     "Alan Carr"
-    ],
-    [
-     "Sender/Dienst",
-     "Prime Video"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=WyQ5-rJ-wAY",
-   "link": "https://www.themoviedb.org/tv/341492",
-   "bild": "https://image.tmdb.org/t/p/w500/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-283220": {
-   "titel": "Quiztopia",
-   "original": "国民クイズ",
-   "leitsatz": null,
-   "handlung": "Bei einem Sieg werden Wünsche wahr. Bei einer Niederlage folgt Zwangsarbeit. In einem alternativen Japan bricht Chaos aus, als Rebellen einen Quizshow-Moderator anvisieren.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Mit",
-     "山田孝之, 倉科カナ, 石田莉子, 瀬戸康史"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/283220",
-   "bild": "https://image.tmdb.org/t/p/w500/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-   "news": []
-  },
-  "tv-243214": {
-   "titel": "Criminal",
-   "original": "Criminal",
-   "leitsatz": null,
-   "handlung": "\"Criminal\" beginnt mit der Geschichte zweier Freunde, Leo Patterson (Charlie Hunnam) und Ricky Lawless (Gus Halper)",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 8 Folgen"
-    ],
-    [
-     "Von",
-     "Ed Brubaker"
-    ],
-    [
-     "Mit",
-     "Charlie Hunnam, Emilia Clarke, Adria Arjona, Luke Evans"
-    ],
-    [
-     "Sender/Dienst",
-     "Prime Video"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=46AEtqYlMlc",
-   "link": "https://www.themoviedb.org/tv/243214",
-   "bild": "https://image.tmdb.org/t/p/w500/qsS3xGLmNAlElDNs2B89QABCgMx.jpg",
-   "news": [
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "Adam Driver Says Disney Killing ‘The Hunt for Ben Solo’ Felt ‘Criminal’: ‘Steven Soderbergh Wants to Make a “Star Wars” Movie. What Are We Debating?’",
-     "link": "https://variety.com/2026/film/news/adam-driver-disney-hunt-for-ben-solo-criminal-1236947685/",
-     "datum": "2026-11-14T16:02:04.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Criminal“: Starttermine für die Prime Video-Serie mit Stars aus „Game of Thrones“ und „Sons of Anarchy“ stehen fest",
-     "link": "https://www.serienjunkies.de/news/serien/criminal-starttermine-fuer-die-prime-video-serie-mit-stars-aus-game-of-thrones-und-sons-of-anarchy-stehen-fest-94576311.html",
-     "datum": "2026-11-05T16:10:00.000Z"
-    }
-   ]
-  },
-  "tv-341960": {
-   "titel": "Den forbandede dyrepark",
-   "original": "Den forbandede dyrepark",
-   "leitsatz": null,
-   "handlung": null,
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 2 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO Max"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/341960",
-   "bild": "https://image.tmdb.org/t/p/w500/9ncTYz8H8LaqkClfiXMuNq3vlPe.jpg",
-   "news": []
-  },
-  "tv-285887": {
-   "titel": "Bloodaxe",
-   "original": "Bloodaxe",
-   "leitsatz": null,
-   "handlung": "Follow Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings as they fight for the throne of Norway, the land is torn apart by fierce rivals, shifting loyalties, and bloody betrayals. With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavian countries, and even a powerful English ruler, the stage is set for a thundering, cataclysmic, compelling and utterly magical new Viking Saga.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 8 Folgen"
-    ],
-    [
-     "Von",
-     "Michael Hirst, Horatio Hirst"
-    ],
-    [
-     "Mit",
-     "Xavier Molyneux, Jessica Madsen, Karlis Arnolds Avots, Rod Hallett"
-    ],
-    [
-     "Sender/Dienst",
-     "Prime Video"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=nT8Mdw5nKd0",
-   "link": "https://www.themoviedb.org/tv/285887",
-   "bild": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-300398": {
-   "titel": "Alice",
-   "original": "Alice",
-   "leitsatz": null,
-   "handlung": "From Paris's Belle Époque to New-York and early Hollywood, follow the remarkable journey of a visionary artist who defied conventions and expectations as a filmmaker, entrepreneur, wife, and mother. Her loves, her battles, and her relentless pursuit of recognition unfold against the birth of modern cinema.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Von",
-     "Claire Lemaréchal, Tim Loane"
-    ],
-    [
-     "Mit",
-     "Bérénice Bejo, Thibaut Évrard, Oscar Lesage, Irène Jacob"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO Max"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/300398",
-   "bild": "https://image.tmdb.org/t/p/w500/jNWgYoIGpDMwfjI7k29N6lH4Dxf.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-334919": {
-   "titel": "Call the Midwife: Sisters in Arms",
-   "original": "Call the Midwife: Sisters in Arms",
-   "leitsatz": null,
-   "handlung": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
-   "genres": [
-    "Drama",
-    "War & Politics"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "2 Staffeln, 3 Folgen"
-    ],
-    [
-     "Von",
-     "Heidi Thomas"
-    ],
-    [
-     "Mit",
-     "Julie Hesmondhalgh, Amy Booth-Steel, Helen Schlesinger, Helena Wilson"
-    ],
-    [
-     "Sender/Dienst",
-     "BBC One"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/334919",
-   "bild": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-79744": {
-   "titel": "The Rookie",
-   "original": "The Rookie",
-   "leitsatz": "Er hat es.",
-   "handlung": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "9 Staffeln, 145 Folgen"
-    ],
-    [
-     "Von",
-     "Alexi Hawley"
-    ],
-    [
-     "Mit",
-     "Nathan Fillion, Melissa O'Neil, Eric Winter, Alyssa Diaz"
-    ],
-    [
-     "Sender/Dienst",
-     "ABC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.5 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=8BPlx6eK1vc",
-   "link": "https://www.themoviedb.org/tv/79744",
-   "bild": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "7 Serien wie „The Rookie“, die Ihr als Nächstes sehen müsst",
-     "link": "https://www.serienjunkies.de/news/serien/serien-wie-the-rookie-die-ihr-als-naechstes-sehen-muesst-94601588.html",
-     "datum": "2026-11-21T14:33:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„The Rookie“: Trailer zur neuen Staffel verrät, wie dramatisch es für ein beliebtes Paar weitergeht",
-     "link": "https://www.serienjunkies.de/news/serien/the-rookie-trailer-zur-neuen-staffel-verraet-wie-dramatisch-es-fuer-ein-beliebtes-paar-weitergeht-94599811.html",
-     "datum": "2026-11-20T10:15:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Wann kehren „Grey‘s Anatomy“, „High Potential“, „9-1-1“ und „The Rookie“ mit neuen Staffeln zurück?",
-     "link": "https://www.serienjunkies.de/news/serien/abc-midseason-2027-alle-starttermine-im-ueberblick-94580446.html",
-     "datum": "2026-11-09T07:59:49.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘The Rookie’ Season 9 Confirms a Major Return for Lucy Chen",
-     "link": "https://collider.com/the-rookie-season-9-tamara-collins-dylan-conrique-return/",
-     "datum": "2026-11-04T19:44:11.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Deutscher Starttermin von The Rookie Staffel 9 steht jetzt genau fest",
-     "link": "https://www.moviepilot.de/news/the-rookie-staffel-9-start-deutschland-1165328",
-     "datum": "2026-11-03T11:11:00.000Z"
-    }
-   ]
-  },
-  "tv-22980": {
-   "titel": "Watch What Happens Live with Andy Cohen",
-   "original": "Watch What Happens Live with Andy Cohen",
-   "leitsatz": null,
-   "handlung": "Andy Cohen, Führungskraft beim Sender Bravo, diskutiert mit Prominenten und Reality-TV-Persönlichkeiten über Themen der Popkultur.",
-   "genres": [
-    "Talk",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "24 Staffeln, 3251 Folgen"
-    ],
-    [
-     "Von",
-     "Andy Cohen"
-    ],
-    [
-     "Mit",
-     "Andy Cohen"
-    ],
-    [
-     "Sender/Dienst",
-     "Bravo"
-    ],
-    [
-     "TMDB-Wertung",
-     "4.9 / 10"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/22980",
-   "bild": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
-   "news": []
-  },
-  "tv-387": {
-   "titel": "SpongeBob Schwammkopf",
-   "original": "SpongeBob SquarePants",
-   "leitsatz": null,
-   "handlung": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Familie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "18 Staffeln, 661 Folgen"
-    ],
-    [
-     "Von",
-     "Stephen Hillenburg"
-    ],
-    [
-     "Mit",
-     "Tom Kenny, Bill Fagerbakke, Rodger Bumpass, Clancy Brown"
-    ],
-    [
-     "Sender/Dienst",
-     "Nickelodeon"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.7 / 10"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/387",
-   "bild": "https://image.tmdb.org/t/p/w500/37xMwqkyfREmO94Do4hqmehwo35.jpg",
-   "news": []
-  },
-  "tv-4419": {
-   "titel": "Real Time with Bill Maher",
-   "original": "Real Time with Bill Maher",
-   "leitsatz": null,
-   "handlung": "Jede Woche umgibt sich Bill Maher mit einer Runde von Gästen – darunter Politiker, Schauspieler, Komiker, Musiker und Ähnliche –, um das Weltgeschehen zu erörtern.",
-   "genres": [
-    "Komödie",
-    "Talk"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "25 Staffeln, 750 Folgen"
-    ],
-    [
-     "Mit",
-     "Bill Maher"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.0 / 10"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/4419",
-   "bild": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
-   "news": []
-  },
-  "tv-2734": {
-   "titel": "Law & Order: Special Victims Unit",
-   "original": "Law & Order: Special Victims Unit",
-   "leitsatz": null,
-   "handlung": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Mystery"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "28 Staffeln, 602 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf"
-    ],
-    [
-     "Mit",
-     "Mariska Hargitay, Ice-T, Kelli Giddish, Peter Scanavino"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=O53wYUc_fA4",
-   "link": "https://www.themoviedb.org/tv/2734",
-   "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-   "news": []
-  },
-  "tv-81723": {
-   "titel": "The Gilded Age",
-   "original": "The Gilded Age",
-   "leitsatz": null,
-   "handlung": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "5 Staffeln, 33 Folgen"
-    ],
-    [
-     "Von",
-     "Julian Fellowes"
-    ],
-    [
-     "Mit",
-     "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.7 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
-   "link": "https://www.themoviedb.org/tv/81723",
-   "bild": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Für alle Fans von „Downton Abbey“: „The Gilded Age“ wird für Staffel 5 von HBO verlängert",
-     "link": "https://www.serienjunkies.de/news/serien/fuer-alle-fans-von-downton-abbey-the-gilded-age-wird-fuer-staffel-von-hbo-verlaengert-94599441.html",
-     "datum": "2026-11-20T07:50:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Officially Gets Massive Expansion at HBO",
-     "link": "https://collider.com/the-gilded-age-season-5-renewed-hbo/",
-     "datum": "2026-11-19T19:37:15.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Renewed for Fifth Season Following Ratings Boom",
-     "link": "https://www.indiewire.com/news/breaking-news/gilded-age-renewed-for-fifth-season-hbo-1235229564/",
-     "datum": "2026-11-19T19:00:00.000Z"
-    },
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Is Serving Up Ambition and Shame in Season 4 Return",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-ambition-shame-season-4-analysis-1236751042/",
-     "datum": "2026-11-09T19:12:37.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Season 4 Debuts To Series’ Best Premiere Audience Yet",
-     "link": "https://deadline.com/2026/11/the-gilded-age-season-4-premiere-audience-record-hbo-1237214741/",
-     "datum": "2026-11-05T20:17:08.000Z"
-    }
-   ]
-  },
-  "tv-1416": {
-   "titel": "Grey's Anatomy",
-   "original": "Grey's Anatomy",
-   "leitsatz": "Das Leben, das Sie retten, kann Ihr eigenes sein.",
-   "handlung": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "23 Staffeln, 467 Folgen"
-    ],
-    [
-     "Von",
-     "Shonda Rhimes"
-    ],
-    [
-     "Mit",
-     "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone"
-    ],
-    [
-     "Sender/Dienst",
-     "ABC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=hc0ZFCHbR40",
-   "link": "https://www.themoviedb.org/tv/1416",
-   "bild": "https://image.tmdb.org/t/p/w500/4Cl0JlrdtFFKwrzKoa9zf13U6zM.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
-     "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
-     "datum": "2026-11-12T09:51:24.000Z"
-    }
-   ]
-  },
-  "tv-1877": {
-   "titel": "Phineas und Ferb",
-   "original": "Phineas and Ferb",
-   "leitsatz": null,
-   "handlung": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus. Dummerweise erweist sich ihre große Schwester Candace als reinste Spaßbremse, die nur darauf wartet, die Jungs bei der Mutter verpetzen zu können. Ganz nebenbei ist das Familien-Schnabeltier Perry in Wirklichkeit ein Geheimagent namens \"Agent P.\", der die Welt vor dem skrupellosen Dr. Doofenschmirtz retten muss.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Familie",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 263 Folgen"
-    ],
-    [
-     "Von",
-     "Dan Povenmire, Jeff 'Swampy' Marsh"
-    ],
-    [
-     "Mit",
-     "Vincent Martella, Ashley French, Alyson Stoner, David Errigo Jr."
-    ],
-    [
-     "Sender/Dienst",
-     "Disney XD, Disney Channel"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=th9hxCGH_ms",
-   "link": "https://www.themoviedb.org/tv/1877",
-   "bild": "https://image.tmdb.org/t/p/w500/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
-   "news": []
-  },
-  "tv-456": {
-   "titel": "Die Simpsons",
-   "original": "The Simpsons",
-   "leitsatz": null,
-   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
-   "genres": [
-    "Animation",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "38 Staffeln, 816 Folgen"
-    ],
-    [
-     "Von",
-     "Matt Groening"
-    ],
-    [
-     "Mit",
-     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
-    ],
-    [
-     "Sender/Dienst",
-     "FOX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
-   "link": "https://www.themoviedb.org/tv/456",
-   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
-   "news": []
-  },
-  "tv-549": {
-   "titel": "Law & Order",
-   "original": "Law & Order",
-   "leitsatz": null,
-   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "26 Staffeln, 552 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf"
-    ],
-    [
-     "Mit",
-     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
-   "link": "https://www.themoviedb.org/tv/549",
-   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
-     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
-     "datum": "2026-11-13T13:45:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "NBC Officially Announces New 'Law & Order' Replacement",
-     "link": "https://collider.com/nbc-law-and-order-replacement-great-gatsby-reboot-detective-series/",
-     "datum": "2026-10-30T18:18:47.000Z"
-    }
-   ]
-  },
-  "tv-4614": {
-   "titel": "Navy CIS",
-   "original": "NCIS",
-   "leitsatz": null,
-   "handlung": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden. Das Hauptquartier befindet sich in Washington D.C. und steht unter der Leitung von Special Agent Leroy Jethro Gibbs. Er selbst ist ein Veteran aus dem Irak-Krieg und hat mit moderner Technik wenig zu tun. Aus diesem Grund ermittelt er gemeinsam mit einem Elite-Team, bestehend aus dem Ballistik-Experten Tony DiNozzo, dem Technikspezialisten Tim McGee, der Forensikspezialistin Abby Sciuto sowie dem Gerichtsmediziner Ducky Mallard.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Action & Adventure"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "24 Staffeln, 527 Folgen"
-    ],
-    [
-     "Von",
-     "Don McGill, Donald P. Bellisario"
-    ],
-    [
-     "Mit",
-     "Sean Murray, Michael Weatherly, Wilmer Valderrama, Katrina Law"
-    ],
-    [
-     "Sender/Dienst",
-     "CBS"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.6 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=BhtDgn31XZo",
-   "link": "https://www.themoviedb.org/tv/4614",
-   "bild": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-   "news": [
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "\"Criminal Minds\" in Sat.1 deutlich schwächer als \"Navy CIS\"",
-     "link": "https://www.dwdl.de/zahlenzentrale/108697/criminal_minds_in_sat1_deutlich_schwaecher_als_navy_cis/",
-     "datum": "2026-11-25T08:24:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘NCIS’ Spin-Off Series “Cannot Go Out Like This” Amid Renewal Uncertainty",
-     "link": "https://collider.com/ncis-origins-season-4-renewal-kyle-schmid-season-3-finale/",
-     "datum": "2026-11-24T13:00:12.000Z"
-    },
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "Neue Spin-Offs von \"Navy CIS\" und \"Tulsa King\" ab Dezember",
-     "link": "https://www.dwdl.de/nachrichten/108643/neue_spinoffs_von_navy_cis_und_tulsa_king_ab_dezember/",
-     "datum": "2026-11-20T09:56:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "CBS’s Forgotten ‘NCIS’ Action Series Replacement Doesn’t Have a Single Bad Episode 17 Years Later",
-     "link": "https://collider.com/cbs-ncis-replacement-the-unit-perfect-action-series/",
-     "datum": "2026-11-18T20:29:12.000Z"
-    },
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "\"Navy CIS\" verabschiedet sich mit leicht steigenden Quoten",
-     "link": "https://www.dwdl.de/zahlenzentrale/108606/navy_cis_verabschiedet_sich_mit_leicht_steigenden_quoten/",
-     "datum": "2026-11-18T08:11:00.000Z"
-    }
-   ]
-  },
-  "tv-153312": {
-   "titel": "Tulsa King",
-   "original": "Tulsa King",
-   "leitsatz": "Ursprünglicher Gangster. Neue Stadt.",
-   "handlung": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "4 Staffeln, 39 Folgen"
-    ],
-    [
-     "Von",
-     "Taylor Sheridan"
-    ],
-    [
-     "Mit",
-     "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza"
-    ],
-    [
-     "Sender/Dienst",
-     "Paramount+"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=aaQSScwZPbA",
-   "link": "https://www.themoviedb.org/tv/153312",
-   "bild": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "news": [
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "Neue Spin-Offs von \"Navy CIS\" und \"Tulsa King\" ab Dezember",
-     "link": "https://www.dwdl.de/nachrichten/108643/neue_spinoffs_von_navy_cis_und_tulsa_king_ab_dezember/",
-     "datum": "2026-11-20T09:56:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "Sylvester Stallone Officially Wants a Former Spider-Man To Join Taylor Sheridan’s ‘Tulsa King’",
-     "link": "https://collider.com/taylor-sheridan-tulsa-king-andrew-garfield-casting-hopes-sylvester-stallone/",
-     "datum": "2026-11-12T13:00:12.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Manny Montana Joins ‘Tulsa King’ For Season 5",
-     "link": "https://deadline.com/2026/11/manny-montana-cast-tulsa-king-season-5-1237214711/",
-     "datum": "2026-11-05T21:00:00.000Z"
-    }
-   ]
-  },
-  "tv-3034": {
-   "titel": "Tatort",
-   "original": "Tatort",
-   "leitsatz": null,
-   "handlung": "Unter dem Titel Tatort sind streng genommen Dutzende von Krimiserien vereint. Jede ARD-Anstalt produziert innerhalb der Tatort-Reihe 90 Minuten lange Filme mit eigenen Ermittlern, die in der Regel Mordfälle aufzuklären haben. Auch das Schweizer und das Österreichische Fernsehen schicken eigene Polizisten ins Rennen.",
-   "genres": [
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "57 Staffeln, 1352 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "ORF 1, Das Erste"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=25xwL4s_tQU",
-   "link": "https://www.themoviedb.org/tv/3034",
-   "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-   "news": []
-  },
-  "tv-44006": {
-   "titel": "Chicago Fire",
-   "original": "Chicago Fire",
-   "leitsatz": null,
-   "handlung": "Für die Feuerwehrmänner und Rettungssanitäter der Feuerwache 51 in Chicago sind Stress und Gefahren an der Tagesordnung. Die enorme Verantwortung, der sich die Alltagshelden aussetzen, macht auch vor dem Privatleben nicht halt. Matthew Casey, der Chef von Truck 81, steckt gerade mitten in einer Scheidung und sucht in seinem Job Ablenkung. Nach dem Tod eines Feuerwehrmanns gerät er mit Kelly Severide, dem Anführer von Rescue Squad 3, aneinander. Trotz gelegentlicher Scharmützel ist das Department für die meisten Teammitglieder wie eine Ersatzfamilie, zumal die bisweilen traumatischen Erlebnisse während der Einsätze für eine emotionale Bindung sorgen.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "15 Staffeln, 305 Folgen"
-    ],
-    [
-     "Von",
-     "Derek Haas, Michael Brandt"
-    ],
-    [
-     "Mit",
-     "Taylor Kinney, David Eigenberg, Christian Stolte, Miranda Rae Mayo"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.4 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=IIeSDILTE5M",
-   "link": "https://www.themoviedb.org/tv/44006",
-   "bild": "https://image.tmdb.org/t/p/w500/c1gvOG6a4UWkP4d6IUomYdwGs4G.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Chicago Fire“ feiert 300. Folge: Joe Miñoso verlässt Serie nach 14 Jahren",
-     "link": "https://www.serienjunkies.de/news/serien/chicago-fire-joe-minoso-steigt-in-folge-300-bei-nbc-aus-94575529.html",
-     "datum": "2026-11-05T12:02:00.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Joe Miñoso Talks Cruz’s Exit From ‘Chicago Fire,’ Storylines That Almost Happened  Plans To Direct",
-     "link": "https://deadline.com/2026/11/chicago-fire-joe-minoso-exit-interview-1237213901/",
-     "datum": "2026-11-05T03:02:00.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "How Joe Miñoso Exits ‘Chicago Fire’ As Cruz In Season 15",
-     "link": "https://deadline.com/2026/11/joe-minoso-exit-cruz-chicago-fire-season-15-recap-1237211554/",
-     "datum": "2026-11-05T03:00:00.000Z"
-    }
-   ]
-  },
-  "tv-58841": {
-   "titel": "Chicago P.D.",
-   "original": "Chicago P.D.",
-   "leitsatz": null,
-   "handlung": "Der District 21 des Chicago Police Departments besteht aus zwei unterschiedlichen Abteilungen: Einmal gibt es die Uniformed Cops, die ihren Einsatz auf den Straßen der Stadt haben und sich um Kleinkriminelle kümmern. Die Intelligence Unit hingegen bekämpft Straftaten im großen Stil, sei es Drogenschmuggel oder Morde aller Art.",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "14 Staffeln, 274 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf, Matt Olmstead"
-    ],
-    [
-     "Mit",
-     "Jason Beghe, Marina Squerciati, Patrick John Flueger, Benjamin Levy Aguilar"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.4 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NZcr9IFS9R0",
-   "link": "https://www.themoviedb.org/tv/58841",
-   "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Neue Ära bei „Chicago P.D.“: Nach dem Abschied eines Publikumslieblings übernimmt dieser neue Officer",
-     "link": "https://www.serienjunkies.de/news/serien/neue-aera-bei-chicago-nach-dem-abschied-eines-publikumslieblings-uebernimmt-dieser-neue-officer-94566196.html",
-     "datum": "2026-10-30T11:00:00.000Z"
-    }
-   ]
-  },
-  "tv-45790": {
-   "titel": "JoJo's Bizarre Adventure",
-   "original": "ジョジョの奇妙な冒険",
-   "leitsatz": null,
-   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 202 Folgen"
-    ],
-    [
-     "Mit",
-     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix, TOKYO MX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.6 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
-   "link": "https://www.themoviedb.org/tv/45790",
-   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-   "news": []
-  },
-  "tv-65334": {
-   "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
-   "original": "Miraculous, les aventures de Ladybug et Chat Noir",
-   "leitsatz": null,
-   "handlung": "Marinette und Adrien sind zwei Schüler – fast – wie andere auch. Bei der kleinsten Bedrohung von Paris werden sie zu Ladybug und Cat Noir. Ihre Mission: Die Akumas des mysteriösen Hawk Moth fangen, der die Pariser in Super-Bösewichte verwandelt. Obwohl die beiden Helden ein Team bilden, wissen sie wenig voneinander: Marinette weiß nicht, dass sich hinter Cat Noir Adrien verbirgt, der Junge, in den sie heimlich verliebt ist; und Adrien, dessen Herzen für Ladybug schlägt, ignoriert, dass sich hinter dem Kostüm der Superheldin das nette und zerstreute Mädchen aus seiner Klasse verbirgt",
-   "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Kids"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "7 Staffeln, 181 Folgen"
-    ],
-    [
-     "Von",
-     "Thomas Astruc, Jeremy Zag"
-    ],
-    [
-     "Mit",
-     "Anouck Hautbois, Benjamin Bollen, Marie Nonnenmacher, Thierry Kazazian"
-    ],
-    [
-     "Sender/Dienst",
-     "TF1"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.1 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=xK9KUNoMQCc",
-   "link": "https://www.themoviedb.org/tv/65334",
-   "bild": "https://image.tmdb.org/t/p/w500/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
-   "news": []
-  },
-  "tv-80748": {
-   "titel": "FBI",
-   "original": "FBI",
-   "leitsatz": null,
-   "handlung": "Die Agenten des New Yorker Büro des FBI arbeiten rund um die Uhr daran, die Stadt und ihr Land vor Terror, organisiertem Verbrechen und fremden Spionen zu beschützen. Unter der Leitung von Special Agent in Charge Dana Mosier setzt sich ihr Team aus verschiedenen Spezialisten mit einzigartigen Fähigkeiten zusammen.",
-   "genres": [
-    "Krimi",
-    "Action & Adventure",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "9 Staffeln, 167 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf, Craig Turk"
-    ],
-    [
-     "Mit",
-     "Missy Peregrym, Zeeko Zaki, John Boyd, Jeremy Sisto"
-    ],
-    [
-     "Sender/Dienst",
-     "CBS"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=r-btgaBL6-4",
-   "link": "https://www.themoviedb.org/tv/80748",
-   "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-   "news": []
-  },
-  "tv-85077": {
-   "titel": "The Chosen",
-   "original": "The Chosen",
-   "leitsatz": null,
-   "handlung": "Das Leben des Christus gesehen durch die Augen derer, die ihn kannten.",
-   "genres": [
-    "Action & Adventure",
-    "Familie",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "7 Staffeln, 47 Folgen"
-    ],
-    [
-     "Von",
-     "Dallas Jenkins"
-    ],
-    [
-     "Mit",
-     "Elizabeth Tabish"
-    ],
-    [
-     "Sender/Dienst",
-     "Prime Video, VidAngel"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=D93sE9d-M38",
-   "link": "https://www.themoviedb.org/tv/85077",
-   "bild": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-   "news": [
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "Prime Video’s ‘The Chosen’ Christmas Special Officially Sets December Release Date",
-     "link": "https://collider.com/the-chosen-the-three-kings-release-date-fox-december-2026/",
-     "datum": "2026-11-12T12:00:12.000Z"
-    }
-   ]
-  },
-  "tv-62650": {
-   "titel": "Chicago Med",
-   "original": "Chicago Med",
-   "leitsatz": null,
-   "handlung": "Im täglichen Kampf gegen Krankheit und Tod müssen alle Mitarbeiter des modernsten Krankenhauses der Stadt an einem Strang ziehen. Zusammen stehen sie den medizinisch kompliziertesten Fällen Chicagos gegenüber und meistern moralische Dilemma mit Mut, Entschlossenheit und hochmodernen Behandlungsmethoden.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "12 Staffeln, 229 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf, Matt Olmstead"
-    ],
-    [
-     "Mit",
-     "Steven Weber, Jessy Schram, Luke Mitchell, Sarah Ramos"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.2 / 10"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/62650",
-   "bild": "https://image.tmdb.org/t/p/w500/nw8jlrALg0m1PQbxNNLrDNAdxZj.jpg",
-   "news": []
-  },
-  "tv-30983": {
-   "titel": "Detektiv Conan",
-   "original": "名探偵コナン",
-   "leitsatz": null,
-   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
-   "genres": [
-    "Animation",
-    "Krimi",
-    "Mystery",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 1221 Folgen"
-    ],
-    [
-     "Mit",
-     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
-    ],
-    [
-     "Sender/Dienst",
-     "YTV"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
-   "link": "https://www.themoviedb.org/tv/30983",
-   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
-   "news": []
-  },
   "movie-969681": {
    "titel": "Spider-Man: Brand New Day",
    "original": "Spider-Man: Brand New Day",
@@ -3284,80 +1673,11 @@
     }
    ]
   },
-  "movie-1538497": {
-   "titel": "Wie verhext",
-   "original": "Hexed",
-   "leitsatz": "Wir warten schon auf dich.",
-   "handlung": "Die impulsive, unkonventionelle Teenagerin Billie entdeckt geheime magische Kräfte. Als sie diese versehentlich freisetzt, wird sie aus ihrem beschaulichen Vorstadtleben in ein spektakuläres Abenteuer katapultiert, das sie in das riesige Reich Hex führt. Billie schließt sich widerwillig mit ihrer vorsichtigen Mutter Alice zusammen und gemeinsam decken sie Familiengeheimnisse auf, die die Welt der Hexen für immer verändern könnten.",
-   "genres": [
-    "Animation",
-    "Fantasy",
-    "Familie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 43 Min"
-    ],
-    [
-     "Regie",
-     "Jason Hand, ฝน วีระสุนทร"
-    ],
-    [
-     "Mit",
-     "Hailee Steinfeld, Rashida Jones, Jodie Foster, Walton Goggins"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=3v0Ey26TOJs",
-   "link": "https://www.themoviedb.org/movie/1538497",
-   "bild": "https://image.tmdb.org/t/p/w500/lMYJ4ogEBiB6pTxi5sm73kBsxiE.jpg",
-   "news": [
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "How Disney’s ‘Hexed’ Reinvents the Witch Through Animation",
-     "link": "https://www.indiewire.com/features/animation/hexed-writers-directors-disney-animated-movie-1235230741/",
-     "datum": "2026-11-26T19:00:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Wie verhext“: Disneys neue Prinzessin mit Springerstiefeln und schwarzem Humor",
-     "link": "https://www.serienjunkies.de/news/storys/wie-verhext-disneys-neue-prinzessin-mit-springerstiefeln-und-schwarzem-humor-zr-94609882.html",
-     "datum": "2026-11-26T15:07:00.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "All The Songs In Disney’s ‘Hexed’: Queen, Dua Lipa  More",
-     "link": "https://deadline.com/2026/11/hexed-soundtrack-songs-queen-dua-lipa-hailee-steinfeld-1237233514/",
-     "datum": "2026-11-25T23:00:00.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Neues Fantasy-Abenteuer Wie verhext im Kino: Lohnt sich Disneys Harry Potter?",
-     "link": "https://www.moviepilot.de/news/fantasy-abenteuer-wie-verhext-kino-film-check-1165633",
-     "datum": "2026-11-24T17:00:00.000Z"
-    },
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "Thanksgiving Box Office: ‘Focker In-Law’ and Disney’s ‘Hexed’ Vie for No. 2 Behind ‘Sunrise on the Reaping’",
-     "link": "https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/",
-     "datum": "2026-11-24T14:51:18.000Z"
-    }
-   ]
-  },
   "movie-1195803": {
    "titel": "Wicker",
    "original": "Wicker",
    "leitsatz": null,
-   "handlung": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
+   "handlung": "When the ostracized Fisherwoman commissions a wicker husband from the local Basketmaker, her unexpected romance with the creation sparks jealousy and threatens the village's social order.",
    "genres": [
     "Liebesfilm",
     "Fantasy",
@@ -3370,7 +1690,7 @@
     ],
     [
      "Regie",
-     "Eleanor Wilson, Alex Huston Fischer"
+     "Alex Huston Fischer, Eleanor Wilson"
     ],
     [
      "Mit",
@@ -3378,7 +1698,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.5 / 10"
+     "7.6 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
@@ -3401,74 +1721,6 @@
     }
    ],
    "sprache": "en"
-  },
-  "movie-1400336": {
-   "titel": "Meine Frau, unsere Schwiegertochter und ich",
-   "original": "Focker In-Law",
-   "leitsatz": "Jede Familie hat ihre Traditionen.",
-   "handlung": "Vor über zwanzig Jahren hielt Greg Focker bei Schwiegervater Jack um Pams Hand an – mit reichlich peinlichen Momenten. Nun will Gregs Sohn Henry seine Freundin Olivia heiraten, eine FBI-Verhandlungsexpertin. Greg ist misstrauisch: Manipuliert sie Henry gezielt? Er nimmt die künftige Schwiegertochter unter die Lupe – mit Methoden, die verdächtig an Jack erinnern. Doch ihm fehlt jedes Geschick, und sein Rettungsversuch sorgt für neue Spannungen in der Familie.",
-   "genres": [
-    "Komödie",
-    "Liebesfilm"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 45 Min"
-    ],
-    [
-     "Regie",
-     "John Hamburg"
-    ],
-    [
-     "Mit",
-     "Ben Stiller, Robert De Niro, Ariana Grande, Skyler Gisondo"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.8 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=M9-jsrH5fW8",
-   "link": "https://www.themoviedb.org/movie/1400336",
-   "bild": "https://image.tmdb.org/t/p/w500/z1EXnsDfGJY8W7VWkKf3Qc7EnrW.jpg",
-   "news": [
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘Hunger Games: Sunrise on the Reaping’ to Dominate Thanksgiving Box Office as ‘Focker In-Law,’ ‘Hexed’ Join Fray",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/hunger-games-sunrise-on-the-reaping-thanksgiving-box-office-1236762317/",
-     "datum": "2026-11-25T01:13:00.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "26 Years After He Wrote ‘Meet the Parents,’ John Hamburg Brings Comedy Back to Theaters with ‘Focker In-Law’",
-     "link": "https://www.indiewire.com/features/interviews/focker-in-law-director-interview-john-hamburg-1235230543/",
-     "datum": "2026-11-24T15:00:00.000Z"
-    },
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "Thanksgiving Box Office: ‘Focker In-Law’ and Disney’s ‘Hexed’ Vie for No. 2 Behind ‘Sunrise on the Reaping’",
-     "link": "https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/",
-     "datum": "2026-11-24T14:51:18.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘Focker In-Law’ Review: An Eager Ariana Grande Isn’t Enough to Save a Comedy Sequel That Can’t Remember What People Liked About This Franchise",
-     "link": "https://www.indiewire.com/criticism/movies/focker-in-law-movie-review-ariana-grande-ben-stiller-1235230046/",
-     "datum": "2026-11-23T17:00:00.000Z"
-    },
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "Ariana Grande Celebrates ‘Focker In-Law,’ ‘How to Rob a Bank’ Hits NYC and This Week’s Best Events",
-     "link": "https://www.hollywoodreporter.com/gallery/focker-in-law-how-to-rob-bank-red-carpet-events-1236750052/",
-     "datum": "2026-11-13T20:58:40.000Z"
-    }
-   ]
   },
   "movie-1170608": {
    "titel": "Dune: Part Three",
@@ -3498,6 +1750,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
    "news": [
     {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "Before ‘Dune: Part Three,’ Timothée Chalamet’s Crime Romance Is Officially Being Removed From Streaming",
+     "link": "https://collider.com/timothee-chalamet-hot-summer-nights-leaving-plex-december-2026/",
+     "datum": "2026-11-29T13:00:12.000Z"
+    },
+    {
      "quelle": "Deadline",
      "art": "film",
      "titel": "Denis Villeneuve \"Deeply Disappointed\" That ‘Avengers: Doomsday’ Will Launch On Same Weekend As ‘Dune: Part Three’",
@@ -3510,74 +1769,6 @@
      "titel": "‘Dune: Part Three’ Stars Set For Very Childish BBC Prank Tonight",
      "link": "https://deadline.com/2026/11/chalamet-dune-part-three-prank-bbc-children-in-need-1237222621/",
      "datum": "2026-11-13T10:44:26.000Z"
-    }
-   ]
-  },
-  "movie-1286656": {
-   "titel": "I Play Rocky",
-   "original": "I Play Rocky",
-   "leitsatz": "Sein Traum. Sein Wille. Sein Weg.",
-   "handlung": "Die Entstehung des Boxerfilms „Rocky“ (1976) ist selbst Stoff für großes Kino: Der damals unbekannte Schauspieler Sylvester Stallone schreibt innerhalb von nur dreieinhalb Tagen ein Drehbuch und ist fest davon überzeugt, für die Hauptrolle bestimmt zu sein. Obwohl ihm immer wieder Steine in den Weg gelegt werden, setzt der später weltbekannte Actionstar alles auf eine Karte und beharrt trotz scheinbar unüberwindbarer Widerstände darauf, selbst als Rocky Balboa vor der Kamera zu stehen. Der Rest ist Filmgeschichte.",
-   "genres": [
-    "Drama",
-    "Historie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 8 Min"
-    ],
-    [
-     "Regie",
-     "Peter Farrelly"
-    ],
-    [
-     "Mit",
-     "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne, Toby Kebbell"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RQlRrtDfsSo",
-   "link": "https://www.themoviedb.org/movie/1286656",
-   "bild": "https://image.tmdb.org/t/p/w500/fViZxjUGsR6IQD77FP22PIMfk0R.jpg",
-   "news": [
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "Strong ‘I Play Rocky,’ ‘How to Rob a Bank’ KO and More: Amazon MGM Distribution Head on 2026 Highs and Lows",
-     "link": "https://www.hollywoodreporter.com/movies/movie-features/amazon-mgm-theatrical-i-play-rocky-rob-a-bank-bond-madden-1236764040/",
-     "datum": "2026-11-28T02:49:07.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Ab heute im Kino: So stark ist das verklärte Stallone-Biopic I Play Rocky wirklich",
-     "link": "https://www.moviepilot.de/news/i-play-rocky-stallone-biopic-kritik-1165385",
-     "datum": "2026-11-26T14:35:00.000Z"
-    },
-    {
-     "quelle": "Spiegel Kultur",
-     "art": "film",
-     "titel": "Sylvester Stallone-Film »I Play Rocky«: Warum einem dieser Boxer ans Herz wächst",
-     "link": "https://www.spiegel.de/kultur/kino/sylvester-stallone-film-i-play-rocky-warum-einem-dieser-boxer-ans-herz-waechst-a-e511b2c0-c7c8-4d8c-a851-4e692b3471d6#ref=rss",
-     "datum": "2026-11-26T14:23:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "I Play Rocky: An iPhone Audition Found Its Stallone | Collider BTS",
-     "link": "https://collider.com/video/i-play-rocky-an-iphone-audition-found-its-stallone-collider-bts/",
-     "datum": "2026-11-21T20:21:25.000Z"
-    },
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "Stephan James on Honoring Carl Weathers’ Legacy and Learning to Box for ‘I Play Rocky’",
-     "link": "https://variety.com/2026/film/features/i-play-rocky-stephan-james-carl-weathers-boxing-training-1236954058/",
-     "datum": "2026-11-21T18:30:00.000Z"
     }
    ]
   },
@@ -3790,7 +1981,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.9 / 10"
+     "8.0 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
@@ -4270,7 +2461,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.5 / 10"
+     "7.4 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=6E28mNqDIQU",
@@ -4617,34 +2808,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
    "news": []
   },
-  "movie-1608012": {
-   "titel": "Aşk Tesadüfleri Sever 3",
-   "original": "Aşk Tesadüfleri Sever 3",
-   "leitsatz": null,
-   "handlung": "Als in den 1960ern ein Junge einem Mädchen ein Kästchen gibt, das er von seiner Mutter hat, beginnt eine Geschichte, die sich über die Jahre auf unterschiedliche Leben erstreckt.",
-   "genres": [
-    "Drama",
-    "Liebesfilm"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 3 Min"
-    ],
-    [
-     "Regie",
-     "Ipek Sorak"
-    ],
-    [
-     "Mit",
-     "Mehmet Günsür, Devrim Özkan, Ülkü Hilal Çiftçi, Ayda Aksel"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/movie/1608012",
-   "bild": "https://image.tmdb.org/t/p/w500/7yUyo0Z0DMuCDYn7Mrkug40UmuT.jpg",
-   "news": []
-  },
   "movie-1404684": {
    "titel": "Nur geträumt",
    "original": "Juste une illusion",
@@ -4839,7 +3002,7 @@
    "titel": "Godzilla x Kong: Supernova",
    "original": "Godzilla x Kong: Supernova",
    "leitsatz": null,
-   "handlung": "Godzilla and Kong return in an all-new adventure as Earth's greatest titans face an unthinkable threat from beyond the stars. When an Apex cosmic predator sets its sights on Earth, only the combined might of monsters and humanity can avert total extinction.",
+   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
    "genres": [
     "Science Fiction",
     "Action",
@@ -5012,13 +3175,6 @@
      "titel": "Steep Height? No Sweat: ‘Everest: The Other Side’s Jim Morrison And Jimmy Chin Rappel Down Side Of West Hollywood Building [Video]",
      "link": "https://deadline.com/2026/10/everest-the-other-side-director-and-star-rappel-down-building-1237210694/",
      "datum": "2026-11-01T00:26:17.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘Everest: The Other Side’ Review: A Grieving Ski Mountaineer Scales the Face of Death in Chai Vasarhelyi and Jimmy Chin’s Climbing Doc",
-     "link": "https://www.indiewire.com/criticism/movies/everest-the-other-side-review-everest-climbing-doc-1235214536/",
-     "datum": "2026-10-30T12:09:00.000Z"
     }
    ],
    "sprache": "en"
@@ -5073,6 +3229,1486 @@
     }
    ],
    "sprache": "en"
+  },
+  "movie-1198746": {
+   "titel": "Above the Below",
+   "original": "Above the Below",
+   "leitsatz": null,
+   "handlung": "Sechzig Meilen über der Erde gerät eine Raumkapsel außer Kontrolle. An Board kämpfen Kapitän Jackson und seine beiden Mitastronauten Brooks und Rhodes verzweifelt darum, den Absturz zu verhindern - doch die Kapsel schlägt in den endlosen Weiten des Ozeans auf.",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 27 Min"
+    ],
+    [
+     "Regie",
+     "Martin Owen, Idris Elba"
+    ],
+    [
+     "Mit",
+     "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=iv15pVtCjK0",
+   "link": "https://www.themoviedb.org/movie/1198746",
+   "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
+   "news": []
+  },
+  "movie-1471224": {
+   "titel": "Murder in the Building",
+   "original": "Le Crime du 3e étage",
+   "leitsatz": null,
+   "handlung": "Ein Ehepaar, ein Romanautor und Professor an der Sorbonne, weltbekannter Experte für Alfred Hitchcock. Ihr eintöniger Tagesablauf wird auf den Kopf gestellt, als sie beginnt, ihren exzentrischen Nachbarn, einen Schauspieler, des Mordes an seiner Frau zu verdächtigen.",
+   "genres": [
+    "Komödie",
+    "Drama",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 46 Min"
+    ],
+    [
+     "Regie",
+     "Rémi Bezançon"
+    ],
+    [
+     "Mit",
+     "Gilles Lellouche, Laetitia Casta, Guillaume Gallienne, Isabel Aimé González Sola"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.5 / 10"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/movie/1471224",
+   "bild": "https://image.tmdb.org/t/p/w500/5FHAlQPHFyJEIN1UOxsADog1KUy.jpg",
+   "news": []
+  },
+  "movie-1466228": {
+   "titel": "The Comeback King",
+   "original": "The Comeback King",
+   "leitsatz": null,
+   "handlung": "A country western star named Aubrey must return to college to earn his long-abandoned degree after a false rumor that he cheated on his girlfriend throws his career into free fall.",
+   "genres": [
+    "Komödie",
+    "Western",
+    "Liebesfilm"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Judd Apatow"
+    ],
+    [
+     "Mit",
+     "Glen Powell, Cristin Milioti, Madelyn Cline, Stavros Halkias"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=dlpxXcC8nPk",
+   "link": "https://www.themoviedb.org/movie/1466228",
+   "bild": "https://image.tmdb.org/t/p/w500/dHMQSBUsIh3epsx9MbFzG6RfsGK.jpg",
+   "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘The Comeback King’ Trailer: Glen Powell Is a Cancelled Country Star in Judd Apatow’s Latest Directing Project",
+     "link": "https://www.indiewire.com/news/trailers/the-comeback-king-trailer-glen-powell-judd-apatow-1235229108/",
+     "datum": "2026-11-18T16:59:23.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "movie-947493": {
+   "titel": "Iron Boy",
+   "original": "Le Corset",
+   "leitsatz": null,
+   "handlung": "Im ländlichen Frankreich versucht der 10-jährige Christophe, auf dem elterlichen Bauernhof den Erwartungen seines strengen und distanzierten Vaters gerecht zu werden. Doch der Junge beginnt, sich ohne Vorwarnung nach vorne zu beugen und zusammenzubrechen – auf dem Traktor, in der Schule, beim Abendessen... Ein Arzt findet die Lösung: Christophe muss ein eisernes Korsett tragen, um aufrecht stehen zu können. Gezwungen, sein Leben abseits des Bauernhofs neu zu gestalten, entdeckt Christophe eine neue Leidenschaft für Musik, lernt eine neue Freundin kennen und lässt sich von ihr zu seinem ersten Streich verleiten. Doch wird all das wirklich das wieder ins Lot bringen, was aus dem Gleichgewicht geraten ist?",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Familie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 30 Min"
+    ],
+    [
+     "Regie",
+     "Louis Clichy"
+    ],
+    [
+     "Mit",
+     "Gary Clichy, Rod Paradot, Dimitri Colas, Aurélie Vassort"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=o8C3_DgvKPw",
+   "link": "https://www.themoviedb.org/movie/947493",
+   "bild": "https://image.tmdb.org/t/p/w500/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
+   "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Iron Boy’ Trailer: Beloved Animated Feature Oscar Contender Throws a Whole Watercolor World Out of Whack",
+     "link": "https://www.indiewire.com/news/trailers/iron-boy-trailer-louis-clichy-animated-feature-oscar-1235226851/",
+     "datum": "2026-11-11T16:00:00.000Z"
+    }
+   ]
+  },
+  "tv-224377": {
+   "titel": "Harry Potter",
+   "original": "Harry Potter",
+   "leitsatz": null,
+   "handlung": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 1 Folgen"
+    ],
+    [
+     "Mit",
+     "Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO, HBO Max"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=SJVmeJaS44s",
+   "link": "https://www.themoviedb.org/tv/224377",
+   "bild": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+   "news": [
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "We Officially Ranked Every Harry Potter Book",
+     "link": "https://collider.com/we-officially-ranked-every-harry-potter-book/",
+     "datum": "2026-11-28T21:38:12.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "Boycotting HBO’s ‘Harry Potter’ Won’t Change J.K. Rowling’s Actions, Historian Says",
+     "link": "https://collider.com/harry-potter-hbo-series-jk-rowling-boycott-melissa-anelli/",
+     "datum": "2026-11-28T12:16:12.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Er hat den besten Harry Potter-Film gedreht: Heute wird er 65 Jahre alt",
+     "link": "https://www.moviepilot.de/news/er-hat-den-besten-harry-potter-film-gedreht-heute-wird-er-65-jahre-alt-1165702",
+     "datum": "2026-11-28T07:00:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "J.K. Rowling’s Foreword Officially Removed From Bestselling Harry Potter Companion Book",
+     "link": "https://collider.com/harry-potter-jk-rowling-foreword-removed-harry-a-history/",
+     "datum": "2026-11-27T13:31:12.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Harry Potter-Star Warwick Davis, der Professor Flitwick spielt, äußert sich dazu, dass er der einzige Schauspieler aus den Filmen ist, der in der HBO-Serie mitwirkt: \"Es ist eine Ehre\"",
+     "link": "https://www.moviepilot.de/news/harry-potter-star-warwick-davis-professor-flitwick-serie-1165699",
+     "datum": "2026-11-27T10:00:00.000Z"
+    }
+   ]
+  },
+  "tv-288672": {
+   "titel": "Pride and Prejudice",
+   "original": "Pride and Prejudice",
+   "leitsatz": null,
+   "handlung": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 6 Folgen"
+    ],
+    [
+     "Von",
+     "Dolly Alderton"
+    ],
+    [
+     "Mit",
+     "Emma Corrin, Jack Lowden, Olivia Colman, Rufus Sewell"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KuRYRhP6kag",
+   "link": "https://www.themoviedb.org/tv/288672",
+   "bild": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "news": [
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "’Pride and Prejudice’s 10-Part Spin-Off Is the Perfect Binge Before Its Christmas Special",
+     "link": "https://collider.com/britbox-pride-and-prejudice-replacement-the-other-bennet-sister-christmas-special/",
+     "datum": "2026-11-18T19:41:34.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "tv-294607": {
+   "titel": "Trinity",
+   "original": "Trinity",
+   "leitsatz": null,
+   "handlung": "A heroic female naval officer becomes involved with the outwardly charismatic Secretary of Defense, only to discover that he may be at the heart of a dangerous conspiracy.",
+   "genres": [
+    "Drama",
+    "War & Politics",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 7 Folgen"
+    ],
+    [
+     "Von",
+     "Jed Mercurio"
+    ],
+    [
+     "Mit",
+     "Gugu Mbatha-Raw, Richard Madden, Marcia Gay Harden, J. D. Pardo"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=oMeVvhr7GZw",
+   "link": "https://www.themoviedb.org/tv/294607",
+   "bild": "https://image.tmdb.org/t/p/w500/4V1DsqIwLmEKsgfzQayDF60eRYc.jpg",
+   "news": [
+    {
+     "quelle": "Variety",
+     "art": "film",
+     "titel": "Netflix’s ‘Trinity’ Sets December Release Date, Drops Tense New Trailer (TV News Roundup)",
+     "link": "https://variety.com/2026/tv/news/tv-news-roundup-week-of-nov-2-1236937906/",
+     "datum": "2026-11-04T19:22:55.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "tv-270596": {
+   "titel": "The Murder of JonBenét Ramsey",
+   "original": "The Murder of JonBenét Ramsey",
+   "leitsatz": null,
+   "handlung": "The series centers on one of the most infamous unsolved murder cases in American history, and the devastating personal and public reckoning that followed the death of JonBenet Ramsey on Christmas night in 1996.",
+   "genres": [
+    "Drama",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Harrison Query, Tommy Wallach"
+    ],
+    [
+     "Mit",
+     "Melissa McCarthy, Clive Owen, Emily Mitchell, Garrett Hedlund"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/270596",
+   "bild": "https://image.tmdb.org/t/p/w500/jhYhx8vR2tFf83D8yb9rwpRlpCb.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘The Murder of JonBenét Ramsey’: Melissa McCarthy  Clive Owen Play Grieving, Overly Scrutinized Parents In Trailer For Netflix Series",
+     "link": "https://deadline.com/2026/11/the-murder-of-jonbenet-ramsey-trailer-netflix-series-1237232085/",
+     "datum": "2026-11-24T15:00:00.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "tv-335251": {
+   "titel": "Sztuka oszustwa",
+   "original": "Sztuka oszustwa",
+   "leitsatz": null,
+   "handlung": "The series tells the extraordinary story of Joanna Segelström, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe’s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 3 Folgen"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO Max"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/335251",
+   "bild": "https://image.tmdb.org/t/p/w500/q1E5HTPqClJuRcxVHb8tdC0bt50.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-341600": {
+   "titel": "Salish's 12 Games of Christmas",
+   "original": "Salish's 12 Games of Christmas",
+   "leitsatz": null,
+   "handlung": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it’s too late?",
+   "genres": [
+    "Reality"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 7 Folgen"
+    ],
+    [
+     "Mit",
+     "Salish Matter, Jordan Matter, Payton Myler, Elliana Walmsley"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=ylYSnvZEH0Y",
+   "link": "https://www.themoviedb.org/tv/341600",
+   "bild": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-283220": {
+   "titel": "Quiztopia",
+   "original": "国民クイズ",
+   "leitsatz": null,
+   "handlung": "Bei einem Sieg werden Wünsche wahr. Bei einer Niederlage folgt Zwangsarbeit. In einem alternativen Japan bricht Chaos aus, als Rebellen einen Quizshow-Moderator anvisieren.",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 6 Folgen"
+    ],
+    [
+     "Mit",
+     "山田孝之, 倉科カナ, 石田莉子, 瀬戸康史"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/283220",
+   "bild": "https://image.tmdb.org/t/p/w500/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+   "news": []
+  },
+  "tv-243214": {
+   "titel": "Criminal",
+   "original": "Criminal",
+   "leitsatz": null,
+   "handlung": "\"Criminal\" beginnt mit der Geschichte zweier Freunde, Leo Patterson (Charlie Hunnam) und Ricky Lawless (Gus Halper)",
+   "genres": [
+    "Krimi",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Ed Brubaker"
+    ],
+    [
+     "Mit",
+     "Charlie Hunnam, Emilia Clarke, Adria Arjona, Luke Evans"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=46AEtqYlMlc",
+   "link": "https://www.themoviedb.org/tv/243214",
+   "bild": "https://image.tmdb.org/t/p/w500/qsS3xGLmNAlElDNs2B89QABCgMx.jpg",
+   "news": [
+    {
+     "quelle": "Variety",
+     "art": "film",
+     "titel": "Adam Driver Says Disney Killing ‘The Hunt for Ben Solo’ Felt ‘Criminal’: ‘Steven Soderbergh Wants to Make a “Star Wars” Movie. What Are We Debating?’",
+     "link": "https://variety.com/2026/film/news/adam-driver-disney-hunt-for-ben-solo-criminal-1236947685/",
+     "datum": "2026-11-14T16:02:04.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "„Criminal“: Starttermine für die Prime Video-Serie mit Stars aus „Game of Thrones“ und „Sons of Anarchy“ stehen fest",
+     "link": "https://www.serienjunkies.de/news/serien/criminal-starttermine-fuer-die-prime-video-serie-mit-stars-aus-game-of-thrones-und-sons-of-anarchy-stehen-fest-94576311.html",
+     "datum": "2026-11-05T16:10:00.000Z"
+    }
+   ]
+  },
+  "tv-274395": {
+   "titel": "The Land",
+   "original": "The Land",
+   "leitsatz": null,
+   "handlung": "The story of two families, in which the high-stakes drama plays out not only on the field but also in the front offices of this NFL franchise, as a loyal fanbase wants a winning season now ... or face big changes if they don't.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 10 Folgen"
+    ],
+    [
+     "Von",
+     "Dan Fogelman"
+    ],
+    [
+     "Mit",
+     "Christopher Meloni, Mandy Moore, Chace Crawford, Sam Corlett"
+    ],
+    [
+     "Sender/Dienst",
+     "Hulu"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_xnU6YVrCpA",
+   "link": "https://www.themoviedb.org/tv/274395",
+   "bild": "https://image.tmdb.org/t/p/w500/klcJ21KUgkDFQBQuECYr2FJYR5z.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-285887": {
+   "titel": "Bloodaxe",
+   "original": "Bloodaxe",
+   "leitsatz": null,
+   "handlung": "Follow Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings as they fight for the throne of Norway, the land is torn apart by fierce rivals, shifting loyalties, and bloody betrayals. With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavian countries, and even a powerful English ruler, the stage is set for a thundering, cataclysmic, compelling and utterly magical new Viking Saga.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Michael Hirst, Horatio Hirst"
+    ],
+    [
+     "Mit",
+     "Xavier Molyneux, Jessica Madsen, Karlis Arnolds Avots, Rod Hallett"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=nT8Mdw5nKd0",
+   "link": "https://www.themoviedb.org/tv/285887",
+   "bild": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-341960": {
+   "titel": "Den forbandede dyrepark",
+   "original": "Den forbandede dyrepark",
+   "leitsatz": null,
+   "handlung": null,
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 2 Folgen"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO Max"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/341960",
+   "bild": "https://image.tmdb.org/t/p/w500/9ncTYz8H8LaqkClfiXMuNq3vlPe.jpg",
+   "news": []
+  },
+  "tv-334919": {
+   "titel": "Call the Midwife: Sisters in Arms",
+   "original": "Call the Midwife: Sisters in Arms",
+   "leitsatz": null,
+   "handlung": "In September 1939, Nonnatus House is the beating heart of the East End community of Poplar. The nurses and nuns dedicate their lives to mothers, babies and the poor. But there is no gas and air, no penicillin, no cure for TB, and no welfare state. Then war is declared — and life gets even harder. While bombs rain from the sky, women give birth underground, families are shattered and whole streets are reduced to ruins. But courage and resilience triumphs as the community unites to survive.",
+   "genres": [
+    "Drama",
+    "War & Politics"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "2 Staffeln, 3 Folgen"
+    ],
+    [
+     "Von",
+     "Heidi Thomas"
+    ],
+    [
+     "Mit",
+     "Julie Hesmondhalgh, Amy Booth-Steel, Helen Schlesinger, Helena Wilson"
+    ],
+    [
+     "Sender/Dienst",
+     "BBC One"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/334919",
+   "bild": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-300398": {
+   "titel": "Alice",
+   "original": "Alice",
+   "leitsatz": null,
+   "handlung": "From Paris's Belle Époque to New-York and early Hollywood, follow the remarkable journey of a visionary artist who defied conventions and expectations as a filmmaker, entrepreneur, wife, and mother. Her loves, her battles, and her relentless pursuit of recognition unfold against the birth of modern cinema.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 6 Folgen"
+    ],
+    [
+     "Von",
+     "Claire Lemaréchal, Tim Loane"
+    ],
+    [
+     "Mit",
+     "Bérénice Bejo, Thibaut Évrard, Oscar Lesage, Irène Jacob"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO Max"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/300398",
+   "bild": "https://image.tmdb.org/t/p/w500/jNWgYoIGpDMwfjI7k29N6lH4Dxf.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-341492": {
+   "titel": "Alan Carr's Great Big Bucket List",
+   "original": "Alan Carr's Great Big Bucket List",
+   "leitsatz": null,
+   "handlung": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+   "genres": [
+    "Reality"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 4 Folgen"
+    ],
+    [
+     "Mit",
+     "Alan Carr"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=WyQ5-rJ-wAY",
+   "link": "https://www.themoviedb.org/tv/341492",
+   "bild": "https://image.tmdb.org/t/p/w500/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-79744": {
+   "titel": "The Rookie",
+   "original": "The Rookie",
+   "leitsatz": "Er hat es.",
+   "handlung": "In einem Alter, in dem sich andere zur Ruhe setzen wollen, tauscht John Nolan das beschauliche Kleinstadtleben gegen einen Neuanfang in Los Angeles ein: Er möchte seinen Lebenstraum verwirklichen und als Polizist arbeiten. Inmitten von Anwärtern in ihren 20ern muss sich Nolan nun als ältester Rookie des LAPD bewähren.",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "9 Staffeln, 145 Folgen"
+    ],
+    [
+     "Von",
+     "Alexi Hawley"
+    ],
+    [
+     "Mit",
+     "Nathan Fillion, Melissa O'Neil, Eric Winter, Alyssa Diaz"
+    ],
+    [
+     "Sender/Dienst",
+     "ABC"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.5 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=8BPlx6eK1vc",
+   "link": "https://www.themoviedb.org/tv/79744",
+   "bild": "https://image.tmdb.org/t/p/w500/70kTz0OmjjZe7zHvIDrq2iKW7PJ.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "7 Serien wie „The Rookie“, die Ihr als Nächstes sehen müsst",
+     "link": "https://www.serienjunkies.de/news/serien/serien-wie-the-rookie-die-ihr-als-naechstes-sehen-muesst-94601588.html",
+     "datum": "2026-11-21T14:33:00.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "„The Rookie“: Trailer zur neuen Staffel verrät, wie dramatisch es für ein beliebtes Paar weitergeht",
+     "link": "https://www.serienjunkies.de/news/serien/the-rookie-trailer-zur-neuen-staffel-verraet-wie-dramatisch-es-fuer-ein-beliebtes-paar-weitergeht-94599811.html",
+     "datum": "2026-11-20T10:15:00.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Wann kehren „Grey‘s Anatomy“, „High Potential“, „9-1-1“ und „The Rookie“ mit neuen Staffeln zurück?",
+     "link": "https://www.serienjunkies.de/news/serien/abc-midseason-2027-alle-starttermine-im-ueberblick-94580446.html",
+     "datum": "2026-11-09T07:59:49.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘The Rookie’ Season 9 Confirms a Major Return for Lucy Chen",
+     "link": "https://collider.com/the-rookie-season-9-tamara-collins-dylan-conrique-return/",
+     "datum": "2026-11-04T19:44:11.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Deutscher Starttermin von The Rookie Staffel 9 steht jetzt genau fest",
+     "link": "https://www.moviepilot.de/news/the-rookie-staffel-9-start-deutschland-1165328",
+     "datum": "2026-11-03T11:11:00.000Z"
+    }
+   ]
+  },
+  "tv-22980": {
+   "titel": "Watch What Happens Live with Andy Cohen",
+   "original": "Watch What Happens Live with Andy Cohen",
+   "leitsatz": null,
+   "handlung": "Andy Cohen, Führungskraft beim Sender Bravo, diskutiert mit Prominenten und Reality-TV-Persönlichkeiten über Themen der Popkultur.",
+   "genres": [
+    "Talk",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "24 Staffeln, 3251 Folgen"
+    ],
+    [
+     "Von",
+     "Andy Cohen"
+    ],
+    [
+     "Mit",
+     "Andy Cohen"
+    ],
+    [
+     "Sender/Dienst",
+     "Bravo"
+    ],
+    [
+     "TMDB-Wertung",
+     "4.9 / 10"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/22980",
+   "bild": "https://image.tmdb.org/t/p/w500/onSD9UXfJwrMXWhq7UY7hGF2S1h.jpg",
+   "news": []
+  },
+  "tv-4419": {
+   "titel": "Real Time with Bill Maher",
+   "original": "Real Time with Bill Maher",
+   "leitsatz": null,
+   "handlung": "Jede Woche umgibt sich Bill Maher mit einer Runde von Gästen – darunter Politiker, Schauspieler, Komiker, Musiker und Ähnliche –, um das Weltgeschehen zu erörtern.",
+   "genres": [
+    "Komödie",
+    "Talk"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "25 Staffeln, 750 Folgen"
+    ],
+    [
+     "Mit",
+     "Bill Maher"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.0 / 10"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/4419",
+   "bild": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
+   "news": []
+  },
+  "tv-387": {
+   "titel": "SpongeBob Schwammkopf",
+   "original": "SpongeBob SquarePants",
+   "leitsatz": null,
+   "handlung": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
+   "genres": [
+    "Animation",
+    "Komödie",
+    "Familie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "18 Staffeln, 661 Folgen"
+    ],
+    [
+     "Von",
+     "Stephen Hillenburg"
+    ],
+    [
+     "Mit",
+     "Tom Kenny, Bill Fagerbakke, Rodger Bumpass, Clancy Brown"
+    ],
+    [
+     "Sender/Dienst",
+     "Nickelodeon"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.7 / 10"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/387",
+   "bild": "https://image.tmdb.org/t/p/w500/37xMwqkyfREmO94Do4hqmehwo35.jpg",
+   "news": []
+  },
+  "tv-1416": {
+   "titel": "Grey's Anatomy",
+   "original": "Grey's Anatomy",
+   "leitsatz": "Das Leben, das Sie retten, kann Ihr eigenes sein.",
+   "handlung": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "23 Staffeln, 467 Folgen"
+    ],
+    [
+     "Von",
+     "Shonda Rhimes"
+    ],
+    [
+     "Mit",
+     "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone"
+    ],
+    [
+     "Sender/Dienst",
+     "ABC"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=hc0ZFCHbR40",
+   "link": "https://www.themoviedb.org/tv/1416",
+   "bild": "https://image.tmdb.org/t/p/w500/4Cl0JlrdtFFKwrzKoa9zf13U6zM.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
+     "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
+     "datum": "2026-11-12T09:51:24.000Z"
+    }
+   ]
+  },
+  "tv-81723": {
+   "titel": "The Gilded Age",
+   "original": "The Gilded Age",
+   "leitsatz": null,
+   "handlung": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "5 Staffeln, 33 Folgen"
+    ],
+    [
+     "Von",
+     "Julian Fellowes"
+    ],
+    [
+     "Mit",
+     "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.7 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
+   "link": "https://www.themoviedb.org/tv/81723",
+   "bild": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Für alle Fans von „Downton Abbey“: „The Gilded Age“ wird für Staffel 5 von HBO verlängert",
+     "link": "https://www.serienjunkies.de/news/serien/fuer-alle-fans-von-downton-abbey-the-gilded-age-wird-fuer-staffel-von-hbo-verlaengert-94599441.html",
+     "datum": "2026-11-20T07:50:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Officially Gets Massive Expansion at HBO",
+     "link": "https://collider.com/the-gilded-age-season-5-renewed-hbo/",
+     "datum": "2026-11-19T19:37:15.000Z"
+    },
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Renewed for Fifth Season Following Ratings Boom",
+     "link": "https://www.indiewire.com/news/breaking-news/gilded-age-renewed-for-fifth-season-hbo-1235229564/",
+     "datum": "2026-11-19T19:00:00.000Z"
+    },
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Is Serving Up Ambition and Shame in Season 4 Return",
+     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-ambition-shame-season-4-analysis-1236751042/",
+     "datum": "2026-11-09T19:12:37.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Season 4 Debuts To Series’ Best Premiere Audience Yet",
+     "link": "https://deadline.com/2026/11/the-gilded-age-season-4-premiere-audience-record-hbo-1237214741/",
+     "datum": "2026-11-05T20:17:08.000Z"
+    }
+   ]
+  },
+  "tv-2734": {
+   "titel": "Law & Order: Special Victims Unit",
+   "original": "Law & Order: Special Victims Unit",
+   "leitsatz": null,
+   "handlung": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Mystery"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "28 Staffeln, 602 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf"
+    ],
+    [
+     "Mit",
+     "Mariska Hargitay, Ice-T, Kelli Giddish, Peter Scanavino"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=O53wYUc_fA4",
+   "link": "https://www.themoviedb.org/tv/2734",
+   "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+   "news": []
+  },
+  "tv-1877": {
+   "titel": "Phineas und Ferb",
+   "original": "Phineas and Ferb",
+   "leitsatz": null,
+   "handlung": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus. Dummerweise erweist sich ihre große Schwester Candace als reinste Spaßbremse, die nur darauf wartet, die Jungs bei der Mutter verpetzen zu können. Ganz nebenbei ist das Familien-Schnabeltier Perry in Wirklichkeit ein Geheimagent namens \"Agent P.\", der die Welt vor dem skrupellosen Dr. Doofenschmirtz retten muss.",
+   "genres": [
+    "Animation",
+    "Komödie",
+    "Familie",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 264 Folgen"
+    ],
+    [
+     "Von",
+     "Dan Povenmire, Jeff 'Swampy' Marsh"
+    ],
+    [
+     "Mit",
+     "Vincent Martella, Ashley French, Alyson Stoner, David Errigo Jr."
+    ],
+    [
+     "Sender/Dienst",
+     "Disney XD, Disney Channel"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=th9hxCGH_ms",
+   "link": "https://www.themoviedb.org/tv/1877",
+   "bild": "https://image.tmdb.org/t/p/w500/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
+   "news": []
+  },
+  "tv-549": {
+   "titel": "Law & Order",
+   "original": "Law & Order",
+   "leitsatz": null,
+   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
+   "genres": [
+    "Krimi",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "26 Staffeln, 552 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf"
+    ],
+    [
+     "Mit",
+     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.3 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
+   "link": "https://www.themoviedb.org/tv/549",
+   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
+     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
+     "datum": "2026-11-13T13:45:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "NBC Officially Announces New 'Law & Order' Replacement",
+     "link": "https://collider.com/nbc-law-and-order-replacement-great-gatsby-reboot-detective-series/",
+     "datum": "2026-10-30T18:18:47.000Z"
+    }
+   ]
+  },
+  "tv-456": {
+   "titel": "Die Simpsons",
+   "original": "The Simpsons",
+   "leitsatz": null,
+   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "genres": [
+    "Animation",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "38 Staffeln, 816 Folgen"
+    ],
+    [
+     "Von",
+     "Matt Groening"
+    ],
+    [
+     "Mit",
+     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
+    ],
+    [
+     "Sender/Dienst",
+     "FOX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
+   "link": "https://www.themoviedb.org/tv/456",
+   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
+   "news": []
+  },
+  "tv-4614": {
+   "titel": "Navy CIS",
+   "original": "NCIS",
+   "leitsatz": null,
+   "handlung": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden. Das Hauptquartier befindet sich in Washington D.C. und steht unter der Leitung von Special Agent Leroy Jethro Gibbs. Er selbst ist ein Veteran aus dem Irak-Krieg und hat mit moderner Technik wenig zu tun. Aus diesem Grund ermittelt er gemeinsam mit einem Elite-Team, bestehend aus dem Ballistik-Experten Tony DiNozzo, dem Technikspezialisten Tim McGee, der Forensikspezialistin Abby Sciuto sowie dem Gerichtsmediziner Ducky Mallard.",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Action & Adventure"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "24 Staffeln, 527 Folgen"
+    ],
+    [
+     "Von",
+     "Don McGill, Donald P. Bellisario"
+    ],
+    [
+     "Mit",
+     "Sean Murray, Michael Weatherly, Wilmer Valderrama, Katrina Law"
+    ],
+    [
+     "Sender/Dienst",
+     "CBS"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.6 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=BhtDgn31XZo",
+   "link": "https://www.themoviedb.org/tv/4614",
+   "bild": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+   "news": [
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "\"Criminal Minds\" in Sat.1 deutlich schwächer als \"Navy CIS\"",
+     "link": "https://www.dwdl.de/zahlenzentrale/108697/criminal_minds_in_sat1_deutlich_schwaecher_als_navy_cis/",
+     "datum": "2026-11-25T08:24:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘NCIS’ Spin-Off Series “Cannot Go Out Like This” Amid Renewal Uncertainty",
+     "link": "https://collider.com/ncis-origins-season-4-renewal-kyle-schmid-season-3-finale/",
+     "datum": "2026-11-24T13:00:12.000Z"
+    },
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "Neue Spin-Offs von \"Navy CIS\" und \"Tulsa King\" ab Dezember",
+     "link": "https://www.dwdl.de/nachrichten/108643/neue_spinoffs_von_navy_cis_und_tulsa_king_ab_dezember/",
+     "datum": "2026-11-20T09:56:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "CBS’s Forgotten ‘NCIS’ Action Series Replacement Doesn’t Have a Single Bad Episode 17 Years Later",
+     "link": "https://collider.com/cbs-ncis-replacement-the-unit-perfect-action-series/",
+     "datum": "2026-11-18T20:29:12.000Z"
+    },
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "\"Navy CIS\" verabschiedet sich mit leicht steigenden Quoten",
+     "link": "https://www.dwdl.de/zahlenzentrale/108606/navy_cis_verabschiedet_sich_mit_leicht_steigenden_quoten/",
+     "datum": "2026-11-18T08:11:00.000Z"
+    }
+   ]
+  },
+  "tv-153312": {
+   "titel": "Tulsa King",
+   "original": "Tulsa King",
+   "leitsatz": "Ursprünglicher Gangster. Neue Stadt.",
+   "handlung": "Kurz nachdem er nach 25 Jahren aus dem Gefängnis entlassen wurde, wird der New Yorker Mafia-Capo Dwight \"The General\" Manfredi von seinem Boss kurzerhand ins Exil geschickt, um sich in Tulsa, Oklahoma, niederzulassen. Dwight erkennt, dass seine Mafia-Familie möglicherweise nicht sein Bestes im Sinn hat, und baut langsam eine \"Crew\" aus einer Gruppe unwahrscheinlicher Charaktere auf, die ihm dabei hilft, ein neues kriminelles Imperium an einem Ort aufzubauen, der für ihn genauso gut ein anderer Planet sein könnte.",
+   "genres": [
+    "Krimi",
+    "Drama",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "4 Staffeln, 39 Folgen"
+    ],
+    [
+     "Von",
+     "Taylor Sheridan"
+    ],
+    [
+     "Mit",
+     "Sylvester Stallone, Martin Starr, Jay Will, Vincent Piazza"
+    ],
+    [
+     "Sender/Dienst",
+     "Paramount+"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.3 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=aaQSScwZPbA",
+   "link": "https://www.themoviedb.org/tv/153312",
+   "bild": "https://image.tmdb.org/t/p/w500/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
+   "news": [
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "Neue Spin-Offs von \"Navy CIS\" und \"Tulsa King\" ab Dezember",
+     "link": "https://www.dwdl.de/nachrichten/108643/neue_spinoffs_von_navy_cis_und_tulsa_king_ab_dezember/",
+     "datum": "2026-11-20T09:56:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "Sylvester Stallone Officially Wants a Former Spider-Man To Join Taylor Sheridan’s ‘Tulsa King’",
+     "link": "https://collider.com/taylor-sheridan-tulsa-king-andrew-garfield-casting-hopes-sylvester-stallone/",
+     "datum": "2026-11-12T13:00:12.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Manny Montana Joins ‘Tulsa King’ For Season 5",
+     "link": "https://deadline.com/2026/11/manny-montana-cast-tulsa-king-season-5-1237214711/",
+     "datum": "2026-11-05T21:00:00.000Z"
+    }
+   ]
+  },
+  "tv-3034": {
+   "titel": "Tatort",
+   "original": "Tatort",
+   "leitsatz": null,
+   "handlung": "Unter dem Titel Tatort sind streng genommen Dutzende von Krimiserien vereint. Jede ARD-Anstalt produziert innerhalb der Tatort-Reihe 90 Minuten lange Filme mit eigenen Ermittlern, die in der Regel Mordfälle aufzuklären haben. Auch das Schweizer und das Österreichische Fernsehen schicken eigene Polizisten ins Rennen.",
+   "genres": [
+    "Drama",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "57 Staffeln, 1352 Folgen"
+    ],
+    [
+     "Sender/Dienst",
+     "ORF 1, Das Erste"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=25xwL4s_tQU",
+   "link": "https://www.themoviedb.org/tv/3034",
+   "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+   "news": []
+  },
+  "tv-44006": {
+   "titel": "Chicago Fire",
+   "original": "Chicago Fire",
+   "leitsatz": null,
+   "handlung": "Für die Feuerwehrmänner und Rettungssanitäter der Feuerwache 51 in Chicago sind Stress und Gefahren an der Tagesordnung. Die enorme Verantwortung, der sich die Alltagshelden aussetzen, macht auch vor dem Privatleben nicht halt. Matthew Casey, der Chef von Truck 81, steckt gerade mitten in einer Scheidung und sucht in seinem Job Ablenkung. Nach dem Tod eines Feuerwehrmanns gerät er mit Kelly Severide, dem Anführer von Rescue Squad 3, aneinander. Trotz gelegentlicher Scharmützel ist das Department für die meisten Teammitglieder wie eine Ersatzfamilie, zumal die bisweilen traumatischen Erlebnisse während der Einsätze für eine emotionale Bindung sorgen.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "15 Staffeln, 305 Folgen"
+    ],
+    [
+     "Von",
+     "Derek Haas, Michael Brandt"
+    ],
+    [
+     "Mit",
+     "Taylor Kinney, David Eigenberg, Christian Stolte, Miranda Rae Mayo"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.4 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=IIeSDILTE5M",
+   "link": "https://www.themoviedb.org/tv/44006",
+   "bild": "https://image.tmdb.org/t/p/w500/c1gvOG6a4UWkP4d6IUomYdwGs4G.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "„Chicago Fire“ feiert 300. Folge: Joe Miñoso verlässt Serie nach 14 Jahren",
+     "link": "https://www.serienjunkies.de/news/serien/chicago-fire-joe-minoso-steigt-in-folge-300-bei-nbc-aus-94575529.html",
+     "datum": "2026-11-05T12:02:00.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Joe Miñoso Talks Cruz’s Exit From ‘Chicago Fire,’ Storylines That Almost Happened  Plans To Direct",
+     "link": "https://deadline.com/2026/11/chicago-fire-joe-minoso-exit-interview-1237213901/",
+     "datum": "2026-11-05T03:02:00.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "How Joe Miñoso Exits ‘Chicago Fire’ As Cruz In Season 15",
+     "link": "https://deadline.com/2026/11/joe-minoso-exit-cruz-chicago-fire-season-15-recap-1237211554/",
+     "datum": "2026-11-05T03:00:00.000Z"
+    }
+   ]
+  },
+  "tv-58841": {
+   "titel": "Chicago P.D.",
+   "original": "Chicago P.D.",
+   "leitsatz": null,
+   "handlung": "Der District 21 des Chicago Police Departments besteht aus zwei unterschiedlichen Abteilungen: Einmal gibt es die Uniformed Cops, die ihren Einsatz auf den Straßen der Stadt haben und sich um Kleinkriminelle kümmern. Die Intelligence Unit hingegen bekämpft Straftaten im großen Stil, sei es Drogenschmuggel oder Morde aller Art.",
+   "genres": [
+    "Krimi",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "14 Staffeln, 274 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf, Matt Olmstead"
+    ],
+    [
+     "Mit",
+     "Jason Beghe, Marina Squerciati, Patrick John Flueger, Benjamin Levy Aguilar"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.4 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=NZcr9IFS9R0",
+   "link": "https://www.themoviedb.org/tv/58841",
+   "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
+   "news": []
+  },
+  "tv-45790": {
+   "titel": "JoJo's Bizarre Adventure",
+   "original": "ジョジョの奇妙な冒険",
+   "leitsatz": null,
+   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 202 Folgen"
+    ],
+    [
+     "Mit",
+     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix, TOKYO MX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.6 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
+   "link": "https://www.themoviedb.org/tv/45790",
+   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "news": []
+  },
+  "tv-65334": {
+   "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
+   "original": "Miraculous, les aventures de Ladybug et Chat Noir",
+   "leitsatz": null,
+   "handlung": "Marinette und Adrien sind zwei Schüler – fast – wie andere auch. Bei der kleinsten Bedrohung von Paris werden sie zu Ladybug und Cat Noir. Ihre Mission: Die Akumas des mysteriösen Hawk Moth fangen, der die Pariser in Super-Bösewichte verwandelt. Obwohl die beiden Helden ein Team bilden, wissen sie wenig voneinander: Marinette weiß nicht, dass sich hinter Cat Noir Adrien verbirgt, der Junge, in den sie heimlich verliebt ist; und Adrien, dessen Herzen für Ladybug schlägt, ignoriert, dass sich hinter dem Kostüm der Superheldin das nette und zerstreute Mädchen aus seiner Klasse verbirgt",
+   "genres": [
+    "Action & Adventure",
+    "Animation",
+    "Kids"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "7 Staffeln, 181 Folgen"
+    ],
+    [
+     "Von",
+     "Thomas Astruc, Jeremy Zag"
+    ],
+    [
+     "Mit",
+     "Anouck Hautbois, Benjamin Bollen, Marie Nonnenmacher, Thierry Kazazian"
+    ],
+    [
+     "Sender/Dienst",
+     "TF1"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.1 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=xK9KUNoMQCc",
+   "link": "https://www.themoviedb.org/tv/65334",
+   "bild": "https://image.tmdb.org/t/p/w500/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
+   "news": []
+  },
+  "tv-30983": {
+   "titel": "Detektiv Conan",
+   "original": "名探偵コナン",
+   "leitsatz": null,
+   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
+   "genres": [
+    "Animation",
+    "Krimi",
+    "Mystery",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 1221 Folgen"
+    ],
+    [
+     "Mit",
+     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
+    ],
+    [
+     "Sender/Dienst",
+     "YTV"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
+   "link": "https://www.themoviedb.org/tv/30983",
+   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
+   "news": []
+  },
+  "tv-80748": {
+   "titel": "FBI",
+   "original": "FBI",
+   "leitsatz": null,
+   "handlung": "Die Agenten des New Yorker Büro des FBI arbeiten rund um die Uhr daran, die Stadt und ihr Land vor Terror, organisiertem Verbrechen und fremden Spionen zu beschützen. Unter der Leitung von Special Agent in Charge Dana Mosier setzt sich ihr Team aus verschiedenen Spezialisten mit einzigartigen Fähigkeiten zusammen.",
+   "genres": [
+    "Krimi",
+    "Action & Adventure",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "9 Staffeln, 167 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf, Craig Turk"
+    ],
+    [
+     "Mit",
+     "Missy Peregrym, Zeeko Zaki, John Boyd, Jeremy Sisto"
+    ],
+    [
+     "Sender/Dienst",
+     "CBS"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=r-btgaBL6-4",
+   "link": "https://www.themoviedb.org/tv/80748",
+   "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "news": []
   }
  }
 }
