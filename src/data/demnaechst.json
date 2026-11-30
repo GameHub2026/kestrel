@@ -1,116 +1,7 @@
 {
- "von": "2026-11-27",
- "bis": "2027-03-29",
+ "von": "2026-11-28",
+ "bis": "2027-03-30",
  "eintraege": [
-  {
-   "id": "tv-341492-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Alan Carr's Great Big Bucket List",
-   "datum": "2026-11-27",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/cebbJ25OhkSsMvLw3RCwGlBs0Ld.jpg",
-   "anbieter": [
-    "Amazon Prime Video"
-   ],
-   "link": "https://www.themoviedb.org/tv/341492",
-   "info": "tv-341492"
-  },
-  {
-   "id": "tv-341960-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Der verfluchte Zoo",
-   "datum": "2026-11-27",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/9ncTYz8H8LaqkClfiXMuNq3vlPe.jpg",
-   "anbieter": [
-    "HBO Max"
-   ],
-   "link": "https://www.themoviedb.org/tv/341960",
-   "info": "tv-341960"
-  },
-  {
-   "id": "tv-45790-s6-2026-11-27",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "JoJo's Bizarre Adventure",
-   "datum": "2026-11-27",
-   "text": "S6E11 · Frightening Monsters, Teil 3",
-   "jahr": "2012",
-   "bild": "https://image.tmdb.org/t/p/w342/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-   "anbieter": [
-    "Netflix",
-    "Crunchyroll"
-   ],
-   "link": "https://www.themoviedb.org/tv/45790",
-   "info": "tv-45790"
-  },
-  {
-   "id": "tv-387-s18",
-   "art": "serie",
-   "typ": "staffelstart",
-   "titel": "SpongeBob Schwammkopf",
-   "datum": "2026-11-27",
-   "text": "Staffel 18",
-   "jahr": "1999",
-   "bild": "https://image.tmdb.org/t/p/w342/9PfrGVDSMt3xURdmbjw8GJStrqA.jpg",
-   "anbieter": [
-    "Netflix",
-    "Amazon Prime Video",
-    "Paramount+",
-    "WOW",
-    "Sky Go",
-    "RTL+"
-   ],
-   "link": "https://www.themoviedb.org/tv/387",
-   "info": "tv-387"
-  },
-  {
-   "id": "tv-335251-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Sztuka oszustwa",
-   "datum": "2026-11-27",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/i3lBw0349jo5TDkYnbJjSG1HW6e.jpg",
-   "anbieter": [
-    "HBO Max"
-   ],
-   "link": "https://www.themoviedb.org/tv/335251",
-   "info": "tv-335251"
-  },
-  {
-   "id": "tv-153312-s4-2026-11-27",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Tulsa King",
-   "datum": "2026-11-27",
-   "text": "S4E7 · Schwarze Diamanten",
-   "jahr": "2022",
-   "bild": "https://image.tmdb.org/t/p/w342/y13WOeZ2rz2Ezpws0RJ0I8sQpG4.jpg",
-   "anbieter": [
-    "Paramount+"
-   ],
-   "link": "https://www.themoviedb.org/tv/153312",
-   "info": "tv-153312"
-  },
-  {
-   "id": "movie-1209723-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Yeh Prem Mol Liya",
-   "datum": "2026-11-27",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1209723",
-   "info": "movie-1209723"
-  },
   {
    "id": "tv-341600-s1",
    "art": "serie",
@@ -125,6 +16,24 @@
    ],
    "link": "https://www.themoviedb.org/tv/341600",
    "info": "tv-341600"
+  },
+  {
+   "id": "tv-45140-s9-2026-11-28",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Teen Titans Go!",
+   "datum": "2026-11-28",
+   "text": "Staffel 9 · Folgen 50–52",
+   "jahr": "2013",
+   "bild": "https://image.tmdb.org/t/p/w342/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+   "anbieter": [
+    "Netflix",
+    "WOW",
+    "Sky Go",
+    "HBO Max"
+   ],
+   "link": "https://www.themoviedb.org/tv/45140",
+   "info": "tv-45140"
   },
   {
    "id": "tv-456-s38-2026-11-29",
@@ -175,20 +84,19 @@
    "info": "tv-81723"
   },
   {
-   "id": "tv-80748-s9-2026-11-30",
+   "id": "tv-337600-s1",
    "art": "serie",
-   "typ": "folge",
-   "titel": "FBI",
+   "typ": "serienstart",
+   "titel": "¿El chico que robó miles de millones?",
    "datum": "2026-11-30",
-   "text": "S9E8",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/1VBEnGprHEmhABgbAzihQYwZRKJ.jpg",
    "anbieter": [
-    "Amazon Prime Video",
-    "Paramount+"
+    "Amazon Prime Video"
    ],
-   "link": "https://www.themoviedb.org/tv/80748",
-   "info": "tv-80748"
+   "link": "https://www.themoviedb.org/tv/337600",
+   "info": "tv-337600"
   },
   {
    "id": "tv-4614-s24-2026-12-01",
@@ -490,22 +398,6 @@
    "info": "tv-81723"
   },
   {
-   "id": "tv-80748-s9-2026-12-07",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "FBI",
-   "datum": "2026-12-07",
-   "text": "S9E9",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-   "anbieter": [
-    "Amazon Prime Video",
-    "Paramount+"
-   ],
-   "link": "https://www.themoviedb.org/tv/80748",
-   "info": "tv-80748"
-  },
-  {
    "id": "tv-4614-s24-2026-12-08",
    "art": "serie",
    "typ": "folge",
@@ -685,22 +577,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/81723",
    "info": "tv-81723"
-  },
-  {
-   "id": "tv-80748-s9-2026-12-14",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "FBI",
-   "datum": "2026-12-14",
-   "text": "S9E10",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-   "anbieter": [
-    "Amazon Prime Video",
-    "Paramount+"
-   ],
-   "link": "https://www.themoviedb.org/tv/80748",
-   "info": "tv-80748"
   },
   {
    "id": "movie-1003596-kino",
@@ -1451,6 +1327,19 @@
    "info": "movie-1517333"
   },
   {
+   "id": "movie-615121-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "The Thomas Crown Affair",
+   "datum": "2027-03-04",
+   "text": "Kinostart",
+   "jahr": "2027",
+   "bild": "https://image.tmdb.org/t/p/w342/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/615121",
+   "info": "movie-615121"
+  },
+  {
    "id": "movie-1297467-kino",
    "art": "film",
    "typ": "kino",
@@ -1550,6 +1439,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/h2R2dPbIyjxXorGL6V8Mau01hJy.jpg",
    "news": [
     {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Jean Grey in Spider-Man: Brand New Day – Das große Geheimnis um die Rolle von Stranger Things-Star Sadie Sink erklärt",
+     "link": "https://www.moviepilot.de/news/spider-man-brand-new-day-netflix-sadie-sink-jean-grey-erklart-1163740",
+     "datum": "2026-11-30T11:00:00.000Z"
+    },
+    {
      "quelle": "Variety",
      "art": "film",
      "titel": "Golden Globes: ‘Spider-Man: Brand New Day’ Goes Comedy, ‘Dune 3’ Skips Box Office Achievement Category and More (EXCLUSIVE)",
@@ -1576,13 +1472,6 @@
      "titel": "Spider-Man: Brand New Day kommt in Kürze zu Netflix: Das steckt hinter der Streaming-Sensation",
      "link": "https://www.moviepilot.de/news/spider-man-brand-new-day-netflix-start-1165155",
      "datum": "2026-11-19T04:00:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Spider-Man: Brand New Day“: Rosario Dawson kehrt im Extended Cut zurück – Re-Release im Januar",
-     "link": "https://www.serienjunkies.de/news/film/spider-man-brand-new-day-extended-cut-mit-rosario-dawson-94596310.html",
-     "datum": "2026-11-18T12:22:10.000Z"
     }
    ]
   },
@@ -1674,7 +1563,7 @@
     ],
     [
      "TMDB-Wertung",
-     "8.5 / 10"
+     "8.4 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=rD0gIlrClP8",
@@ -1897,7 +1786,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.2 / 10"
+     "7.3 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=1sgx7uhZ_Ug",
@@ -1969,6 +1858,33 @@
    "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
    "news": []
   },
+  "movie-1301248": {
+   "titel": "2 Aile Arasında",
+   "original": "2 Aile Arasında",
+   "leitsatz": null,
+   "handlung": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+   "genres": [
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 23 Min"
+    ],
+    [
+     "Regie",
+     "Ozan Açıktan"
+    ],
+    [
+     "Mit",
+     "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=lQL4U6OQ6ck",
+   "link": "https://www.themoviedb.org/movie/1301248",
+   "bild": "https://image.tmdb.org/t/p/w500/tRiQj2PDSbpt01O3BD7zgPFZZFn.jpg",
+   "news": []
+  },
   "movie-1260649": {
    "titel": "Jumanji: Open World",
    "original": "Jumanji: Open World",
@@ -2022,7 +1938,7 @@
      "8.0 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
+   "trailer": "https://www.youtube.com/watch?v=kaLd9vC3fKs",
    "link": "https://www.themoviedb.org/movie/1585239",
    "bild": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
    "news": [
@@ -2062,62 +1978,6 @@
      "datum": "2026-11-04T21:03:28.000Z"
     }
    ]
-  },
-  "movie-1209723": {
-   "titel": "Yeh Prem Mol Liya",
-   "original": "ये प्रेम मोल लिया",
-   "leitsatz": null,
-   "handlung": "Ein herzergreifendes, romantisches Familiendrama über zwei beste Freunde, deren enge Verbundenheit sich langsam in Liebe verwandelt. Doch eine Lüge führt zu Missverständnissen und Konflikten, die ihre Beziehung und ihre familiären Bindungen auf eine harte Probe stellen. Die Geschichte handelt von Liebe, Opferbereitschaft, Verständnis und der Bedeutung der Familie.",
-   "genres": [
-    "Liebesfilm",
-    "Familie",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 53 Min"
-    ],
-    [
-     "Regie",
-     "Sooraj Barjatya"
-    ],
-    [
-     "Mit",
-     "Ayushmann Khurrana, Sharvari Wagh, अनुपम खेर, Geeta Agrawal Sharma"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=vdhNar4uxm4",
-   "link": "https://www.themoviedb.org/movie/1209723",
-   "bild": "https://image.tmdb.org/t/p/w500/f2XKJttm518cZMeUmOlC3cCZf0E.jpg",
-   "news": []
-  },
-  "movie-1301248": {
-   "titel": "2 Aile Arasında",
-   "original": "2 Aile Arasında",
-   "leitsatz": null,
-   "handlung": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-   "genres": [
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 23 Min"
-    ],
-    [
-     "Regie",
-     "Ozan Açıktan"
-    ],
-    [
-     "Mit",
-     "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=lQL4U6OQ6ck",
-   "link": "https://www.themoviedb.org/movie/1301248",
-   "bild": "https://image.tmdb.org/t/p/w500/tRiQj2PDSbpt01O3BD7zgPFZZFn.jpg",
-   "news": []
   },
   "movie-1300926": {
    "titel": "Angry Birds 3 - Der Film",
@@ -2176,6 +2036,39 @@
    "bild": "https://image.tmdb.org/t/p/w500/jRG1yzGvN0OC0Umon2mzLrFRVll.jpg",
    "news": []
   },
+  "movie-1165366": {
+   "titel": "De Gaulle: Zeit des Widerstands",
+   "original": "La Bataille de Gaulle : L’Âge de fer",
+   "leitsatz": null,
+   "handlung": "Juni 1940. Frankreich bricht zusammen und unterzeichnet den Waffenstillstand. Inmitten des Chaos weigert sich ein Mann, aufzugeben. Ganz auf sich allein gestellt, flieht dieser bis dahin unbekannte General nach London, um zu retten, was von der Freiheit geblieben ist.",
+   "genres": [
+    "Historie",
+    "Drama",
+    "Kriegsfilm"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 40 Min"
+    ],
+    [
+     "Regie",
+     "Antonin Baudry"
+    ],
+    [
+     "Mit",
+     "Simon Abkarian, Simon Russell Beale, Florian Lesieur, Benoît Magimel"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.8 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=w_4zj4YcJJY",
+   "link": "https://www.themoviedb.org/movie/1165366",
+   "bild": "https://image.tmdb.org/t/p/w500/pNaHwxMkymhGky2VXl3ARd3hc7o.jpg",
+   "news": []
+  },
   "movie-1452168": {
    "titel": "Behemoth! Stücke eines Lebens",
    "original": "Behemoth!",
@@ -2212,38 +2105,31 @@
     }
    ]
   },
-  "movie-1165366": {
-   "titel": "De Gaulle: Zeit des Widerstands",
-   "original": "La Bataille de Gaulle : L’Âge de fer",
+  "movie-1440769": {
+   "titel": "The Beekeeper 2",
+   "original": "The Beekeeper 2",
    "leitsatz": null,
-   "handlung": "Juni 1940. Frankreich bricht zusammen und unterzeichnet den Waffenstillstand. Inmitten des Chaos weigert sich ein Mann, aufzugeben. Ganz auf sich allein gestellt, flieht dieser bis dahin unbekannte General nach London, um zu retten, was von der Freiheit geblieben ist.",
+   "handlung": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
    "genres": [
-    "Historie",
-    "Drama",
-    "Kriegsfilm"
+    "Action",
+    "Krimi",
+    "Thriller"
    ],
    "fakten": [
     [
-     "Laufzeit",
-     "2 Std 40 Min"
-    ],
-    [
      "Regie",
-     "Antonin Baudry"
+     "Timo Tjahjanto"
     ],
     [
      "Mit",
-     "Simon Abkarian, Simon Russell Beale, Florian Lesieur, Benoît Magimel"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.8 / 10"
+     "Jason Statham, Jeremy Irons, Yara Shahidi, Emmy Raver-Lampman"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=w_4zj4YcJJY",
-   "link": "https://www.themoviedb.org/movie/1165366",
-   "bild": "https://image.tmdb.org/t/p/w500/pNaHwxMkymhGky2VXl3ARd3hc7o.jpg",
-   "news": []
+   "trailer": "https://www.youtube.com/watch?v=Q7MvYmUttXM",
+   "link": "https://www.themoviedb.org/movie/1440769",
+   "bild": "https://image.tmdb.org/t/p/w500/bNlIm8bk5AHrinnUmi4Y8A8W0XM.jpg",
+   "news": [],
+   "sprache": "en"
   },
   "movie-940009": {
    "titel": "Ray Gunn",
@@ -2282,32 +2168,6 @@
      "datum": "2026-11-29T17:15:00.000Z"
     }
    ]
-  },
-  "movie-1440769": {
-   "titel": "The Beekeeper 2",
-   "original": "The Beekeeper 2",
-   "leitsatz": null,
-   "handlung": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
-   "genres": [
-    "Action",
-    "Krimi",
-    "Thriller"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Timo Tjahjanto"
-    ],
-    [
-     "Mit",
-     "Jason Statham, Jeremy Irons, Yara Shahidi, Emmy Raver-Lampman"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Q7MvYmUttXM",
-   "link": "https://www.themoviedb.org/movie/1440769",
-   "bild": "https://image.tmdb.org/t/p/w500/bNlIm8bk5AHrinnUmi4Y8A8W0XM.jpg",
-   "news": [],
-   "sprache": "en"
   },
   "movie-1476614": {
    "titel": "All of a Sudden",
@@ -2376,39 +2236,6 @@
     }
    ]
   },
-  "movie-1165369": {
-   "titel": "De Gaulle - Zeit der Freiheit",
-   "original": "La Bataille de Gaulle : J'écris ton nom",
-   "leitsatz": null,
-   "handlung": "Im Juni 1940, nach Frankreichs Kapitulation vor Nazi-Deutschland, flieht der noch unbekannte General Charles de Gaulle mit Churchills Hilfe nach London. Über die BBC ruft er die Franzosen zum Widerstand auf und gründet eine Exilregierung, die die Alliierten anfangs kaum ernst nehmen. Seine Beziehung zu Churchill ist eng, aber spannungsreich. Nach und nach wächst seine Bewegung, und als sich schließlich die afrikanischen Kolonien ihm anschließen, kommt die Wende.",
-   "genres": [
-    "Drama",
-    "Kriegsfilm",
-    "Historie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 37 Min"
-    ],
-    [
-     "Regie",
-     "Antonin Baudry"
-    ],
-    [
-     "Mit",
-     "Simon Abkarian, Niels Schneider, Thierry Lhermitte, Karim Leklou"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=J6MRNchmZkY",
-   "link": "https://www.themoviedb.org/movie/1165369",
-   "bild": "https://image.tmdb.org/t/p/w500/uYmzx1mFcgYgHfp0U9CVLvXFhcU.jpg",
-   "news": []
-  },
   "movie-1599230": {
    "titel": "Elsinore",
    "original": "Elsinore",
@@ -2465,6 +2292,39 @@
     }
    ]
   },
+  "movie-1165369": {
+   "titel": "De Gaulle - Zeit der Freiheit",
+   "original": "La Bataille de Gaulle : J'écris ton nom",
+   "leitsatz": null,
+   "handlung": "Im Juni 1940, nach Frankreichs Kapitulation vor Nazi-Deutschland, flieht der noch unbekannte General Charles de Gaulle mit Churchills Hilfe nach London. Über die BBC ruft er die Franzosen zum Widerstand auf und gründet eine Exilregierung, die die Alliierten anfangs kaum ernst nehmen. Seine Beziehung zu Churchill ist eng, aber spannungsreich. Nach und nach wächst seine Bewegung, und als sich schließlich die afrikanischen Kolonien ihm anschließen, kommt die Wende.",
+   "genres": [
+    "Drama",
+    "Kriegsfilm",
+    "Historie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 37 Min"
+    ],
+    [
+     "Regie",
+     "Antonin Baudry"
+    ],
+    [
+     "Mit",
+     "Simon Abkarian, Niels Schneider, Thierry Lhermitte, Karim Leklou"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=J6MRNchmZkY",
+   "link": "https://www.themoviedb.org/movie/1165369",
+   "bild": "https://image.tmdb.org/t/p/w500/uYmzx1mFcgYgHfp0U9CVLvXFhcU.jpg",
+   "news": []
+  },
   "movie-1437981": {
    "titel": "Coward",
    "original": "Les Braves",
@@ -2490,7 +2350,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.4 / 10"
+     "7.3 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=6E28mNqDIQU",
@@ -2557,6 +2417,40 @@
     }
    ]
   },
+  "movie-1147572": {
+   "titel": "Das Wunder von Narnia",
+   "original": "Narnia: The Magician's Nephew",
+   "leitsatz": null,
+   "handlung": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+   "genres": [
+    "Fantasy",
+    "Abenteuer",
+    "Familie"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Greta Gerwig"
+    ],
+    [
+     "Mit",
+     "David McKenna, Beatrice Campbell, Daniel Craig, Carey Mulligan"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
+   "link": "https://www.themoviedb.org/movie/1147572",
+   "bild": "https://image.tmdb.org/t/p/w500/dKJ6ownJGWwSReCGRQWimXf700v.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Bekannte Schauspielerin wird zu Aslan in „Das Wunder von Narnia“ – so reagiert Vorgänger Liam Neeson",
+     "link": "https://www.serienjunkies.de/news/film/das-wunder-von-narnia-auf-netflix-meryl-streep-spielt-aslan-liam-neeson-reagiert-94574963.html",
+     "datum": "2026-11-05T08:52:45.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
   "movie-1497464": {
    "titel": "Gatto",
    "original": "Gatto",
@@ -2592,40 +2486,6 @@
    ],
    "sprache": "en"
   },
-  "movie-1147572": {
-   "titel": "Das Wunder von Narnia",
-   "original": "Narnia: The Magician's Nephew",
-   "leitsatz": null,
-   "handlung": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
-   "genres": [
-    "Fantasy",
-    "Abenteuer",
-    "Familie"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Greta Gerwig"
-    ],
-    [
-     "Mit",
-     "David McKenna, Beatrice Campbell, Daniel Craig, Carey Mulligan"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
-   "link": "https://www.themoviedb.org/movie/1147572",
-   "bild": "https://image.tmdb.org/t/p/w500/dKJ6ownJGWwSReCGRQWimXf700v.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Bekannte Schauspielerin wird zu Aslan in „Das Wunder von Narnia“ – so reagiert Vorgänger Liam Neeson",
-     "link": "https://www.serienjunkies.de/news/film/das-wunder-von-narnia-auf-netflix-meryl-streep-spielt-aslan-liam-neeson-reagiert-94574963.html",
-     "datum": "2026-11-05T08:52:45.000Z"
-    }
-   ],
-   "sprache": "en"
-  },
   "movie-1096228": {
    "titel": "Musk",
    "original": "Musk",
@@ -2657,31 +2517,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
    "news": []
   },
-  "movie-1517333": {
-   "titel": "K-POP: The Debut",
-   "original": "K-POP: The Debut",
-   "leitsatz": null,
-   "handlung": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
-   "genres": [
-    "Musik",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Benson Lee"
-    ],
-    [
-     "Mit",
-     "Ji-young Yoo, Eric Nam, Tony Revolori, Yoo Ji-tae"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=j8mVWxWRvO0",
-   "link": "https://www.themoviedb.org/movie/1517333",
-   "bild": "https://image.tmdb.org/t/p/w500/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
-   "news": [],
-   "sprache": "en"
-  },
   "movie-1403676": {
    "titel": "April X",
    "original": "April X",
@@ -2712,42 +2547,36 @@
    "bild": "https://image.tmdb.org/t/p/w500/8ESrQhJW1q3a96CkQ4TZjCIo91r.jpg",
    "news": []
   },
-  "movie-621304": {
-   "titel": "Children of Blood and Bone",
-   "original": "Children of Blood and Bone",
+  "movie-1084728": {
+   "titel": "Asterix und das Königreich Nubien",
+   "original": "Astérix - Le Royaume de Nubie",
    "leitsatz": null,
-   "handlung": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+   "handlung": "Die unbesiegbaren Gallier werden in harmlose Kinder verwandelt, nachdem ein seltenes Jugendelixier versehentlich in den Zaubertrank geraten ist.",
    "genres": [
-    "Fantasy",
-    "Abenteuer"
+    "Animation",
+    "Abenteuer",
+    "Komödie",
+    "Familie",
+    "Fantasy"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "2 Std 26 Min"
+     "1 Std 27 Min"
     ],
     [
      "Regie",
-     "Gina Prince-Bythewood"
+     "Alexandre Heboyan"
     ],
     [
      "Mit",
-     "Thuso Mbedu, Damson Idris, Amandla Stenberg, Tosin Cole"
+     "Christian Clavier, François-Xavier Demaison, Bernard Alane, Issa Doumbia"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
-   "link": "https://www.themoviedb.org/movie/621304",
-   "bild": "https://image.tmdb.org/t/p/w500/qxUPu92DF5Bo6jcCDhnMTHFPEEc.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Everything We Know About Gina Prince-Bythewood’s ‘Children Of Blood And Bone’ Movie So Far",
-     "link": "https://deadline.com/feature/children-of-blood-and-bone-movie-news-updates-adaptation-1237012631/",
-     "datum": "2026-11-24T23:46:44.000Z"
-    }
-   ],
-   "sprache": "en"
+   "trailer": "https://www.youtube.com/watch?v=qQJEptYkgXk",
+   "link": "https://www.themoviedb.org/movie/1084728",
+   "bild": "https://image.tmdb.org/t/p/w500/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
+   "news": []
   },
   "movie-1554956": {
    "titel": "Der Festländer",
@@ -2782,6 +2611,31 @@
    "news": [],
    "sprache": "en"
   },
+  "movie-1517333": {
+   "titel": "K-POP: The Debut",
+   "original": "K-POP: The Debut",
+   "leitsatz": null,
+   "handlung": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
+   "genres": [
+    "Musik",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Benson Lee"
+    ],
+    [
+     "Mit",
+     "Ji-young Yoo, Eric Nam, Tony Revolori, Yoo Ji-tae"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=j8mVWxWRvO0",
+   "link": "https://www.themoviedb.org/movie/1517333",
+   "bild": "https://image.tmdb.org/t/p/w500/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+   "news": [],
+   "sprache": "en"
+  },
   "movie-1372443": {
    "titel": "Ein Leben für einen Traum - Mr. Irrelevant",
    "original": "Mr. Irrelevant",
@@ -2810,67 +2664,41 @@
    "news": [],
    "sprache": "en"
   },
-  "movie-458896": {
-   "titel": "Die Nachtigall",
-   "original": "The Nightingale",
+  "movie-539745": {
+   "titel": "Animal Farm",
+   "original": "Animal Farm",
    "leitsatz": null,
-   "handlung": "Basierend auf dem weltweiten Bestseller von Kristin Hannah, erzählt DIE NACHTIGALL die bewegende Geschichte zweier Schwestern, die während des Zweiten Weltkriegs auf unterschiedliche, aber gleichermaßen mutige Wege geraten. Inmitten von Krieg und Widerstand kämpfen sie für ihr Überleben und ihre Freiheit. Die mehrfach ausgezeichneten Schauspielerinnen und Schwestern Elle Fanning und Dakota Fanning stehen dafür erstmals gemeinsam vor der Kamera.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Michael Morris"
-    ],
-    [
-     "Mit",
-     "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=t_zHjNW_Cjs",
-   "link": "https://www.themoviedb.org/movie/458896",
-   "bild": "https://image.tmdb.org/t/p/w500/mAdIrA5V1fjoyN04UCIxsBzdJlO.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Everything We Know About ‘The Nightingale’ Movie So Far: Release Date, Stars  More",
-     "link": "https://deadline.com/feature/the-nightingale-movie-news-updates-kristin-hannah-book-1236690359/",
-     "datum": "2026-11-19T21:40:48.000Z"
-    }
-   ]
-  },
-  "movie-1084728": {
-   "titel": "Asterix und das Königreich Nubien",
-   "original": "Astérix - Le Royaume de Nubie",
-   "leitsatz": null,
-   "handlung": "Die unbesiegbaren Gallier werden in harmlose Kinder verwandelt, nachdem ein seltenes Jugendelixier versehentlich in den Zaubertrank geraten ist.",
+   "handlung": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
    "genres": [
     "Animation",
-    "Abenteuer",
     "Komödie",
+    "Drama",
     "Familie",
-    "Fantasy"
+    "Science Fiction"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "1 Std 27 Min"
+     "1 Std 35 Min"
     ],
     [
      "Regie",
-     "Alexandre Heboyan"
+     "Andy Serkis"
     ],
     [
      "Mit",
-     "Christian Clavier, François-Xavier Demaison, Bernard Alane, Issa Doumbia"
+     "Seth Rogen, Gaten Matarazzo, Steve Buscemi, Glenn Close"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.2 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=qQJEptYkgXk",
-   "link": "https://www.themoviedb.org/movie/1084728",
-   "bild": "https://image.tmdb.org/t/p/w500/eu1OPnvIVhLmYwmxNiM5UAW0hM0.jpg",
-   "news": []
+   "trailer": "https://www.youtube.com/watch?v=X1b6_699HqY",
+   "link": "https://www.themoviedb.org/movie/539745",
+   "bild": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
+   "news": [],
+   "sprache": "en"
   },
   "movie-1297467": {
    "titel": "Der Exorzist: Märtyrer",
@@ -2927,6 +2755,74 @@
    "bild": "https://image.tmdb.org/t/p/w500/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
    "news": []
   },
+  "movie-621304": {
+   "titel": "Children of Blood and Bone",
+   "original": "Children of Blood and Bone",
+   "leitsatz": null,
+   "handlung": "In the world of Orïsha, a young woman goes on a quest to reclaim the magic that was violently stolen from her people. She and her brother ally with the daughter and son of the king to fight back against his brutal rule.",
+   "genres": [
+    "Fantasy",
+    "Abenteuer"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 26 Min"
+    ],
+    [
+     "Regie",
+     "Gina Prince-Bythewood"
+    ],
+    [
+     "Mit",
+     "Thuso Mbedu, Damson Idris, Amandla Stenberg, Tosin Cole"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=a20LtkPALYM",
+   "link": "https://www.themoviedb.org/movie/621304",
+   "bild": "https://image.tmdb.org/t/p/w500/qxUPu92DF5Bo6jcCDhnMTHFPEEc.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Everything We Know About Gina Prince-Bythewood’s ‘Children Of Blood And Bone’ Movie So Far",
+     "link": "https://deadline.com/feature/children-of-blood-and-bone-movie-news-updates-adaptation-1237012631/",
+     "datum": "2026-11-24T23:46:44.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "movie-458896": {
+   "titel": "Die Nachtigall",
+   "original": "The Nightingale",
+   "leitsatz": null,
+   "handlung": "Basierend auf dem weltweiten Bestseller von Kristin Hannah, erzählt DIE NACHTIGALL die bewegende Geschichte zweier Schwestern, die während des Zweiten Weltkriegs auf unterschiedliche, aber gleichermaßen mutige Wege geraten. Inmitten von Krieg und Widerstand kämpfen sie für ihr Überleben und ihre Freiheit. Die mehrfach ausgezeichneten Schauspielerinnen und Schwestern Elle Fanning und Dakota Fanning stehen dafür erstmals gemeinsam vor der Kamera.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Michael Morris"
+    ],
+    [
+     "Mit",
+     "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=t_zHjNW_Cjs",
+   "link": "https://www.themoviedb.org/movie/458896",
+   "bild": "https://image.tmdb.org/t/p/w500/mAdIrA5V1fjoyN04UCIxsBzdJlO.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Everything We Know About ‘The Nightingale’ Movie So Far: Release Date, Stars  More",
+     "link": "https://deadline.com/feature/the-nightingale-movie-news-updates-kristin-hannah-book-1236690359/",
+     "datum": "2026-11-19T21:40:48.000Z"
+    }
+   ]
+  },
   "movie-1425859": {
    "titel": "Remain",
    "original": "Remain",
@@ -2950,42 +2846,6 @@
    "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
    "link": "https://www.themoviedb.org/movie/1425859",
    "bild": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "movie-539745": {
-   "titel": "Animal Farm",
-   "original": "Animal Farm",
-   "leitsatz": null,
-   "handlung": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Drama",
-    "Familie",
-    "Science Fiction"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 35 Min"
-    ],
-    [
-     "Regie",
-     "Andy Serkis"
-    ],
-    [
-     "Mit",
-     "Seth Rogen, Gaten Matarazzo, Steve Buscemi, Glenn Close"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=X1b6_699HqY",
-   "link": "https://www.themoviedb.org/movie/539745",
-   "bild": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -3020,6 +2880,32 @@
    "bild": "https://image.tmdb.org/t/p/w500/tmfj0vwLuFRPeyGXWAYCyZ2zxHQ.jpg",
    "news": []
   },
+  "movie-1288438": {
+   "titel": "Godzilla x Kong: Supernova",
+   "original": "Godzilla x Kong: Supernova",
+   "leitsatz": null,
+   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Abenteuer"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Grant Sputore"
+    ],
+    [
+     "Mit",
+     "Kaitlyn Dever, Dan Stevens, Jack O'Connell, Delroy Lindo"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
+   "link": "https://www.themoviedb.org/movie/1288438",
+   "bild": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
+   "news": [],
+   "sprache": "en"
+  },
   "movie-1074074": {
    "titel": "The Beloved - Mein liebster Mensch",
    "original": "El ser querido",
@@ -3050,32 +2936,6 @@
    "link": "https://www.themoviedb.org/movie/1074074",
    "bild": "https://image.tmdb.org/t/p/w500/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
    "news": []
-  },
-  "movie-1288438": {
-   "titel": "Godzilla x Kong: Supernova",
-   "original": "Godzilla x Kong: Supernova",
-   "leitsatz": null,
-   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
-   "genres": [
-    "Science Fiction",
-    "Action",
-    "Abenteuer"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Grant Sputore"
-    ],
-    [
-     "Mit",
-     "Kaitlyn Dever, Dan Stevens, Jack O'Connell, Delroy Lindo"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
-   "link": "https://www.themoviedb.org/movie/1288438",
-   "bild": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
-   "news": [],
-   "sprache": "en"
   },
   "movie-615121": {
    "titel": "The Thomas Crown Affair",
@@ -3136,39 +2996,6 @@
    "news": [],
    "sprache": "en"
   },
-  "movie-1471224": {
-   "titel": "Murder in the Building",
-   "original": "Le Crime du 3e étage",
-   "leitsatz": null,
-   "handlung": "Ein Ehepaar, ein Romanautor und Professor an der Sorbonne, weltbekannter Experte für Alfred Hitchcock. Ihr eintöniger Tagesablauf wird auf den Kopf gestellt, als sie beginnt, ihren exzentrischen Nachbarn, einen Schauspieler, des Mordes an seiner Frau zu verdächtigen.",
-   "genres": [
-    "Komödie",
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 46 Min"
-    ],
-    [
-     "Regie",
-     "Rémi Bezançon"
-    ],
-    [
-     "Mit",
-     "Gilles Lellouche, Laetitia Casta, Guillaume Gallienne, Isabel Aimé González Sola"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.5 / 10"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/movie/1471224",
-   "bild": "https://image.tmdb.org/t/p/w500/5FHAlQPHFyJEIN1UOxsADog1KUy.jpg",
-   "news": []
-  },
   "movie-1532610": {
    "titel": "Ink",
    "original": "Ink",
@@ -3220,33 +3047,64 @@
    ],
    "sprache": "en"
   },
-  "movie-1198746": {
-   "titel": "Above the Below",
-   "original": "Above the Below",
+  "movie-1319522": {
+   "titel": "Gohan – Drei Leben auf vier Pfoten",
+   "original": "โกฮัง..หัวใจโกโฮม",
    "leitsatz": null,
-   "handlung": "Sechzig Meilen über der Erde gerät eine Raumkapsel außer Kontrolle. An Board kämpfen Kapitän Jackson und seine beiden Mitastronauten Brooks und Rhodes verzweifelt darum, den Absturz zu verhindern - doch die Kapsel schlägt in den endlosen Weiten des Ozeans auf.",
+   "handlung": "Der Streuner Gohan (Kori) wechselt im Laufe seines Lebens immer wieder den Besitzer und verbringt mehr als zehn Jahre bei unterschiedlichen Menschen. Dabei erlebt er verschiedene Formen des Zusammenlebens mit seinen jeweiligen Bezugspersonen – von gemeinsamen glücklichen Momenten bis zu schwierigen Zeiten. Jede neue Station bringt Veränderungen und Abschiede mit sich, während Gohan immer wieder Teil eines anderen Zuhauses wird.",
    "genres": [
-    "Action",
-    "Thriller",
-    "Science Fiction"
+    "Drama"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "1 Std 27 Min"
+     "2 Std 25 Min"
     ],
     [
      "Regie",
-     "Martin Owen, Idris Elba"
+     "นัฐวุฒิ พูนพิริยะ, อัตตา เหมวดี"
     ],
     [
      "Mit",
-     "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie"
+     "Yasushi Kitajima, ชาติชาย ชินศรี, Poe Mamhe Thar, นพพันธ์ บุญใหญ่"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=iv15pVtCjK0",
-   "link": "https://www.themoviedb.org/movie/1198746",
-   "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
+   "trailer": "https://www.youtube.com/watch?v=aUQXzjauqio",
+   "link": "https://www.themoviedb.org/movie/1319522",
+   "bild": "https://image.tmdb.org/t/p/w500/ai1aZhF6NZ5LqHWxX1GziBN8luj.jpg",
+   "news": []
+  },
+  "movie-1241803": {
+   "titel": "Les Misérables",
+   "original": "Les Misérables",
+   "leitsatz": null,
+   "handlung": "Nach 19 Jahren im Gefängnis, verurteilt wegen eines gestohlenen Brotes, kommt Jean Valjean frei. Unter falschem Namen beginnt er ein neues Leben. Als die todkranke Fabrikarbeiterin Fantine ihn um Hilfe bittet, verspricht er ihr, für ihre Tochter Cosette zu sorgen. Das Mädchen wächst bei den Thénardiers auf, die es ausbeuten und misshandeln.  Valjean nimmt Cosette zu sich und zieht sie auf wie seine eigene Tochter. Doch Inspektor Javert lässt nicht locker und will ihn um jeden Preis zurück hinter Gitter bringen. Im aufständischen Paris werden schließlich Valjean, Javert, Cosette und ihr geliebter Marius in die Wirren einer Gesellschaft im Umbruch hineingezogen.",
+   "genres": [
+    "Historie",
+    "Liebesfilm",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 58 Min"
+    ],
+    [
+     "Regie",
+     "Fred Cavayé"
+    ],
+    [
+     "Mit",
+     "Vincent Lindon, Tahar Rahim, Camille Cottin, Benjamin Lavernhe"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=PyBTjrK43Hg",
+   "link": "https://www.themoviedb.org/movie/1241803",
+   "bild": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
    "news": []
   },
   "movie-947493": {
@@ -3290,32 +3148,65 @@
     }
    ]
   },
-  "movie-1319522": {
-   "titel": "Gohan – Drei Leben auf vier Pfoten",
-   "original": "โกฮัง..หัวใจโกโฮม",
+  "movie-1198746": {
+   "titel": "Above the Below",
+   "original": "Above the Below",
    "leitsatz": null,
-   "handlung": "Der Streuner Gohan (Kori) wechselt im Laufe seines Lebens immer wieder den Besitzer und verbringt mehr als zehn Jahre bei unterschiedlichen Menschen. Dabei erlebt er verschiedene Formen des Zusammenlebens mit seinen jeweiligen Bezugspersonen – von gemeinsamen glücklichen Momenten bis zu schwierigen Zeiten. Jede neue Station bringt Veränderungen und Abschiede mit sich, während Gohan immer wieder Teil eines anderen Zuhauses wird.",
+   "handlung": "Sechzig Meilen über der Erde gerät eine Raumkapsel außer Kontrolle. An Board kämpfen Kapitän Jackson und seine beiden Mitastronauten Brooks und Rhodes verzweifelt darum, den Absturz zu verhindern - doch die Kapsel schlägt in den endlosen Weiten des Ozeans auf.",
    "genres": [
-    "Drama"
+    "Action",
+    "Thriller",
+    "Science Fiction"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "2 Std 25 Min"
+     "1 Std 27 Min"
     ],
     [
      "Regie",
-     "นัฐวุฒิ พูนพิริยะ, อัตตา เหมวดี"
+     "Martin Owen, Idris Elba"
     ],
     [
      "Mit",
-     "Yasushi Kitajima, ชาติชาย ชินศรี, Poe Mamhe Thar, นพพันธ์ บุญใหญ่"
+     "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=aUQXzjauqio",
-   "link": "https://www.themoviedb.org/movie/1319522",
-   "bild": "https://image.tmdb.org/t/p/w500/ai1aZhF6NZ5LqHWxX1GziBN8luj.jpg",
+   "trailer": "https://www.youtube.com/watch?v=iv15pVtCjK0",
+   "link": "https://www.themoviedb.org/movie/1198746",
+   "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
    "news": []
+  },
+  "movie-1316999": {
+   "titel": "Tangles – Durcheinander",
+   "original": "Tangles",
+   "leitsatz": null,
+   "handlung": "A young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Komödie",
+    "Historie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 42 Min"
+    ],
+    [
+     "Regie",
+     "Leah Nelson"
+    ],
+    [
+     "Mit",
+     "Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston, Samira Wiley"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=rP58f4PPOwY",
+   "link": "https://www.themoviedb.org/movie/1316999",
+   "bild": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+   "news": [],
+   "sprache": "en"
   },
   "movie-1466228": {
    "titel": "The Comeback King",
@@ -3350,6 +3241,39 @@
     }
    ],
    "sprache": "en"
+  },
+  "movie-1471224": {
+   "titel": "Verdächtig nette Nachbarn",
+   "original": "Le Crime du 3e étage",
+   "leitsatz": null,
+   "handlung": "Ein Ehepaar, ein Romanautor und Professor an der Sorbonne, weltbekannter Experte für Alfred Hitchcock. Ihr eintöniger Tagesablauf wird auf den Kopf gestellt, als sie beginnt, ihren exzentrischen Nachbarn, einen Schauspieler, des Mordes an seiner Frau zu verdächtigen.",
+   "genres": [
+    "Komödie",
+    "Drama",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 46 Min"
+    ],
+    [
+     "Regie",
+     "Rémi Bezançon"
+    ],
+    [
+     "Mit",
+     "Gilles Lellouche, Laetitia Casta, Guillaume Gallienne, Isabel Aimé González Sola"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.5 / 10"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/movie/1471224",
+   "bild": "https://image.tmdb.org/t/p/w500/5FHAlQPHFyJEIN1UOxsADog1KUy.jpg",
+   "news": []
   },
   "movie-1603262": {
    "titel": "Everest: The Other Side",
@@ -3387,39 +3311,6 @@
    ],
    "sprache": "en"
   },
-  "movie-1241803": {
-   "titel": "Les Misérables",
-   "original": "Les Misérables",
-   "leitsatz": null,
-   "handlung": "Nach 19 Jahren im Gefängnis, verurteilt wegen eines gestohlenen Brotes, kommt Jean Valjean frei. Unter falschem Namen beginnt er ein neues Leben. Als die todkranke Fabrikarbeiterin Fantine ihn um Hilfe bittet, verspricht er ihr, für ihre Tochter Cosette zu sorgen. Das Mädchen wächst bei den Thénardiers auf, die es ausbeuten und misshandeln.  Valjean nimmt Cosette zu sich und zieht sie auf wie seine eigene Tochter. Doch Inspektor Javert lässt nicht locker und will ihn um jeden Preis zurück hinter Gitter bringen. Im aufständischen Paris werden schließlich Valjean, Javert, Cosette und ihr geliebter Marius in die Wirren einer Gesellschaft im Umbruch hineingezogen.",
-   "genres": [
-    "Historie",
-    "Liebesfilm",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 58 Min"
-    ],
-    [
-     "Regie",
-     "Fred Cavayé"
-    ],
-    [
-     "Mit",
-     "Vincent Lindon, Tahar Rahim, Camille Cottin, Benjamin Lavernhe"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=PyBTjrK43Hg",
-   "link": "https://www.themoviedb.org/movie/1241803",
-   "bild": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
-   "news": []
-  },
   "tv-224377": {
    "titel": "Harry Potter",
    "original": "Harry Potter",
@@ -3435,6 +3326,10 @@
      "1 Staffel, 1 Folgen"
     ],
     [
+     "Von",
+     "Francesca Gardiner"
+    ],
+    [
      "Mit",
      "Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow"
     ],
@@ -3447,6 +3342,13 @@
    "link": "https://www.themoviedb.org/tv/224377",
    "bild": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
    "news": [
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "Harry Potter Officially Drops 3 Free Releases Tomorrow",
+     "link": "https://collider.com/harry-potter-free-audiobooks-audible-libraries-hbo-premiere/",
+     "datum": "2026-11-30T14:45:12.000Z"
+    },
     {
      "quelle": "Collider",
      "art": "film",
@@ -3474,13 +3376,6 @@
      "titel": "J.K. Rowling’s Foreword Officially Removed From Bestselling Harry Potter Companion Book",
      "link": "https://collider.com/harry-potter-jk-rowling-foreword-removed-harry-a-history/",
      "datum": "2026-11-27T13:31:12.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Harry Potter-Star Warwick Davis, der Professor Flitwick spielt, äußert sich dazu, dass er der einzige Schauspieler aus den Filmen ist, der in der HBO-Serie mitwirkt: \"Es ist eine Ehre\"",
-     "link": "https://www.moviepilot.de/news/harry-potter-star-warwick-davis-professor-flitwick-serie-1165699",
-     "datum": "2026-11-27T10:00:00.000Z"
     }
    ]
   },
@@ -3514,6 +3409,13 @@
    "link": "https://www.themoviedb.org/tv/288672",
    "bild": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
    "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Deutsche Serienstarts im Dezember 2026 - Teil 1: „Maxton Hall“, „Only Murders in the Building“, „Pride and Prejudice“",
+     "link": "https://www.serienjunkies.de/news/serien/deutsche-serienstarts-im-dezember-2026-teil-maxton-hall-only-murders-in-the-building-pride-and-prejudice-94615492.html",
+     "datum": "2026-11-30T15:00:00.000Z"
+    },
     {
      "quelle": "Serienjunkies",
      "art": "film",
@@ -3600,7 +3502,7 @@
      "Netflix"
     ]
    ],
-   "trailer": null,
+   "trailer": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
    "link": "https://www.themoviedb.org/tv/270596",
    "bild": "https://image.tmdb.org/t/p/w500/jhYhx8vR2tFf83D8yb9rwpRlpCb.jpg",
    "news": [
@@ -3612,30 +3514,6 @@
      "datum": "2026-11-24T15:00:00.000Z"
     }
    ],
-   "sprache": "en"
-  },
-  "tv-335251": {
-   "titel": "Sztuka oszustwa",
-   "original": "Sztuka oszustwa",
-   "leitsatz": null,
-   "handlung": "The series tells the extraordinary story of Joanna Segelström, a key figure in one of the biggest art market scandals. The influential art dealer is accused of orchestrating one of Europe’s most extensive art-related Ponzi schemes and causing massive financial losses for hundreds of people.",
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 3 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO Max"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/335251",
-   "bild": "https://image.tmdb.org/t/p/w500/q1E5HTPqClJuRcxVHb8tdC0bt50.jpg",
-   "news": [],
    "sprache": "en"
   },
   "tv-341600": {
@@ -3663,6 +3541,38 @@
    "trailer": "https://www.youtube.com/watch?v=ylYSnvZEH0Y",
    "link": "https://www.themoviedb.org/tv/341600",
    "bild": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-274395": {
+   "titel": "The Land",
+   "original": "The Land",
+   "leitsatz": null,
+   "handlung": "The story of two families, in which the high-stakes drama plays out not only on the field but also in the front offices of this NFL franchise, as a loyal fanbase wants a winning season now ... or face big changes if they don't.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 10 Folgen"
+    ],
+    [
+     "Von",
+     "Dan Fogelman"
+    ],
+    [
+     "Mit",
+     "Christopher Meloni, Mandy Moore, Chace Crawford, Sam Corlett"
+    ],
+    [
+     "Sender/Dienst",
+     "Hulu"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_xnU6YVrCpA",
+   "link": "https://www.themoviedb.org/tv/274395",
+   "bild": "https://image.tmdb.org/t/p/w500/klcJ21KUgkDFQBQuECYr2FJYR5z.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -3742,38 +3652,6 @@
     }
    ]
   },
-  "tv-274395": {
-   "titel": "The Land",
-   "original": "The Land",
-   "leitsatz": null,
-   "handlung": "The story of two families, in which the high-stakes drama plays out not only on the field but also in the front offices of this NFL franchise, as a loyal fanbase wants a winning season now ... or face big changes if they don't.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 10 Folgen"
-    ],
-    [
-     "Von",
-     "Dan Fogelman"
-    ],
-    [
-     "Mit",
-     "Christopher Meloni, Mandy Moore, Chace Crawford, Sam Corlett"
-    ],
-    [
-     "Sender/Dienst",
-     "Hulu"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_xnU6YVrCpA",
-   "link": "https://www.themoviedb.org/tv/274395",
-   "bild": "https://image.tmdb.org/t/p/w500/klcJ21KUgkDFQBQuECYr2FJYR5z.jpg",
-   "news": [],
-   "sprache": "en"
-  },
   "tv-285887": {
    "titel": "Bloodaxe",
    "original": "Bloodaxe",
@@ -3805,29 +3683,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
    "news": [],
    "sprache": "en"
-  },
-  "tv-341960": {
-   "titel": "Der verfluchte Zoo",
-   "original": "Den forbandede dyrepark",
-   "leitsatz": null,
-   "handlung": "2007 eröffnet in der dänischen Stadt Næstved ein kleiner Zoo. Vier Jahre später sind infolge von Ereignissen rund um den Park drei Menschen tot.",
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 2 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO Max"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/341960",
-   "bild": "https://image.tmdb.org/t/p/w500/9ncTYz8H8LaqkClfiXMuNq3vlPe.jpg",
-   "news": []
   },
   "tv-334919": {
    "titel": "Call the Midwife: Sisters in Arms",
@@ -3894,31 +3749,31 @@
    "news": [],
    "sprache": "en"
   },
-  "tv-341492": {
-   "titel": "Alan Carr's Great Big Bucket List",
-   "original": "Alan Carr's Great Big Bucket List",
+  "tv-337600": {
+   "titel": "¿El chico que robó miles de millones?",
+   "original": "¿El chico que robó miles de millones?",
    "leitsatz": null,
-   "handlung": "This series sees Alan and some of his comic friends embark on an international mission to road-test classic 'bucket list' experiences, determining which of them are truly 'try before you die' — and which should never be spoken of again…",
+   "handlung": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
    "genres": [
-    "Reality"
+    "Dokumentarfilm"
    ],
    "fakten": [
     [
      "Umfang",
-     "1 Staffel, 4 Folgen"
+     "1 Staffel, 3 Folgen"
     ],
     [
      "Mit",
-     "Alan Carr"
+     "Sam Bankman-Fried"
     ],
     [
      "Sender/Dienst",
      "Prime Video"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=WyQ5-rJ-wAY",
-   "link": "https://www.themoviedb.org/tv/341492",
-   "bild": "https://image.tmdb.org/t/p/w500/nb2igvS4qWtWHqsiJeEBeHizIfc.jpg",
+   "trailer": "https://www.youtube.com/watch?v=mrAqd_Yxq00",
+   "link": "https://www.themoviedb.org/tv/337600",
+   "bild": "https://image.tmdb.org/t/p/w500/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -4061,43 +3916,6 @@
    "trailer": null,
    "link": "https://www.themoviedb.org/tv/4419",
    "bild": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
-   "news": []
-  },
-  "tv-387": {
-   "titel": "SpongeBob Schwammkopf",
-   "original": "SpongeBob SquarePants",
-   "leitsatz": null,
-   "handlung": "Unter dem Meeresspiegel in der kleinen Stadt Bikini Bottom haben sich viele Seelebewesen häuslich eingerichtet. Die liebenswürdigste aller Kreaturen ist SpongeBob Schwammkopf. Er lebt in einer Ananas zusammen mit seinem Haustier, der Schnecke Gary, und arbeitet in dem Fast-Food-Restaurant Krosse Krabbe. In seiner Nachbarschaft wohnen der griesgrämige Thaddäus Tentakel und der begeisterungsfähige, aber dumme Seestern Patrick Star. In jeder Folge stürzen sich SpongeBob und seine Freunde in neue, haarsträubende Aktivitäten.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Familie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "18 Staffeln, 661 Folgen"
-    ],
-    [
-     "Von",
-     "Stephen Hillenburg"
-    ],
-    [
-     "Mit",
-     "Tom Kenny, Bill Fagerbakke, Rodger Bumpass, Clancy Brown"
-    ],
-    [
-     "Sender/Dienst",
-     "Nickelodeon"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.7 / 10"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/387",
-   "bild": "https://image.tmdb.org/t/p/w500/37xMwqkyfREmO94Do4hqmehwo35.jpg",
    "news": []
   },
   "tv-1416": {
@@ -4251,42 +4069,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "news": []
   },
-  "tv-456": {
-   "titel": "Die Simpsons",
-   "original": "The Simpsons",
-   "leitsatz": null,
-   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
-   "genres": [
-    "Animation",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "38 Staffeln, 816 Folgen"
-    ],
-    [
-     "Von",
-     "Matt Groening"
-    ],
-    [
-     "Mit",
-     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
-    ],
-    [
-     "Sender/Dienst",
-     "FOX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
-   "link": "https://www.themoviedb.org/tv/456",
-   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
-   "news": []
-  },
   "tv-549": {
    "titel": "Law & Order",
    "original": "Law & Order",
@@ -4330,6 +4112,42 @@
      "datum": "2026-11-13T13:45:00.000Z"
     }
    ]
+  },
+  "tv-456": {
+   "titel": "Die Simpsons",
+   "original": "The Simpsons",
+   "leitsatz": null,
+   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "genres": [
+    "Animation",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "38 Staffeln, 816 Folgen"
+    ],
+    [
+     "Von",
+     "Matt Groening"
+    ],
+    [
+     "Mit",
+     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
+    ],
+    [
+     "Sender/Dienst",
+     "FOX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
+   "link": "https://www.themoviedb.org/tv/456",
+   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
+   "news": []
   },
   "tv-1877": {
    "titel": "Phineas und Ferb",
@@ -4441,6 +4259,41 @@
      "datum": "2026-11-18T08:11:00.000Z"
     }
    ]
+  },
+  "tv-45140": {
+   "titel": "Teen Titans Go!",
+   "original": "Teen Titans Go!",
+   "leitsatz": null,
+   "handlung": "Die \"Teen Titans\" sind fünf jugendliche Superhelden, die Ihre Heimatstadt Jump City vor Bösewichten und Monstern beschützen. Robin, Starfire, Beast Boy, Raven und Cyborg bringen immer wieder ihre eigenen Stärken ein, stehen sich bei der Verbrechensbekämpfung aber auch immer wieder selber im Weg.",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Komödie",
+    "Familie",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "10 Staffeln, 454 Folgen"
+    ],
+    [
+     "Mit",
+     "Scott Menville, Greg Cipes, Khary Payton, Tara Strong"
+    ],
+    [
+     "Sender/Dienst",
+     "Cartoon Network"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.4 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2Cwksub4wdE",
+   "link": "https://www.themoviedb.org/tv/45140",
+   "bild": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
+   "news": []
   },
   "tv-153312": {
    "titel": "Tulsa King",
@@ -4586,6 +4439,39 @@
     }
    ]
   },
+  "tv-45790": {
+   "titel": "JoJo's Bizarre Adventure",
+   "original": "ジョジョの奇妙な冒険",
+   "leitsatz": null,
+   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 202 Folgen"
+    ],
+    [
+     "Mit",
+     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix, TOKYO MX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.6 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
+   "link": "https://www.themoviedb.org/tv/45790",
+   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "news": []
+  },
   "tv-58841": {
    "titel": "Chicago P.D.",
    "original": "Chicago P.D.",
@@ -4620,39 +4506,6 @@
    "trailer": "https://www.youtube.com/watch?v=NZcr9IFS9R0",
    "link": "https://www.themoviedb.org/tv/58841",
    "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
-   "news": []
-  },
-  "tv-45790": {
-   "titel": "JoJo's Bizarre Adventure",
-   "original": "ジョジョの奇妙な冒険",
-   "leitsatz": null,
-   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 202 Folgen"
-    ],
-    [
-     "Mit",
-     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix, TOKYO MX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.6 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
-   "link": "https://www.themoviedb.org/tv/45790",
-   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
    "news": []
   },
   "tv-65334": {
@@ -4724,43 +4577,6 @@
    "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
    "link": "https://www.themoviedb.org/tv/30983",
    "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
-   "news": []
-  },
-  "tv-80748": {
-   "titel": "FBI",
-   "original": "FBI",
-   "leitsatz": null,
-   "handlung": "Die Agenten des New Yorker Büro des FBI arbeiten rund um die Uhr daran, die Stadt und ihr Land vor Terror, organisiertem Verbrechen und fremden Spionen zu beschützen. Unter der Leitung von Special Agent in Charge Dana Mosier setzt sich ihr Team aus verschiedenen Spezialisten mit einzigartigen Fähigkeiten zusammen.",
-   "genres": [
-    "Krimi",
-    "Action & Adventure",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "9 Staffeln, 167 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf, Craig Turk"
-    ],
-    [
-     "Mit",
-     "Missy Peregrym, Zeeko Zaki, John Boyd, Jeremy Sisto"
-    ],
-    [
-     "Sender/Dienst",
-     "CBS"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=r-btgaBL6-4",
-   "link": "https://www.themoviedb.org/tv/80748",
-   "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
    "news": []
   }
  }
