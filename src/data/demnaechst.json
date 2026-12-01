@@ -1,40 +1,7 @@
 {
- "von": "2026-11-28",
- "bis": "2027-03-30",
+ "von": "2026-11-29",
+ "bis": "2027-03-31",
  "eintraege": [
-  {
-   "id": "tv-341600-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Salish's 12 Games of Christmas",
-   "datum": "2026-11-28",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/341600",
-   "info": "tv-341600"
-  },
-  {
-   "id": "tv-45140-s9-2026-11-28",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Teen Titans Go!",
-   "datum": "2026-11-28",
-   "text": "Staffel 9 · Folgen 50–52",
-   "jahr": "2013",
-   "bild": "https://image.tmdb.org/t/p/w342/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
-   "anbieter": [
-    "Netflix",
-    "WOW",
-    "Sky Go",
-    "HBO Max"
-   ],
-   "link": "https://www.themoviedb.org/tv/45140",
-   "info": "tv-45140"
-  },
   {
    "id": "tv-456-s38-2026-11-29",
    "art": "serie",
@@ -87,7 +54,7 @@
    "id": "tv-337600-s1",
    "art": "serie",
    "typ": "serienstart",
-   "titel": "¿El chico que robó miles de millones?",
+   "titel": "The Boy Who Stole Billions",
    "datum": "2026-11-30",
    "text": "Neue Serie",
    "jahr": "2026",
@@ -173,6 +140,19 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1301248",
    "info": "movie-1301248"
+  },
+  {
+   "id": "movie-1198746-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Above the Below",
+   "datum": "2026-12-03",
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1198746",
+   "info": "movie-1198746"
   },
   {
    "id": "movie-1084728-kino",
@@ -579,6 +559,21 @@
    "info": "tv-81723"
   },
   {
+   "id": "tv-337372-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Eşref Tek",
+   "datum": "2026-12-15",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/n9WeNMhAhdkg30vL4VXMSnBBT3J.jpg",
+   "anbieter": [
+    "Amazon Prime Video"
+   ],
+   "link": "https://www.themoviedb.org/tv/337372",
+   "info": "tv-337372"
+  },
+  {
    "id": "movie-1003596-kino",
    "art": "film",
    "typ": "kino",
@@ -603,6 +598,21 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1170608",
    "info": "movie-1170608"
+  },
+  {
+   "id": "tv-289729-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Fremde Erde",
+   "datum": "2026-12-17",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/289729",
+   "info": "tv-289729"
   },
   {
    "id": "movie-1404684-kino",
@@ -1327,19 +1337,6 @@
    "info": "movie-1517333"
   },
   {
-   "id": "movie-615121-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "The Thomas Crown Affair",
-   "datum": "2027-03-04",
-   "text": "Kinostart",
-   "jahr": "2027",
-   "bild": "https://image.tmdb.org/t/p/w342/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/615121",
-   "info": "movie-615121"
-  },
-  {
    "id": "movie-1297467-kino",
    "art": "film",
    "typ": "kino",
@@ -1431,13 +1428,20 @@
     ],
     [
      "TMDB-Wertung",
-     "8.5 / 10"
+     "8.4 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=6S1CDWZfuM0",
    "link": "https://www.themoviedb.org/movie/969681",
    "bild": "https://image.tmdb.org/t/p/w500/h2R2dPbIyjxXorGL6V8Mau01hJy.jpg",
    "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "Watch the ‘Spider-Man: Brand New Day’ VFX Supervisor Explain Why You Sometimes Have to Shoot Footage You Know You Won’t Use",
+     "link": "https://www.indiewire.com/features/craft/spider-man-brand-new-day-vfx-craft-roundtables-1235231648/",
+     "datum": "2026-11-30T23:30:00.000Z"
+    },
     {
      "quelle": "Moviepilot",
      "art": "film",
@@ -1465,13 +1469,6 @@
      "titel": "‘Spider-Man: Brand New Day’ Re-Release: First Look At Rosario Dawson As Night Nurse In Deleted Scene",
      "link": "https://deadline.com/2026/11/spider-man-brand-new-day-rosario-dawson-nurse-deleted-scene-1237229518/",
      "datum": "2026-11-19T21:15:43.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Spider-Man: Brand New Day kommt in Kürze zu Netflix: Das steckt hinter der Streaming-Sensation",
-     "link": "https://www.moviepilot.de/news/spider-man-brand-new-day-netflix-start-1165155",
-     "datum": "2026-11-19T04:00:00.000Z"
     }
    ]
   },
@@ -1504,6 +1501,20 @@
    "bild": "https://image.tmdb.org/t/p/w500/1zqWkLwC1zLBBBtIWzmkmWeMWnT.jpg",
    "news": [
     {
+     "quelle": "Variety",
+     "art": "film",
+     "titel": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
+     "link": "https://variety.com/2026/film/news/avengers-doomsday-opening-scene-highest-stakes-secret-war-1236961587/",
+     "datum": "2026-12-01T02:17:32.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Avengers: Doomsday’ Directors Tease First Scene  Reveal \"There’s A Reason\" No MCU Movies Until ‘Secret Wars’",
+     "link": "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/",
+     "datum": "2026-12-01T01:30:00.000Z"
+    },
+    {
      "quelle": "Collider",
      "art": "film",
      "titel": "‘Avengers: Doomsday’ Officially Confirms the Name of Victor Von Doom’s Son in New Footage",
@@ -1523,20 +1534,6 @@
      "titel": "Denis Villeneuve \"Deeply Disappointed\" Disney Put ‘Avengers: Doomsday’ Against ‘Dune 3’",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-dune-3-avengers-doomsday-dunesday-date-1236764139/",
      "datum": "2026-11-27T17:04:10.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Avengers: Doomsday bricht gewaltigen Rekord: Das hat kein anderer Disney-Film geschafft",
-     "link": "https://www.moviepilot.de/news/avengers-doomsday-finaler-trailer-rekord-1165654",
-     "datum": "2026-11-25T07:45:00.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘Avengers: Doomsday’ Final Trailer Clocks 563M Views, Best Ever For Disney; 2nd Most Viewed Of All-Time",
-     "link": "https://deadline.com/2026/11/avengers-doomsday-final-trailer-viewership-record-1237232943/",
-     "datum": "2026-11-24T23:31:33.000Z"
     }
    ]
   },
@@ -1632,7 +1629,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.5 / 10"
+     "7.6 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
@@ -1763,6 +1760,34 @@
     }
    ]
   },
+  "movie-1078446": {
+   "titel": "Violent Night - Eine Tödliche Bescherung",
+   "original": "Violent Night 2",
+   "leitsatz": null,
+   "handlung": "Ausgerechnet Santa Claus (David Harbour) vergisst die Bedeutung der wahren Weihnacht und landet somit auf der Liste der Unartigen. Seiner Magie beraubt, muss er einer quirligen Gruppe von Shopping-Center-Mitarbeitern helfen, sich gegen brutale Gangster zu behaupten. Unterstützt von Mrs. Claus (die Emmy- und Golden-Globe-nominierte Kristen Bell) und bewaffnet mit dem Skull Crusher, garantiert er den Gangstern und ihrem Anführer Mason (der Emmy- und Golden-Globe-nominierte Jared Harris) eine tödliche Bescherung.",
+   "genres": [
+    "Action",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 50 Min"
+    ],
+    [
+     "Regie",
+     "Tommy Wirkola"
+    ],
+    [
+     "Mit",
+     "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KsgHHcqzAys",
+   "link": "https://www.themoviedb.org/movie/1078446",
+   "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+   "news": []
+  },
   "movie-1401459": {
    "titel": "Fjord",
    "original": "Fjord",
@@ -1786,7 +1811,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.3 / 10"
+     "7.2 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=1sgx7uhZ_Ug",
@@ -1829,34 +1854,6 @@
      "datum": "2026-11-08T03:50:26.000Z"
     }
    ]
-  },
-  "movie-1078446": {
-   "titel": "Violent Night - Eine Tödliche Bescherung",
-   "original": "Violent Night 2",
-   "leitsatz": null,
-   "handlung": "Ausgerechnet Santa Claus (David Harbour) vergisst die Bedeutung der wahren Weihnacht und landet somit auf der Liste der Unartigen. Seiner Magie beraubt, muss er einer quirligen Gruppe von Shopping-Center-Mitarbeitern helfen, sich gegen brutale Gangster zu behaupten. Unterstützt von Mrs. Claus (die Emmy- und Golden-Globe-nominierte Kristen Bell) und bewaffnet mit dem Skull Crusher, garantiert er den Gangstern und ihrem Anführer Mason (der Emmy- und Golden-Globe-nominierte Jared Harris) eine tödliche Bescherung.",
-   "genres": [
-    "Action",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 50 Min"
-    ],
-    [
-     "Regie",
-     "Tommy Wirkola"
-    ],
-    [
-     "Mit",
-     "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KsgHHcqzAys",
-   "link": "https://www.themoviedb.org/movie/1078446",
-   "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
-   "news": []
   },
   "movie-1301248": {
    "titel": "2 Aile Arasında",
@@ -2015,7 +2012,8 @@
    "leitsatz": null,
    "handlung": "Eine erschütternde Geschichte von Hingabe, Verdammnis und dem Teufel im Inneren.",
    "genres": [
-    "Horror"
+    "Horror",
+    "Fantasy"
    ],
    "fakten": [
     [
@@ -2200,6 +2198,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/miiSSAn8STrbQZvd4i1TCPfZtU9.jpg",
    "news": [
     {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "Virginie Efira on the ‘All of a Sudden’ Whiteboard Scene, Long Takes with Hamaguchi, and Extreme Roles Like with Verhoeven",
+     "link": "https://www.indiewire.com/features/podcast/virgine-efira-screen-talk-interview-all-of-a-sudden-1235231627/",
+     "datum": "2026-11-30T19:29:28.000Z"
+    },
+    {
      "quelle": "Deadline",
      "art": "film",
      "titel": "‘All Of A Sudden’ Arrives, ‘Elsinore’ Expands In Dense Indie Weekend Ahead Of Gotham Awards  Specialty Box Office",
@@ -2226,13 +2231,6 @@
      "titel": "‘All of a Sudden’ Review: Ryusuke Hamaguchi’s Long and Thoughtful Plea for a More Hopeful Future",
      "link": "https://www.indiewire.com/criticism/movies/all-of-a-sudden-movie-review-ryusuke-hamaguchi-1235193798/",
      "datum": "2026-11-25T14:30:52.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Ryūsuke Hamaguchi’s ‘All Of A Sudden’ To Open AFI Silver’s 2026 European Union Film Showcase — Full Lineup",
-     "link": "https://deadline.com/2026/11/afi-silver-european-showcase-2026-full-lineup-1237218391/",
-     "datum": "2026-11-10T20:00:00.000Z"
     }
    ]
   },
@@ -2350,7 +2348,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.3 / 10"
+     "7.4 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=6E28mNqDIQU",
@@ -2849,6 +2847,32 @@
    "news": [],
    "sprache": "en"
   },
+  "movie-1288438": {
+   "titel": "Godzilla x Kong: Supernova",
+   "original": "Godzilla x Kong: Supernova",
+   "leitsatz": null,
+   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Abenteuer"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Grant Sputore"
+    ],
+    [
+     "Mit",
+     "Kaitlyn Dever, Dan Stevens, Jack O'Connell, Delroy Lindo"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
+   "link": "https://www.themoviedb.org/movie/1288438",
+   "bild": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
+   "news": [],
+   "sprache": "en"
+  },
   "movie-1496491": {
    "titel": "Comédie Française",
    "original": "De la Comédie-Française",
@@ -2879,32 +2903,6 @@
    "link": "https://www.themoviedb.org/movie/1496491",
    "bild": "https://image.tmdb.org/t/p/w500/tmfj0vwLuFRPeyGXWAYCyZ2zxHQ.jpg",
    "news": []
-  },
-  "movie-1288438": {
-   "titel": "Godzilla x Kong: Supernova",
-   "original": "Godzilla x Kong: Supernova",
-   "leitsatz": null,
-   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
-   "genres": [
-    "Science Fiction",
-    "Action",
-    "Abenteuer"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Grant Sputore"
-    ],
-    [
-     "Mit",
-     "Kaitlyn Dever, Dan Stevens, Jack O'Connell, Delroy Lindo"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
-   "link": "https://www.themoviedb.org/movie/1288438",
-   "bild": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
-   "news": [],
-   "sprache": "en"
   },
   "movie-1074074": {
    "titel": "The Beloved - Mein liebster Mensch",
@@ -2965,6 +2963,47 @@
    "link": "https://www.themoviedb.org/movie/615121",
    "bild": "https://image.tmdb.org/t/p/w500/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
    "news": []
+  },
+  "movie-947493": {
+   "titel": "Iron Boy",
+   "original": "Le Corset",
+   "leitsatz": null,
+   "handlung": "Im ländlichen Frankreich versucht der 10-jährige Christophe, auf dem elterlichen Bauernhof den Erwartungen seines strengen und distanzierten Vaters gerecht zu werden. Doch der Junge beginnt, sich ohne Vorwarnung nach vorne zu beugen und zusammenzubrechen – auf dem Traktor, in der Schule, beim Abendessen... Ein Arzt findet die Lösung: Christophe muss ein eisernes Korsett tragen, um aufrecht stehen zu können. Gezwungen, sein Leben abseits des Bauernhofs neu zu gestalten, entdeckt Christophe eine neue Leidenschaft für Musik, lernt eine neue Freundin kennen und lässt sich von ihr zu seinem ersten Streich verleiten. Doch wird all das wirklich das wieder ins Lot bringen, was aus dem Gleichgewicht geraten ist?",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Familie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 30 Min"
+    ],
+    [
+     "Regie",
+     "Louis Clichy"
+    ],
+    [
+     "Mit",
+     "Gary Clichy, Rod Paradot, Dimitri Colas, Aurélie Vassort"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=o8C3_DgvKPw",
+   "link": "https://www.themoviedb.org/movie/947493",
+   "bild": "https://image.tmdb.org/t/p/w500/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
+   "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Iron Boy’ Trailer: Beloved Animated Feature Oscar Contender Throws a Whole Watercolor World Out of Whack",
+     "link": "https://www.indiewire.com/news/trailers/iron-boy-trailer-louis-clichy-animated-feature-oscar-1235226851/",
+     "datum": "2026-11-11T16:00:00.000Z"
+    }
+   ]
   },
   "movie-920167": {
    "titel": "Witch on the Holy Night",
@@ -3106,47 +3145,6 @@
    "link": "https://www.themoviedb.org/movie/1241803",
    "bild": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
    "news": []
-  },
-  "movie-947493": {
-   "titel": "Iron Boy",
-   "original": "Le Corset",
-   "leitsatz": null,
-   "handlung": "Im ländlichen Frankreich versucht der 10-jährige Christophe, auf dem elterlichen Bauernhof den Erwartungen seines strengen und distanzierten Vaters gerecht zu werden. Doch der Junge beginnt, sich ohne Vorwarnung nach vorne zu beugen und zusammenzubrechen – auf dem Traktor, in der Schule, beim Abendessen... Ein Arzt findet die Lösung: Christophe muss ein eisernes Korsett tragen, um aufrecht stehen zu können. Gezwungen, sein Leben abseits des Bauernhofs neu zu gestalten, entdeckt Christophe eine neue Leidenschaft für Musik, lernt eine neue Freundin kennen und lässt sich von ihr zu seinem ersten Streich verleiten. Doch wird all das wirklich das wieder ins Lot bringen, was aus dem Gleichgewicht geraten ist?",
-   "genres": [
-    "Animation",
-    "Drama",
-    "Familie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 30 Min"
-    ],
-    [
-     "Regie",
-     "Louis Clichy"
-    ],
-    [
-     "Mit",
-     "Gary Clichy, Rod Paradot, Dimitri Colas, Aurélie Vassort"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=o8C3_DgvKPw",
-   "link": "https://www.themoviedb.org/movie/947493",
-   "bild": "https://image.tmdb.org/t/p/w500/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
-   "news": [
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘Iron Boy’ Trailer: Beloved Animated Feature Oscar Contender Throws a Whole Watercolor World Out of Whack",
-     "link": "https://www.indiewire.com/news/trailers/iron-boy-trailer-louis-clichy-animated-feature-oscar-1235226851/",
-     "datum": "2026-11-11T16:00:00.000Z"
-    }
-   ]
   },
   "movie-1198746": {
    "titel": "Above the Below",
@@ -3300,15 +3298,40 @@
    "trailer": "https://www.youtube.com/watch?v=q6XUlPdTuto",
    "link": "https://www.themoviedb.org/movie/1603262",
    "bild": "https://image.tmdb.org/t/p/w500/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Steep Height? No Sweat: ‘Everest: The Other Side’s Jim Morrison And Jimmy Chin Rappel Down Side Of West Hollywood Building [Video]",
-     "link": "https://deadline.com/2026/10/everest-the-other-side-director-and-star-rappel-down-building-1237210694/",
-     "datum": "2026-11-01T00:26:17.000Z"
-    }
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-337372": {
+   "titel": "Eşref Tek",
+   "original": "Eşref Tek",
+   "leitsatz": null,
+   "handlung": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
+   "genres": [
+    "Action & Adventure",
+    "Krimi"
    ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Ethem Özışık"
+    ],
+    [
+     "Mit",
+     "Çağatay Ulusoy, Aybüke Pusat, Görkem Sevindik, Kübra Balcan"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=uSOD8_uyJb8",
+   "link": "https://www.themoviedb.org/tv/337372",
+   "bild": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+   "news": [],
    "sprache": "en"
   },
   "tv-224377": {
@@ -3379,60 +3402,6 @@
     }
    ]
   },
-  "tv-288672": {
-   "titel": "Stolz und Vorurteil",
-   "original": "Pride and Prejudice",
-   "leitsatz": null,
-   "handlung": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Von",
-     "Dolly Alderton"
-    ],
-    [
-     "Mit",
-     "Emma Corrin, Jack Lowden, Olivia Colman, Rufus Sewell"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KuRYRhP6kag",
-   "link": "https://www.themoviedb.org/tv/288672",
-   "bild": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Deutsche Serienstarts im Dezember 2026 - Teil 1: „Maxton Hall“, „Only Murders in the Building“, „Pride and Prejudice“",
-     "link": "https://www.serienjunkies.de/news/serien/deutsche-serienstarts-im-dezember-2026-teil-maxton-hall-only-murders-in-the-building-pride-and-prejudice-94615492.html",
-     "datum": "2026-11-30T15:00:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "WatchList: „Trinity“, „Stolz und Vorurteil“ und Brad Birds Ray Gunn",
-     "link": "https://www.serienjunkies.de/news/serien/watchlist-trinity-stolz-und-vorurteil-und-brad-birds-ray-gunn-94613912.html",
-     "datum": "2026-11-29T17:15:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "’Pride and Prejudice’s 10-Part Spin-Off Is the Perfect Binge Before Its Christmas Special",
-     "link": "https://collider.com/britbox-pride-and-prejudice-replacement-the-other-bennet-sister-christmas-special/",
-     "datum": "2026-11-18T19:41:34.000Z"
-    }
-   ],
-   "sprache": "en"
-  },
   "tv-294607": {
    "titel": "Trinity",
    "original": "Trinity",
@@ -3471,6 +3440,103 @@
      "titel": "Netflix’s ‘Trinity’ Sets December Release Date, Drops Tense New Trailer (TV News Roundup)",
      "link": "https://variety.com/2026/tv/news/tv-news-roundup-week-of-nov-2-1236937906/",
      "datum": "2026-11-04T19:22:55.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "tv-288672": {
+   "titel": "Stolz und Vorurteil",
+   "original": "Pride and Prejudice",
+   "leitsatz": null,
+   "handlung": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 6 Folgen"
+    ],
+    [
+     "Von",
+     "Dolly Alderton"
+    ],
+    [
+     "Mit",
+     "Emma Corrin, Jack Lowden, Olivia Colman, Rufus Sewell"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KuRYRhP6kag",
+   "link": "https://www.themoviedb.org/tv/288672",
+   "bild": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "„Stolz und Vorurteil“: Autorin streicht Mr.-Darcy-Badeszene im nassen Hemd",
+     "link": "https://www.serienjunkies.de/news/storys/stolz-und-vorurteil-netflix-streicht-mr-darcy-badeszene-zr-94614519.html",
+     "datum": "2026-11-30T17:30:00.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Deutsche Serienstarts im Dezember 2026 - Teil 1: „Maxton Hall“, „Only Murders in the Building“, „Pride and Prejudice“",
+     "link": "https://www.serienjunkies.de/news/serien/deutsche-serienstarts-im-dezember-2026-teil-maxton-hall-only-murders-in-the-building-pride-and-prejudice-94615492.html",
+     "datum": "2026-11-30T15:00:00.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "WatchList: „Trinity“, „Stolz und Vorurteil“ und Brad Birds Ray Gunn",
+     "link": "https://www.serienjunkies.de/news/serien/watchlist-trinity-stolz-und-vorurteil-und-brad-birds-ray-gunn-94613912.html",
+     "datum": "2026-11-29T17:15:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "’Pride and Prejudice’s 10-Part Spin-Off Is the Perfect Binge Before Its Christmas Special",
+     "link": "https://collider.com/britbox-pride-and-prejudice-replacement-the-other-bennet-sister-christmas-special/",
+     "datum": "2026-11-18T19:41:34.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "tv-337600": {
+   "titel": "The Boy Who Stole Billions",
+   "original": "The Boy Who Stole Billions",
+   "leitsatz": null,
+   "handlung": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 3 Folgen"
+    ],
+    [
+     "Mit",
+     "Sam Bankman-Fried"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=mrAqd_Yxq00",
+   "link": "https://www.themoviedb.org/tv/337600",
+   "bild": "https://image.tmdb.org/t/p/w500/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+   "news": [
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘The Boy Who Stole Billions?’ Director Explains the Title’s Question Mark",
+     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-boy-who-stole-billions-director-explains-question-mark-1236765087/",
+     "datum": "2026-11-30T23:11:09.000Z"
     }
    ],
    "sprache": "en"
@@ -3514,34 +3580,6 @@
      "datum": "2026-11-24T15:00:00.000Z"
     }
    ],
-   "sprache": "en"
-  },
-  "tv-341600": {
-   "titel": "Salish's 12 Games of Christmas",
-   "original": "Salish's 12 Games of Christmas",
-   "leitsatz": null,
-   "handlung": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it’s too late?",
-   "genres": [
-    "Reality"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 7 Folgen"
-    ],
-    [
-     "Mit",
-     "Salish Matter, Jordan Matter, Payton Myler, Elliana Walmsley"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=ylYSnvZEH0Y",
-   "link": "https://www.themoviedb.org/tv/341600",
-   "bild": "https://image.tmdb.org/t/p/w500/qDasTvECXJIDtfTG45s7caEKYGG.jpg",
-   "news": [],
    "sprache": "en"
   },
   "tv-274395": {
@@ -3749,31 +3787,35 @@
    "news": [],
    "sprache": "en"
   },
-  "tv-337600": {
-   "titel": "¿El chico que robó miles de millones?",
-   "original": "¿El chico que robó miles de millones?",
+  "tv-289729": {
+   "titel": "Fremde Erde",
+   "original": "Unaccustomed Earth",
    "leitsatz": null,
-   "handlung": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
+   "handlung": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
    "genres": [
-    "Dokumentarfilm"
+    "Drama"
    ],
    "fakten": [
     [
      "Umfang",
-     "1 Staffel, 3 Folgen"
+     "1 Staffel, 1 Folgen"
+    ],
+    [
+     "Von",
+     "Nisha Ganatra"
     ],
     [
      "Mit",
-     "Sam Bankman-Fried"
+     "Freida Pinto, சித்தார்த், Indraneil Sengupta, Parveen Kaur"
     ],
     [
      "Sender/Dienst",
-     "Prime Video"
+     "Netflix"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=mrAqd_Yxq00",
-   "link": "https://www.themoviedb.org/tv/337600",
-   "bild": "https://image.tmdb.org/t/p/w500/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
+   "trailer": "https://www.youtube.com/watch?v=2UUB54kGsKM",
+   "link": "https://www.themoviedb.org/tv/289729",
+   "bild": "https://image.tmdb.org/t/p/w500/woKoBzADQDl6roxcCERAnGLgYf9.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -3961,158 +4003,6 @@
     }
    ]
   },
-  "tv-81723": {
-   "titel": "The Gilded Age",
-   "original": "The Gilded Age",
-   "leitsatz": null,
-   "handlung": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "5 Staffeln, 33 Folgen"
-    ],
-    [
-     "Von",
-     "Julian Fellowes"
-    ],
-    [
-     "Mit",
-     "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.7 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
-   "link": "https://www.themoviedb.org/tv/81723",
-   "bild": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Für alle Fans von „Downton Abbey“: „The Gilded Age“ wird für Staffel 5 von HBO verlängert",
-     "link": "https://www.serienjunkies.de/news/serien/fuer-alle-fans-von-downton-abbey-the-gilded-age-wird-fuer-staffel-von-hbo-verlaengert-94599441.html",
-     "datum": "2026-11-20T07:50:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Officially Gets Massive Expansion at HBO",
-     "link": "https://collider.com/the-gilded-age-season-5-renewed-hbo/",
-     "datum": "2026-11-19T19:37:15.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Renewed for Fifth Season Following Ratings Boom",
-     "link": "https://www.indiewire.com/news/breaking-news/gilded-age-renewed-for-fifth-season-hbo-1235229564/",
-     "datum": "2026-11-19T19:00:00.000Z"
-    },
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Is Serving Up Ambition and Shame in Season 4 Return",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-ambition-shame-season-4-analysis-1236751042/",
-     "datum": "2026-11-09T19:12:37.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Season 4 Debuts To Series’ Best Premiere Audience Yet",
-     "link": "https://deadline.com/2026/11/the-gilded-age-season-4-premiere-audience-record-hbo-1237214741/",
-     "datum": "2026-11-05T20:17:08.000Z"
-    }
-   ]
-  },
-  "tv-2734": {
-   "titel": "Law & Order: Special Victims Unit",
-   "original": "Law & Order: Special Victims Unit",
-   "leitsatz": null,
-   "handlung": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Mystery"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "28 Staffeln, 602 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf"
-    ],
-    [
-     "Mit",
-     "Mariska Hargitay, Ice-T, Kelli Giddish, Peter Scanavino"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=O53wYUc_fA4",
-   "link": "https://www.themoviedb.org/tv/2734",
-   "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-   "news": []
-  },
-  "tv-549": {
-   "titel": "Law & Order",
-   "original": "Law & Order",
-   "leitsatz": null,
-   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "26 Staffeln, 552 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf"
-    ],
-    [
-     "Mit",
-     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
-   "link": "https://www.themoviedb.org/tv/549",
-   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
-     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
-     "datum": "2026-11-13T13:45:00.000Z"
-    }
-   ]
-  },
   "tv-456": {
    "titel": "Die Simpsons",
    "original": "The Simpsons",
@@ -4187,6 +4077,50 @@
    "bild": "https://image.tmdb.org/t/p/w500/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
    "news": []
   },
+  "tv-549": {
+   "titel": "Law & Order",
+   "original": "Law & Order",
+   "leitsatz": null,
+   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
+   "genres": [
+    "Krimi",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "26 Staffeln, 552 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf"
+    ],
+    [
+     "Mit",
+     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.3 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
+   "link": "https://www.themoviedb.org/tv/549",
+   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
+     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
+     "datum": "2026-11-13T13:45:00.000Z"
+    }
+   ]
+  },
   "tv-4614": {
    "titel": "Navy CIS",
    "original": "NCIS",
@@ -4259,41 +4193,6 @@
      "datum": "2026-11-18T08:11:00.000Z"
     }
    ]
-  },
-  "tv-45140": {
-   "titel": "Teen Titans Go!",
-   "original": "Teen Titans Go!",
-   "leitsatz": null,
-   "handlung": "Die \"Teen Titans\" sind fünf jugendliche Superhelden, die Ihre Heimatstadt Jump City vor Bösewichten und Monstern beschützen. Robin, Starfire, Beast Boy, Raven und Cyborg bringen immer wieder ihre eigenen Stärken ein, stehen sich bei der Verbrechensbekämpfung aber auch immer wieder selber im Weg.",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Komödie",
-    "Familie",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "10 Staffeln, 454 Folgen"
-    ],
-    [
-     "Mit",
-     "Scott Menville, Greg Cipes, Khary Payton, Tara Strong"
-    ],
-    [
-     "Sender/Dienst",
-     "Cartoon Network"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.4 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2Cwksub4wdE",
-   "link": "https://www.themoviedb.org/tv/45140",
-   "bild": "https://image.tmdb.org/t/p/w500/kPKAigYUlWRpnfo4Ptiwlz4FWXU.jpg",
-   "news": []
   },
   "tv-153312": {
    "titel": "Tulsa King",
@@ -4382,6 +4281,40 @@
    "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
    "news": []
   },
+  "tv-30983": {
+   "titel": "Detektiv Conan",
+   "original": "名探偵コナン",
+   "leitsatz": null,
+   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
+   "genres": [
+    "Animation",
+    "Krimi",
+    "Mystery",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 1225 Folgen"
+    ],
+    [
+     "Mit",
+     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
+    ],
+    [
+     "Sender/Dienst",
+     "YTV"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
+   "link": "https://www.themoviedb.org/tv/30983",
+   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
+   "news": []
+  },
   "tv-44006": {
    "titel": "Chicago Fire",
    "original": "Chicago Fire",
@@ -4439,39 +4372,6 @@
     }
    ]
   },
-  "tv-45790": {
-   "titel": "JoJo's Bizarre Adventure",
-   "original": "ジョジョの奇妙な冒険",
-   "leitsatz": null,
-   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 202 Folgen"
-    ],
-    [
-     "Mit",
-     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix, TOKYO MX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.6 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
-   "link": "https://www.themoviedb.org/tv/45790",
-   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-   "news": []
-  },
   "tv-58841": {
    "titel": "Chicago P.D.",
    "original": "Chicago P.D.",
@@ -4506,6 +4406,39 @@
    "trailer": "https://www.youtube.com/watch?v=NZcr9IFS9R0",
    "link": "https://www.themoviedb.org/tv/58841",
    "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
+   "news": []
+  },
+  "tv-45790": {
+   "titel": "JoJo's Bizarre Adventure",
+   "original": "ジョジョの奇妙な冒険",
+   "leitsatz": null,
+   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 202 Folgen"
+    ],
+    [
+     "Mit",
+     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix, TOKYO MX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.6 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
+   "link": "https://www.themoviedb.org/tv/45790",
+   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
    "news": []
   },
   "tv-65334": {
@@ -4545,39 +4478,113 @@
    "bild": "https://image.tmdb.org/t/p/w500/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
    "news": []
   },
-  "tv-30983": {
-   "titel": "Detektiv Conan",
-   "original": "名探偵コナン",
+  "tv-2734": {
+   "titel": "Law & Order: Special Victims Unit",
+   "original": "Law & Order: Special Victims Unit",
    "leitsatz": null,
-   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
+   "handlung": "Bei Polizei und Staatsanwaltschaft gelten Sexualverbrechen als besonders abscheulich. In New York City gehören die engagierten Detectives, die in diesen brutalen Fällen ermitteln, zur Sondereinheit für Sexualdelikte. Dies sind ihre Geschichten. Innerhalb der New Yorker Polizei gibt es eine Sondereinheit, die Special Victims Unit. Die Fälle, die das SVU untersucht, beschränken sich ausschließlich auf Sexualdelikte und Verbrechen an Kindern",
    "genres": [
-    "Animation",
     "Krimi",
-    "Mystery",
-    "Komödie"
+    "Drama",
+    "Mystery"
    ],
    "fakten": [
     [
      "Umfang",
-     "1 Staffel, 1221 Folgen"
+     "28 Staffeln, 602 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf"
     ],
     [
      "Mit",
-     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
+     "Mariska Hargitay, Ice-T, Kelli Giddish, Peter Scanavino"
     ],
     [
      "Sender/Dienst",
-     "YTV"
+     "NBC"
     ],
     [
      "TMDB-Wertung",
      "8.0 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
-   "link": "https://www.themoviedb.org/tv/30983",
-   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
+   "trailer": "https://www.youtube.com/watch?v=O53wYUc_fA4",
+   "link": "https://www.themoviedb.org/tv/2734",
+   "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "news": []
+  },
+  "tv-81723": {
+   "titel": "The Gilded Age",
+   "original": "The Gilded Age",
+   "leitsatz": null,
+   "handlung": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 33 Folgen"
+    ],
+    [
+     "Von",
+     "Julian Fellowes"
+    ],
+    [
+     "Mit",
+     "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.7 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
+   "link": "https://www.themoviedb.org/tv/81723",
+   "bild": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Für alle Fans von „Downton Abbey“: „The Gilded Age“ wird für Staffel 5 von HBO verlängert",
+     "link": "https://www.serienjunkies.de/news/serien/fuer-alle-fans-von-downton-abbey-the-gilded-age-wird-fuer-staffel-von-hbo-verlaengert-94599441.html",
+     "datum": "2026-11-20T07:50:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Officially Gets Massive Expansion at HBO",
+     "link": "https://collider.com/the-gilded-age-season-5-renewed-hbo/",
+     "datum": "2026-11-19T19:37:15.000Z"
+    },
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Renewed for Fifth Season Following Ratings Boom",
+     "link": "https://www.indiewire.com/news/breaking-news/gilded-age-renewed-for-fifth-season-hbo-1235229564/",
+     "datum": "2026-11-19T19:00:00.000Z"
+    },
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Is Serving Up Ambition and Shame in Season 4 Return",
+     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-ambition-shame-season-4-analysis-1236751042/",
+     "datum": "2026-11-09T19:12:37.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Season 4 Debuts To Series’ Best Premiere Audience Yet",
+     "link": "https://deadline.com/2026/11/the-gilded-age-season-4-premiere-audience-record-hbo-1237214741/",
+     "datum": "2026-11-05T20:17:08.000Z"
+    }
+   ]
   }
  }
 }
