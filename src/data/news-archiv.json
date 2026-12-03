@@ -1,5 +1,831 @@
 [
  {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "7 HBO Drama Shows With No Bad Seasons, Ranked",
+  "link": "https://collider.com/hbo-drama-shows-no-bad-seasons-ranked/",
+  "datum": "2026-12-03T04:01:12.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "‘X-Files’ Creator Officially Confirms a Spin-Off Revival Is in the Works",
+  "link": "https://collider.com/millennium-revival-chris-carter-x-files-frank-black/",
+  "datum": "2026-12-03T04:00:12.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "Denis Villeneuve Was Manifesting a Robert Pattinson Collaboration Way Before ‘Dune’ and James Bond",
+  "link": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-collab-dune-james-bond-1236766601/",
+  "datum": "2026-12-03T03:52:28.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "How Disney Brought Holiday Magic (and Some ‘Dancing With the Stars’) to New York City",
+  "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/disney-holiday-magic-new-york-amber-glenn-pentatonix-1236767993/",
+  "datum": "2026-12-03T03:41:51.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
+  "link": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+  "datum": "2026-12-03T03:04:43.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "‘Chicago Fire’ Star’s Long-Awaited Sequel Officially Sets 2027 Release Date",
+  "link": "https://collider.com/the-family-stone-2-release-date-november-2027/",
+  "datum": "2026-12-03T03:01:12.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "David Fincher Officially Teases His Retirement From Filmmaking",
+  "link": "https://collider.com/the-further-mis-adventures-of-cliff-booth-david-fincher-last-movie/",
+  "datum": "2026-12-03T02:30:12.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "Star Wars Officially Brings Back Boba Fett in 1 Week",
+  "link": "https://collider.com/star-wars-the-book-of-boba-fett-comic-issue-7-release-date-december-2026/",
+  "datum": "2026-12-03T02:15:12.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "‘Scrubs’: Zach Braff  Showrunner Aseem Batra On The Moving Sam Lloyd Tribute That Brought Back So Many Favorites  Who May Do Encore",
+  "link": "https://deadline.com/2026/12/scrubs-zach-braff-aseem-batra-sam-lloyd-tribute-interview-1237238115/",
+  "datum": "2026-12-03T02:07:32.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "The 10 Best Epic Movies in Film History, Ranked",
+  "link": "https://collider.com/best-epic-movies-film-history/",
+  "datum": "2026-12-03T02:03:12.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "What’s Coming to Tubi in December 2026",
+  "link": "https://variety.com/2026/film/news/new-tubi-movies-tv-shows-1236046975/",
+  "datum": "2026-12-03T02:03:00.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "Chuck Lorre Calls Tech Takeover of Hollywood \"A Little Unnerving\"",
+  "link": "https://www.hollywoodreporter.com/tv/tv-news/chuck-lorre-interview-charlie-sheen-graham-bensinger-1236768234/",
+  "datum": "2026-12-03T02:00:40.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "Forget 'Dune: Part Three,' Rebecca Ferguson's New Fantasy Film Officially Takes Over Streaming",
+  "link": "https://collider.com/rebecca-ferguson-the-magic-faraway-tree-streaming-success-hbo-max-november-2026/",
+  "datum": "2026-12-03T02:00:12.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "‘Abbott Elementary’ At Disneyland: Behind The Scenes As Cast Films 100th Episode At Happiest Place On Earth",
+  "link": "https://deadline.com/2026/12/abbott-elementary-behind-the-scenes-100th-episode-disneyland-1237238767/",
+  "datum": "2026-12-03T02:00:00.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "Chi McBride Tributes: Bryan Fuller, Harlan Coben, Bow Wow  More Remember \"Comedic Genius\"",
+  "link": "https://deadline.com/2026/12/chi-mcbride-tributes-bryan-fuller-1237238867/",
+  "datum": "2026-12-03T01:58:45.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "Oscar Contender ‘André Is An Idiot’ Documents One-Of-A-Kind Individual Who Responded To Cancer In Funniest Way",
+  "link": "https://deadline.com/2026/12/andre-is-an-idiot-director-tony-benna-interview-1237239114/",
+  "datum": "2026-12-03T01:53:00.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "‘Sherlock’ Star’s Near-Perfect Tearjerker Officially Lands 108% Box Office Boost",
+  "link": "https://collider.com/andrew-scott-elsinore-box-office-1-million/",
+  "datum": "2026-12-03T01:45:12.000Z"
+ },
+ {
+  "quelle": "VGC",
+  "art": "spiel",
+  "titel": "GTA 6 Nova Auto Junkyard safe code: How to find and open the safe",
+  "link": "https://www.videogameschronicle.com/guide/gta-6-nova-auto-junkyard-safe-code/",
+  "datum": "2026-12-03T01:36:53.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "Apple TV’s 6-Episode Crime Thriller Is the Perfect 'Broadchurch' Replacement",
+  "link": "https://collider.com/broadchurch-replacement-series-last-seen-apple-tv-thriller/",
+  "datum": "2026-12-03T01:36:12.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "‘Behemoth!’ Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra",
+  "link": "https://www.hollywoodreporter.com/movies/movie-news/behemoth-filmmaker-tony-gilroy-los-angeles-chamber-orchestra-1236768191/",
+  "datum": "2026-12-03T01:31:07.000Z"
+ },
+ {
+  "quelle": "Collider",
+  "art": "film",
+  "titel": "Zach Braff Reveals Why ‘Scrubs’ 200th Episode Brought Back This Forgotten Patient",
+  "link": "https://collider.com/scrubs-zach-braff-honoring-sam-lloyds-ted-in-scrubs-landmark-200th-episode/",
+  "datum": "2026-12-03T01:30:12.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "‘Scrubs’ Hits 200 Episodes With a Touching Tribute to a Former Colleague",
+  "link": "https://www.hollywoodreporter.com/tv/tv-features/scrubs-200th-episode-zach-braff-sam-lloyd-1236767677/",
+  "datum": "2026-12-03T01:30:00.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "Elle Fanning and Gus Wenner Are Engaged",
+  "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/elle-fanning-gus-wenner-engaged-1236768201/",
+  "datum": "2026-12-03T01:18:50.000Z"
+ },
+ {
+  "quelle": "VGC",
+  "art": "spiel",
+  "titel": "GTA 6 Janjak’s Garage safe code: How to find and open the safe",
+  "link": "https://www.videogameschronicle.com/guide/gta-6-janjaks-garage-safe-code/",
+  "datum": "2026-12-03T01:16:15.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "Paul Walter Hauser and Amy Boland Hauser Join ‘Renovating Hope’ Documentary as Executive Producers",
+  "link": "https://variety.com/2026/film/news/paul-walter-hauser-renovating-hope-1236963862/",
+  "datum": "2026-12-03T01:11:09.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "Christopher Nolan Says Emily Blunt ‘Told Me Shut Up’ on ‘Oppenheimer’ Set Due to ‘Unhelpful’ Directing: ‘She Wasn’t Wrong’",
+  "link": "https://variety.com/2026/film/news/christopher-nolan-emily-blunt-shut-up-oppenheimer-set-1236963812/",
+  "datum": "2026-12-03T00:44:46.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "Frank Marshall Remembers Mike Love: ‘He Wrote About a California the Whole World Wanted to Live In’",
+  "link": "https://variety.com/2026/music/news/mike-love-frank-marshall-appreciation-beach-boys-1236963773/",
+  "datum": "2026-12-03T00:40:15.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "Previewing the Big Four Guilds’ Noms: What Is and Isn’t Eligible — and What Will Be Nominated?",
+  "link": "https://www.hollywoodreporter.com/movies/movie-news/previewing-big-four-guilds-noms-1236766610/",
+  "datum": "2026-12-03T00:36:48.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Rockstar Games Considered a Third Protagonist for GTA 6, and Fans Have Apparently Discovered References to It",
+  "link": "https://www.ign.com/articles/rockstar-games-considered-a-third-protagonist-for-gta-6-and-fans-have-apparently-discovered-references-to-it",
+  "datum": "2026-12-03T00:32:49.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "Adrienne Kennedy Dies: Celebrated Black Playwright Whose Belated Broadway Debut Made Headlines Was 95",
+  "link": "https://deadline.com/2026/12/adrienne-kennedy-dead-1237238994/",
+  "datum": "2026-12-03T00:24:20.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "‘It Felt Like a Gut Punch’ — Former id Software Devs Say Devastating Xbox Layoffs Were Completely Unexpected Due to Team’s Small Size",
+  "link": "https://www.ign.com/articles/it-felt-like-a-gut-punch-former-id-software-devs-say-devastating-xbox-layoffs-were-completely-unexpected-due-to-teams-small-size",
+  "datum": "2026-12-03T00:11:29.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "‘Chicken Shop Date’ Turned Down Joe Biden and Kamala Harris; Amelia Dimoldenberg ‘Didn’t Want to Be Part of an Election Campaign’",
+  "link": "https://variety.com/2026/tv/news/chicken-shop-date-turned-down-joe-biden-kamala-harris-1236963298/",
+  "datum": "2026-12-03T00:01:00.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "Watch the ‘Club Kid’ Casting Director Explain Why Jordan Firstman’s Close Friends Still Had to Audition",
+  "link": "https://www.indiewire.com/features/craft/club-kid-casting-director-craft-roundtables-1235232600/",
+  "datum": "2026-12-03T00:00:00.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "Ben Proudfoot Is Back in the Oscars Game, This Time With the Help of Steph Curry and Josh Allen",
+  "link": "https://www.hollywoodreporter.com/movies/movie-features/ben-proudfoot-oscars-steph-curry-josh-allen-1236768125/",
+  "datum": "2026-12-02T23:39:19.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "Chi McBride, Veteran Actor and ‘Hawaii Five-O’ Star, Dies at 65",
+  "link": "https://www.hollywoodreporter.com/news/general-news/chi-mcbride-dead-hawaii-five-o-1236768075/",
+  "datum": "2026-12-02T23:38:55.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "Maceo Parker Dies: Influential Funk Architect Who Played Sax For James Brown, Parliament  Prince Was 83",
+  "link": "https://deadline.com/2026/12/maceo-parker-dead-funk-sax-player-1237238788/",
+  "datum": "2026-12-02T23:34:43.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "‘You Can Shut Your Eyes, but You Can’t Shut Your Ears’: Watch Our Sound Roundtable Break Down the Best Audio Storytelling of 2026",
+  "link": "https://www.indiewire.com/features/craft/indiewire-craft-roundtables-sound-panel-watch-1235232616/",
+  "datum": "2026-12-02T23:30:00.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "How to Watch the Rockefeller Center Christmas Tree Lighting, With Performances from Cynthia Erivo, Kelly Clarkson and More",
+  "link": "https://variety.com/2026/tv/news/rockefeller-christmas-tree-lighting-2026-livestream-online-free-1236963684/",
+  "datum": "2026-12-02T23:19:12.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Turtle Beach Is Doing a Scavenger Hunt Inside GTA 6, And You Can Win $25,000 IRL",
+  "link": "https://www.ign.com/articles/turtle-beach-is-doing-a-scavenger-hunt-inside-gta-6-and-you-can-win-25000-irl",
+  "datum": "2026-12-02T23:18:43.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "103-Year-Old Woman Competes in Tekken 8 Tournament Against Fellow Senior Citizens",
+  "link": "https://www.ign.com/articles/103-year-old-woman-competes-in-tekken-8-tournament-against-fellow-senior-citizens",
+  "datum": "2026-12-02T23:08:40.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "‘How To Kill A Crime Writer’: M. Dickson Murder Mystery Series In Works At NBC",
+  "link": "https://deadline.com/2026/12/how-to-kill-a-crime-writer-m-dickson-nbc-series-1237238933/",
+  "datum": "2026-12-02T23:00:00.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "In the Dystopia of ‘Azul,’ a Boy and His Robot Dog Search for His Father in Cartel-Bloodied Mexico",
+  "link": "https://variety.com/2026/film/features/azul-young-man-robot-dog-1236962832/",
+  "datum": "2026-12-02T22:51:22.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "‘The Gilded Age’s Denée Benton Is \"Lobbying\" The Writers’ Room To Include U.S. History’s First Black Drag Queen",
+  "link": "https://deadline.com/2026/12/the-gilded-age-denee-benton-lobbying-first-black-drag-queen-1237238890/",
+  "datum": "2026-12-02T22:43:39.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "‘Power: Origins’ Teaser Trailer Reveals Ghost  Tommy Are Gunning For Kanan’s Empire; Premiere Window Set",
+  "link": "https://deadline.com/2026/12/power-origins-teaser-trailer-premiere-window-1237238807/",
+  "datum": "2026-12-02T22:42:03.000Z"
+ },
+ {
+  "quelle": "The Hollywood Reporter",
+  "art": "film",
+  "titel": "The Biggest Revelations From Angie Martinez’s 30-Year-Old ‘Tupac Tapes’ Interview",
+  "link": "https://www.hollywoodreporter.com/tv/tv-features/tupac-tapes-interview-revelations-angie-martinez-1236767700/",
+  "datum": "2026-12-02T22:40:09.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "Chi McBride, ‘Hawaii Five-0’ and ‘Boston Public’ Actor, Dies at 65",
+  "link": "https://variety.com/2026/tv/news/chi-mcbride-dead-hawaii-five-o-1236963635/",
+  "datum": "2026-12-02T22:32:39.000Z"
+ },
+ {
+  "quelle": "Variety",
+  "art": "film",
+  "titel": "Japanese Fertility Horror ‘In the Box’ Wins ATF x EST N8 Horror Pitch in Singapore (EXCLUSIVE)",
+  "link": "https://variety.com/2026/film/markets-festivals/japanese-fertility-horror-in-the-box-wins-atf-est-n8-horror-pitch-1236963700/",
+  "datum": "2026-12-02T22:26:07.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Get a 1,000W Peak 48V Electric Bike With 28mph Top Speed and 80-Mile Range for $254 This Holiday",
+  "link": "https://www.ign.com/articles/urlife-e20-1000w-48v-adult-electric-bike-deal-december-2026",
+  "datum": "2026-12-02T22:05:00.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
+  "link": "https://deadline.com/2026/12/behemoth-tony-gilroy-la-chamber-orchestra-2027-gala-honoree-1237238806/",
+  "datum": "2026-12-02T22:01:08.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "GOP Senator Puts Hold On Trump’s Nominee To The FCC",
+  "link": "https://deadline.com/2026/12/trump-fcc-nomination-hold-1237238808/",
+  "datum": "2026-12-02T21:53:34.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Why Is Captain Marvel the Latest Omega-Level Threat Kidnapped by Doctor Doom in Avengers: Doomsday?",
+  "link": "https://www.ign.com/articles/why-is-captain-marvel-the-latest-omega-level-threat-kidnapped-by-doctor-doom-in-avengers-doomsday",
+  "datum": "2026-12-02T21:49:54.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "‘Mystery Science Theater 3000’ Props Are Going Up for Auction, from Puppet Prototypes to Inflatable Moons",
+  "link": "https://www.indiewire.com/features/interviews/mystery-science-theater-3000-auction-joel-hodgson-interview-1235232518/",
+  "datum": "2026-12-02T21:46:13.000Z"
+ },
+ {
+  "quelle": "Deadline",
+  "art": "film",
+  "titel": "Chi McBride Dies: ‘Hawaii Five-0’, ‘Boston Public’ Actor Was 65",
+  "link": "https://deadline.com/2026/12/chi-mcbride-dead-1237238819/",
+  "datum": "2026-12-02T21:43:17.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "Star Wars-Fans diskutieren über neue Alien-Spezies: Sollen das etwa Jawas sein?",
+  "link": "https://www.moviepilot.de/news/star-wars-starfighter-trailer-jawas-gravellins-1165749",
+  "datum": "2026-12-02T21:38:00.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Origins of Light: A Final Fantasy Board Game Preview",
+  "link": "https://www.ign.com/articles/origins-of-light-a-final-fantasy-board-game-preview",
+  "datum": "2026-12-02T21:30:00.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Upcoming Cozy Pet Sim Stars a Real Dog, and Was Inspired by Persona 5",
+  "link": "https://www.ign.com/articles/upcoming-cozy-pet-sim-stars-a-real-dog-and-was-inspired-by-persona-5",
+  "datum": "2026-12-02T21:29:26.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "This Skyrim Mod Manages to Make Killing NPCs Uncomfortably Awkward",
+  "link": "https://www.ign.com/articles/this-skyrim-mod-manages-to-make-killing-npcs-uncomfortably-awkward",
+  "datum": "2026-12-02T21:21:16.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "GTA 6's Music Licensing Costs Have Reportedly Leaked, Rockstar Estimated to Have Spent as Much as $16 Million on Songs",
+  "link": "https://www.ign.com/articles/gta-6s-music-licensing-costs-have-reportedly-leaked-rockstar-estimated-to-have-spent-as-much-as-16-million-on-songs",
+  "datum": "2026-12-02T21:16:08.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "Carter Burwell Scored ‘Wild Horse Nine’ Like a Modern-Day Western",
+  "link": "https://www.indiewire.com/features/craft/carter-burwell-scoring-wild-horse-nine-1235230821/",
+  "datum": "2026-12-02T21:00:00.000Z"
+ },
+ {
+  "quelle": "DWDL",
+  "art": "film",
+  "titel": "Mit Heidi Klum: Netflix adaptiert „Got Talent“ in Deutschland neu",
+  "link": "https://www.dwdl.de/nachrichten/108811/mit_heidi_klum_netflix_adaptiert_got_talent_in_deutschland_neu_/",
+  "datum": "2026-12-02T20:48:00.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "‘Paper Tiger’ Producer Anthony Katagas Knows Only ‘People as Talented and Prepared’ as James Gray and Adam Driver Could Have Made This Movie",
+  "link": "https://www.indiewire.com/features/interviews/paper-tiger-producer-anthony-katagas-james-gray-adam-driver-1235232434/",
+  "datum": "2026-12-02T20:15:00.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "To Make Their ‘Paper Tiger’ Roar, James Gray and Adam Driver Had to First Find a Shared Motivation",
+  "link": "https://www.indiewire.com/features/interviews/paper-tiger-james-gray-adam-driver-shared-motivation-1235232401/",
+  "datum": "2026-12-02T20:00:00.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "\"10 Mal besser als der erste Teil\": Es ist die Fortsetzung eines der größten Klassiker des Action- und Science-Fiction-Kinos",
+  "link": "https://www.moviepilot.de/news/fortsetzung-science-fiction-flucht-aus-la-besser-1160520",
+  "datum": "2026-12-02T19:45:00.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Spider-Man Brand New Day: Post-Credit-Szene des Extended Cut geleakt – Doom schnappt sich den nächsten Avenger",
+  "link": "https://www.play3.de/2026/12/02/spider-man-brand-new-day-post-credit-szene-des-extended-cut-geleakt-doom-schnappt-sich-naechsten-avenger/",
+  "datum": "2026-12-02T19:38:35.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "‘Violent Night 2’ Review: David Harbour Reprises His Ass-Kicking Santa in a Less Jolly, Thematically Incoherent Sequel",
+  "link": "https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/",
+  "datum": "2026-12-02T19:33:49.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Xbox-Offensive: Retail-Konsole als Devkit, weitere Tools und neue Achievement-Regeln angekündigt",
+  "link": "https://www.play3.de/2026/12/02/xbox-retail-konsole-als-devkit-fsr-4-1-2-und-neue-achievement-regeln-angekuendigt/",
+  "datum": "2026-12-02T19:30:15.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "The Violence in ‘Cliff Booth’ Delivers on the Threat Made by ‘Once Upon a Time in Hollywood’",
+  "link": "https://www.indiewire.com/features/commentary/cliff-booth-violence-once-upon-a-time-in-hollywood-analysis-1235231737/",
+  "datum": "2026-12-02T19:30:00.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "‘Project Hail Mary’ Wins 3 National Board of Review Prizes, Including Best Film and Director — See the Full List",
+  "link": "https://www.indiewire.com/awards/results/2026-national-board-of-review-winners-list-1235231905/",
+  "datum": "2026-12-02T19:30:00.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Fate/Extra Record: We Played the Remake’s Alice in Wonderland-Inspired Round 3",
+  "link": "https://www.ign.com/articles/fateextra-record-we-played-the-remakes-alice-in-wonderland-inspired-round-3",
+  "datum": "2026-12-02T19:29:16.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Get a Brand New USA Model Nintendo Switch 2 Console for Just $413 During the AliExpress Holiday Sale",
+  "link": "https://www.ign.com/articles/nintendo-switch-2-console-deal-december-2026",
+  "datum": "2026-12-02T19:20:00.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "Moustache im Test: Glitzerndes Stichspiel mit ständig neuen Regeln und Bart-Trumpf",
+  "link": "https://www.eurogamer.de/moustache-kartenspiel-test",
+  "datum": "2026-12-02T19:00:00.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "GTA 6 Is the Best-Selling Physical Game of 2026 in the United States, Despite Not Having a Disc",
+  "link": "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
+  "datum": "2026-12-02T18:58:20.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Hunting Wives Gets New Desperate Housewife Cast Member for Season 3",
+  "link": "https://www.ign.com/articles/hunting-wives-gets-new-desperate-housewife-cast-member-for-season-3",
+  "datum": "2026-12-02T18:53:32.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Dan Clancy Steps Down as Twitch CEO to Focus on His Own Streams and Challenges of the 'Rise of AI and Social Media'",
+  "link": "https://www.ign.com/articles/dan-clancy-stepping-down-as-twitch-ceo-to-focus-on-his-own-streams-and-issues-he-cares-deeply-about",
+  "datum": "2026-12-02T18:49:13.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "The LEGO Disney Lady and the Tramp Set Brings Spaghetti and Meatballs to a Brick-built World",
+  "link": "https://www.ign.com/articles/lego-disney-lady-and-the-tramp-set-43324-where-to-buy",
+  "datum": "2026-12-02T18:42:47.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Dragon Age 4: Ganz anders geplant – Darrah über frühe Ideen und den Vertrauensbruch mit EA",
+  "link": "https://www.play3.de/2026/12/02/dragon-age-4-ganz-anders-als-the-veilguard-produzent-ueber-fruehe-plaene-und-den-vertrauensbruch-mit-ea/",
+  "datum": "2026-12-02T18:41:06.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Star Wars Starfighter: Ryan Gosling sei Dank? Erster Trailer stellt historischen Lucasfilm-Rekord auf",
+  "link": "https://www.play3.de/2026/12/02/star-wars-starfighter-ryan-gosling-sei-dank-erster-trailer-stellt-historischen-lucasfilm-rekord-auf/",
+  "datum": "2026-12-02T18:38:02.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Cyber Week Is Your Last Chance to Score the Lowest Prices Ever on Alienware OLED Gaming Monitors",
+  "link": "https://www.ign.com/articles/alienware-gaming-monitor-deals-cyber-monday-sale-2026",
+  "datum": "2026-12-02T18:30:00.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Last Chance to Save on These Samsung Nintendo Switch 2 Memory Card Deals During Cyber Week",
+  "link": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-cyber-monday-2026",
+  "datum": "2026-12-02T18:30:00.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "Morgen startet einer dieser ganz besonderen Filme im Kino, wie es sie heute kaum noch gibt",
+  "link": "https://www.moviepilot.de/news/behemoth-film-check-1165744",
+  "datum": "2026-12-02T18:19:00.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "‘Josephine’ Director Beth de Araújo and Stars Gemma Chan and Mason Reeves Bring ‘Radical Authenticity’",
+  "link": "https://www.indiewire.com/features/interviews/josephine-composer-beth-de-araujo-gemma-chan-mason-reeves-1235232304/",
+  "datum": "2026-12-02T18:15:00.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "State of Decay 3: Early-Access-Termin steht endlich fest",
+  "link": "https://www.eurogamer.de/state-of-decay-3-early-access-termin",
+  "datum": "2026-12-02T18:10:40.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "Rupert Grint spielt wieder Ron Weasley: Erstes Bild des großen Harry Potter-Comebacks enthüllt",
+  "link": "https://www.moviepilot.de/news/rupert-grint-spielt-wieder-ron-weasley-erstes-bild-des-grossen-harry-potter-comebacks-enthullt-1165778",
+  "datum": "2026-12-02T18:10:00.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "Finding ‘Josephine’: Beth de Araújo Never Gave Up on Her ‘Taxi Driver’-Inspired Vision of a Hypervigilant 8-Year-Old",
+  "link": "https://www.indiewire.com/features/interviews/inside-making-josephine-taxi-driver-1235231845/",
+  "datum": "2026-12-02T18:00:00.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Today’s Top Deals: Ryzen 7 9800X3D CPU Pokémon Character Guide, and Xbox Gift Cards",
+  "link": "https://www.ign.com/articles/best-deals-for-december-2-2026",
+  "datum": "2026-12-02T18:00:00.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Metro 2039: Neues Video zeigt 18 Minuten Gameplay – und deutet beeindruckenden Umfang an",
+  "link": "https://www.play3.de/2026/12/02/metro-2039-neues-video-zeigt-18-minuten-gameplay-und-offenbart-beeindruckenden-umfang/",
+  "datum": "2026-12-02T17:53:50.000Z"
+ },
+ {
+  "quelle": "IGN",
+  "art": "spiel",
+  "titel": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
+  "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+  "datum": "2026-12-02T17:35:00.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "The One Piece: Actionreicher Trailer enthüllt den Netflix-Starttermin des Anime-Remakes",
+  "link": "https://www.play3.de/2026/12/02/the-one-piece-actionreicher-trailer-enthuellt-den-netflix-starttermin-des-anime-remakes/",
+  "datum": "2026-12-02T17:17:08.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Marvel’s Iron Man: Diesmal aber wirklich\" – die offizielle Enthüllung hat einen Termin",
+  "link": "https://www.play3.de/2026/12/02/marvels-iron-man-diesmal-aber-wirklich-die-offizielle-enthuellung-hat-einen-termin/",
+  "datum": "2026-12-02T17:12:46.000Z"
+ },
+ {
+  "quelle": "VGC",
+  "art": "spiel",
+  "titel": "GTA 6 Photo/Shoot walkthrough: How to complete the mission and get all rewards",
+  "link": "https://www.videogameschronicle.com/guide/gta-6-photo-shoot-walkthrough-how-to-complete-the-mission-and-get-all-rewards/",
+  "datum": "2026-12-02T17:09:52.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "GTA 6: Trotz fehlender Disc – Box-Version sorgt für größten US-Start seit 2023",
+  "link": "https://www.play3.de/2026/12/02/gta-6-trotz-fehlender-disc-box-version-sorgt-fuer-groessten-us-start-seit-2023/",
+  "datum": "2026-12-02T17:07:29.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "The Body Staffel 2 kommt offiziell zu Netflix",
+  "link": "https://www.moviepilot.de/news/the-body-staffel-2-kommt-offiziell-zu-netflix-1165781",
+  "datum": "2026-12-02T17:00:00.000Z"
+ },
+ {
+  "quelle": "VGC",
+  "art": "spiel",
+  "titel": "GTA 6 Fresh Evidence Puzzle Solution: How to complete the puzzle in Fresh Evidence",
+  "link": "https://www.videogameschronicle.com/guide/gta-6-fresh-evidence-puzzle-solution/",
+  "datum": "2026-12-02T16:42:53.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Panzer Dragoon Zwei Remake: Neuauflage des Sega-Klassikers hat endlich einen Release-Termin",
+  "link": "https://www.play3.de/2026/12/02/panzer-dragoon-zwei-remake-neuauflage-des-sega-klassikers-hat-endlich-einen-release-termin/",
+  "datum": "2026-12-02T16:27:43.000Z"
+ },
+ {
+  "quelle": "DWDL",
+  "art": "film",
+  "titel": "Neuer Vorsitzender des WDR-Rundfunkrats gewählt",
+  "link": "https://www.dwdl.de/nachrichten/108810/neuer_vorsitzender_des_wdrrundfunkrats_gewaehlt/",
+  "datum": "2026-12-02T16:26:00.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "State of Decay 3: Neuer Publisher und Early-Access-Termin bestätigt – mit einem Haken für Konsolen",
+  "link": "https://www.play3.de/2026/12/02/state-of-decay-3-neuer-publisher-und-early-access-termin-bestaetigt-mit-einem-haken-fuer-konsolen/",
+  "datum": "2026-12-02T16:20:11.000Z"
+ },
+ {
+  "quelle": "IndieWire",
+  "art": "film",
+  "titel": "Lee Chang-dong Watched ‘Possible Love’ Star Jeon Do-yeon Become ‘More Confident’ and ‘More Free’ Across 20 Years",
+  "link": "https://www.indiewire.com/features/interviews/lee-chang-dong-jeon-do-yeon-performances-1235231952/",
+  "datum": "2026-12-02T16:15:00.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "Kirby and the World Beyond: Game-Key-Card und Preisaufschlag sorgen für Kritik",
+  "link": "https://www.eurogamer.de/kirby-world-beyond-game-key-card-preis",
+  "datum": "2026-12-02T16:08:00.000Z"
+ },
+ {
+  "quelle": "Serienjunkies",
+  "art": "film",
+  "titel": "SJ Weekly: Disney lädt zur Pyjamaparty, Blade Runner zum Replikantentreffen",
+  "link": "https://www.serienjunkies.de/news/serien/sj-weekly-disney-laedt-zur-pyjamaparty-blade-runner-zum-replikantentreffen-94619514.html",
+  "datum": "2026-12-02T16:00:00.000Z"
+ },
+ {
+  "quelle": "DWDL",
+  "art": "film",
+  "titel": "\"Carolin Kebekus Show\" endet, neues Format in Arbeit",
+  "link": "https://www.dwdl.de/nachrichten/108809/carolin_kebekus_show_endet_neues_format_in_arbeit/",
+  "datum": "2026-12-02T16:00:00.000Z"
+ },
+ {
+  "quelle": "VGC",
+  "art": "spiel",
+  "titel": "EA Sports FC is marking late footballer Diogo Jota’s return to Ultimate Team by giving every player his Hero card for free",
+  "link": "https://www.videogameschronicle.com/news/ea-sports-fc-is-marking-late-footballer-diogo-jotas-return-to-ultimate-team-by-giving-every-player-his-hero-card-for-free/",
+  "datum": "2026-12-02T15:51:34.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Absurd Ventures: GTA-Schöpfer findet Publisher für sein neues satirisches Open-World-Action-Adventure",
+  "link": "https://www.play3.de/2026/12/02/absurd-ventures-gta-schoepfer-findet-publisher-fuer-sein-neues-satirisches-open-world-action-adventure/",
+  "datum": "2026-12-02T15:37:55.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "GTA 6: Rockstar feiert weiter Rekorde – und sorgt auf Steam für einen ungewöhnlichen Dämpfer",
+  "link": "https://www.play3.de/2026/12/02/gta-6-rockstar-feiert-weiter-rekorde-und-sorgt-auf-steam-fuer-einen-ungewoehnlichen-daempfer/",
+  "datum": "2026-12-02T15:37:28.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "Steam: Die Anzahl der Spiele mit Einsatz von Gen-AI nimmt weiter zu",
+  "link": "https://www.eurogamer.de/steam-generative-ki-spiele-anstieg",
+  "datum": "2026-12-02T15:13:20.000Z"
+ },
+ {
+  "quelle": "VGC",
+  "art": "spiel",
+  "titel": "Former id Software devs say Xbox’s layoffs were ‘just shocking’ because it was a lean studio with ‘nowhere to cut’",
+  "link": "https://www.videogameschronicle.com/news/former-id-software-devs-say-xboxs-layoffs-were-just-shocking-because-it-was-a-lean-studio-with-nowhere-to-cut/",
+  "datum": "2026-12-02T15:09:29.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "Der erfolgreichste Netflix-Film für Erwachsene war dieses Jahr ein Sci-Fi-Kriegsfilm",
+  "link": "https://www.moviepilot.de/news/der-erfolgreichste-netflix-film-fur-erwachsene-1165776",
+  "datum": "2026-12-02T15:00:00.000Z"
+ },
+ {
+  "quelle": "DWDL",
+  "art": "film",
+  "titel": "Sat.1 arbeitet an weiteren Folgen von \"Richter Alexander Hold\"",
+  "link": "https://www.dwdl.de/nachrichten/108807/sat1_arbeitet_an_weiteren_folgen_von_richter_alexander_hold/",
+  "datum": "2026-12-02T14:58:00.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Switch 2: Nach Kirby-Aufschrei – Drängt Nintendo Publisher zu den Game-Key-Cards?",
+  "link": "https://www.play3.de/2026/12/02/switch-2-nach-kirby-aufschrei-draengt-nintendo-publisher-zu-den-game-key-cards/",
+  "datum": "2026-12-02T14:49:59.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "Steam verzeichnet erstmals einen Umsatzrückgang im November und GTA 6 könnte Schuld daran sein",
+  "link": "https://www.eurogamer.de/steam-umsatzrueckgang-november-gta-6",
+  "datum": "2026-12-02T14:40:30.000Z"
+ },
+ {
+  "quelle": "Serienjunkies",
+  "art": "film",
+  "titel": "Amazons Antwort auf die Power Rangers erhält einen eigenen Film und Starttermin",
+  "link": "https://www.serienjunkies.de/news/film/voltron-film-handlung-kinostart-2027-und-cast-mit-henry-cavill-94619222.html",
+  "datum": "2026-12-02T14:29:14.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "Weihnachten ist gerettet: 6 schöne Studio Ghibli-Meistewerke laufen als Anime-Marathon im Fernsehen",
+  "link": "https://www.moviepilot.de/news/anime-bescherung-zu-weihnachten-13-stunden-marathon-mit-studio-ghibli-meisterwerken-im-free-tv-1165505",
+  "datum": "2026-12-02T14:15:00.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "Eine PvE-DMZ-Playlist hält endlich Einzug in Call of Duty: Modern Warfare 4",
+  "link": "https://www.eurogamer.de/modern-warfare-4-dmz-pve-playlist",
+  "datum": "2026-12-02T14:12:20.000Z"
+ },
+ {
+  "quelle": "Moviepilot",
+  "art": "film",
+  "titel": "Dieser geniale Schauspieltrick von Michael Caine hätte 1000 Filme retten können – inklusive Der Herr der Ringe",
+  "link": "https://www.moviepilot.de/news/dieser-geniale-schauspieltrick-von-michael-caine-hatte-1000-filme-retten-konnen-inklusive-der-herr-der-ringe-1165767",
+  "datum": "2026-12-02T14:00:00.000Z"
+ },
+ {
+  "quelle": "DWDL",
+  "art": "film",
+  "titel": "Spiegel TV Studios schließt eigene Postproduktion",
+  "link": "https://www.dwdl.de/nachrichten/108805/spiegel_tv_studios_schliesst_eigene_postproduktion/",
+  "datum": "2026-12-02T14:00:00.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Dragon Age Inquisition: Wir haben gelogen\" – wie BioWare EA an der Nase herumführte",
+  "link": "https://www.play3.de/2026/12/02/dragon-age-inquisition-wir-haben-gelogen-wie-bioware-ea-an-der-nase-herumfuehrte/",
+  "datum": "2026-12-02T13:58:40.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Rayman Legends Retold im Test-Check: Lohnendes Remake oder überflüssig? Erste Wertungen im Überblick",
+  "link": "https://www.play3.de/2026/12/02/rayman-legends-retold-im-test-check-lohnendes-remake-oder-ueberfluessig-erste-wertungen-im-ueberblick/",
+  "datum": "2026-12-02T13:45:37.000Z"
+ },
+ {
+  "quelle": "Play3",
+  "art": "spiel",
+  "titel": "Fallout 76: Gratis-Update macht C.A.M.P.-Haustiere zu kämpfenden Begleitern – das steckt drin",
+  "link": "https://www.play3.de/2026/12/02/fallout-76-gratis-update-macht-c-a-m-p-haustiere-zu-kaempfenden-begleitern-das-steckt-drin/",
+  "datum": "2026-12-02T13:44:51.000Z"
+ },
+ {
+  "quelle": "Eurogamer.de",
+  "art": "spiel",
+  "titel": "GTA 6 deutet offenbar auf Inhalte mit Feiertagsbezug hin: Spieler entdecken Thanksgiving-Werbung",
+  "link": "https://www.eurogamer.de/gta-6-thanksgiving-werbung-feiertage",
+  "datum": "2026-12-02T13:35:10.000Z"
+ },
+ {
   "quelle": "Variety",
   "art": "film",
   "titel": "Skydance Names Asia-Pacific and MENA Leadership Team as Three Senior Executives Exit",
@@ -793,7 +1619,7 @@
  {
   "quelle": "Serienjunkies",
   "art": "film",
-  "titel": "Zum Tod von Michael Caine sind das seine 7 besten Filme",
+  "titel": "Zum Tod von Michael Caine: Das sind das seine 7 besten Filme",
   "link": "https://www.serienjunkies.de/news/serien/zum-tod-von-michael-caine-sind-das-seine-besten-filme-94618128.html",
   "datum": "2026-12-02T07:42:00.000Z"
  },
@@ -838,13 +1664,6 @@
   "titel": "Subnautica 2: Tar-Trek-Update verursacht Probleme mit alten Spielständen",
   "link": "https://www.pcgames.de/Subnautica-2-Spiel-75276/News/Tar-Trek-Update-sorgt-fuer-Probleme-1561610/",
   "datum": "2026-12-02T07:15:00.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Morgen startet einer dieser ganz besonderen Filme im Kino, wie es sie heute kaum noch gibt",
-  "link": "https://www.moviepilot.de/news/behemoth-film-check-1165744",
-  "datum": "2026-12-02T07:00:00.000Z"
  },
  {
   "quelle": "PC Games",
@@ -936,13 +1755,6 @@
   "titel": "‘My Favorite Murder’ Review: Karen Kilgariff and Georgia Hardstark’s Podcast Gets an HBO Showcase That’s Mostly for Murderinos",
   "link": "https://www.hollywoodreporter.com/tv/tv-reviews/my-favorite-murder-review-hbo-podcast-1236766644/",
   "datum": "2026-12-02T04:12:34.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Star Wars-Fans diskutieren über neue Alien-Spezies: Sollen das etwa Jawas sein?",
-  "link": "https://www.moviepilot.de/news/star-wars-starfighter-trailer-jawas-gravellins-1165749",
-  "datum": "2026-12-02T04:00:00.000Z"
  },
  {
   "quelle": "The Hollywood Reporter",
@@ -1530,27 +2342,6 @@
   "art": "film",
   "titel": "David Greaves Delights in the Surprises — Even with Footage from 1972",
   "link": "https://www.indiewire.com/features/interviews/anne-de-mare-david-greaves-once-upon-a-time-in-harlem-1235231680/",
-  "datum": "2026-12-01T18:15:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
-  "link": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
-  "datum": "2026-12-01T18:15:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Cyber Week Is Your Last Chance to Score the Lowest Prices Ever on Alienware OLED Gaming Monitors",
-  "link": "https://www.ign.com/articles/alienware-gaming-monitor-deals-cyber-monday-sale-2026",
-  "datum": "2026-12-01T18:15:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Last Chance to Save on These Samsung Nintendo Switch 2 Memory Card Deals During Cyber Week",
-  "link": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-cyber-monday-2026",
   "datum": "2026-12-01T18:15:00.000Z"
  },
  {
@@ -3750,13 +4541,6 @@
   "titel": "Trump Posts That He’s \"Working On Legislation To Bring Back Film  TV To United States\"",
   "link": "https://deadline.com/2026/11/trump-says-working-on-legislation-bring-back-film-tv-us-1237235220/",
   "datum": "2026-11-30T12:31:16.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Anime-Bescherung zu Weihnachten: 13 Stunden-Marathon mit Studio Ghibli-Meisterwerken im Free-TV",
-  "link": "https://www.moviepilot.de/news/anime-bescherung-zu-weihnachten-13-stunden-marathon-mit-studio-ghibli-meisterwerken-im-free-tv-1165505",
-  "datum": "2026-11-30T12:30:00.000Z"
  },
  {
   "quelle": "Deadline",
@@ -9342,6 +10126,13 @@
   "art": "spiel",
   "titel": "GTA 6: Eine der nützlichsten Nebenmissionen des Spiels versteckt sich auf einer Toilette",
   "link": "https://www.pcgames.de/GTA-6-Spiel-55239/Tipps/The-Final-Flush-Mission-Walkthrough-Guide-1561160/",
+  "datum": "2026-11-26T12:00:00.000Z"
+ },
+ {
+  "quelle": "Spiegel Kultur",
+  "art": "film",
+  "titel": "»You Can See Everything« über Elizabeth Holmes: Im Kaninchenbau der Vorstellungskraft",
+  "link": "https://www.spiegel.de/kultur/kino/you-can-see-everything-ueber-elizabeth-holmes-im-kaninchenbau-der-vorstellungskraft-a-32e5aa86-ebd6-4e06-9058-e6861321c0d1#ref=rss",
   "datum": "2026-11-26T12:00:00.000Z"
  },
  {
@@ -48753,1041 +49544,5 @@
   "titel": "Johnny Depp Open To Reprising ‘Pirates Of The Caribbean’ Role To \"Send Them Off On A Better Note\"",
   "link": "https://deadline.com/2026/11/johnny-depp-reprising-pirates-of-the-caribbean-role-1237211975/",
   "datum": "2026-11-03T04:29:28.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘Okinawa Saudade’ Review: A Moving Documentary About the Okinawan-Brazilian Community Explores the History of Displacement",
-  "link": "https://www.indiewire.com/criticism/movies/okinawa-saudade-documentary-review-1235225173/",
-  "datum": "2026-11-03T03:42:52.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Disney To Undergo More Layoffs With Divisions Eyeing Up To 20% In Cost Savings",
-  "link": "https://deadline.com/2026/11/disney-more-layoffs-2026-tv-networks-movie-studio-savings-1237211939/",
-  "datum": "2026-11-03T03:29:18.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Mckenna Grace On Declining Nude Scenes: \"I Respect Anybody Who Can, But It’s Terrifying To Me\"",
-  "link": "https://deadline.com/2026/11/mckenna-grace-declining-nude-scenes-1237211838/",
-  "datum": "2026-11-03T03:24:16.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "‘Jimmy’ Review: KJ Apa Expertly Channels James Stewart In An Inspiring Movie That Tells The Story The Beloved Oscar Winning Star Kept To Himself",
-  "link": "https://deadline.com/2026/11/jimmy-review-kj-apa-james-stewart-world-war-2-biopic-1237211897/",
-  "datum": "2026-11-03T03:03:19.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "‘Dancing With The Stars’ Season 35 Recap: Team Dances Shake Up The Competition On Disney Night",
-  "link": "https://deadline.com/2026/11/dancing-with-the-stars-season-35-recap-disney-night-1237211461/",
-  "datum": "2026-11-03T02:58:36.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "‘The Remarried Princess’ Korean Romantic Drama To Release One Day Early On Disney+  Hulu",
-  "link": "https://deadline.com/2026/11/the-remarried-princess-korean-romantic-drama-early-release-1237211813/",
-  "datum": "2026-11-03T02:22:59.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "A Royal Surprise: ‘The Remarried Empress’ Releases One Day Early on Disney+ and Hulu",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/the-remarried-empress-release-early-disney-hulu-1236746504/",
-  "datum": "2026-11-03T02:20:00.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "The Key 2026 Midterm Races Hollywood Is Watching",
-  "link": "https://deadline.com/2026/11/hollywood-midterms-2026-1237173601/",
-  "datum": "2026-11-03T02:15:13.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Inde Navarrette, Michael B. Jordan and Yerin Ha Front David Yurman’s New York-Set Holiday Campaign",
-  "link": "https://www.hollywoodreporter.com/lifestyle/shopping/david-yurman-holiday-2026-inde-navarrette-michael-b-jordan-1236746332/",
-  "datum": "2026-11-03T01:35:51.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "‘Red Before Dawn’ Review: A Road Movie Revisits the Indonesian Revolution in Ways More Didactic Than Climactic",
-  "link": "https://www.hollywoodreporter.com/movies/movie-reviews/red-before-dawn-review-indonesian-film-1236746350/",
-  "datum": "2026-11-03T01:15:23.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "ATT and IndieWire’s Filmmaker Party at AFI Fest Celebrated Filmmakers and Those Who Champion Them",
-  "link": "https://www.indiewire.com/news/events/indiewire-att-afi-fest-filmmaker-party-photos-1235225085/",
-  "datum": "2026-11-03T01:04:27.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "‘Dancing With the Stars’ Disney Night Makes Magic (3 Perfect Scores!) as Group Dances Return, Another Celeb Departs: See the Scores, Who Went Home",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/dwts-season-35-disney-week-8-recap-scores-elimination-1236746352/",
-  "datum": "2026-11-03T00:58:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "A Concerning Amount of GTA Fans Would Give Up Their Pets to Play GTA 6 Early",
-  "link": "https://www.ign.com/articles/a-concerning-amount-of-gta-fans-would-give-up-their-pets-to-play-gta-6-early",
-  "datum": "2026-11-03T00:44:36.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "John Goodman Says Digger Reviews 'Killed' the Movie Before It Was Released",
-  "link": "https://www.ign.com/articles/john-goodman-says-digger-reviews-killed-the-movie-before-it-was-released",
-  "datum": "2026-11-03T00:11:42.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Johnny Depp Is Open to Playing Jack Sparrow Again in a New Pirates of the Caribbean Movie",
-  "link": "https://www.ign.com/articles/johnny-depp-is-open-to-playing-jack-sparrow-again-in-a-new-pirates-of-the-caribbean-movie",
-  "datum": "2026-11-02T23:55:37.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Save 30% Off the Meta Quest 3 512GB VR Headset From the Meta Store Ahead of Black Friday",
-  "link": "https://www.ign.com/articles/best-meta-quest-3-deal-november-2026",
-  "datum": "2026-11-02T23:55:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "The Rings of Power Season 3 Co-Showrunner Confirms Harfoots Will Return",
-  "link": "https://www.ign.com/articles/rings-of-power-season-3-harfoots-return",
-  "datum": "2026-11-02T23:47:43.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Project Hail Mary Author Andy Weir Explains How He Would Fix the Star Wars Franchise",
-  "link": "https://www.ign.com/articles/project-hail-mary-author-andy-weir-explains-how-he-would-fix-the-star-wars-franchise",
-  "datum": "2026-11-02T23:45:03.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "How to Enter the AGON x COUNTER-STRIKE 2 Limited Edition Monitor Giveaway",
-  "link": "https://www.ign.com/articles/agon-x-counter-strike-2-limited-edition-monitor-giveaway",
-  "datum": "2026-11-02T23:37:31.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Black Friday 2026 Sale Dates and What to Expect",
-  "link": "https://www.ign.com/articles/black-friday-2026-sale-dates-and-what-to-expect",
-  "datum": "2026-11-02T23:33:26.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Pedro Pascal Is Hiding an Avengers: Doomsday Easter Egg on His Doctor Doom Halloween Costume, Fans Say",
-  "link": "https://www.ign.com/articles/pedro-pascal-is-hiding-an-avengers-doomsday-easter-egg-on-his-doctor-doom-halloween-costume-fans-say",
-  "datum": "2026-11-02T23:17:23.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Terminally Ill GTA 6 Fan Dies 3 Weeks Before Game's Launch, Fans Pay Their Respects",
-  "link": "https://www.ign.com/articles/terminally-ill-gta-6-fan-dies-three-weeks-before-games-launch-fans-pay-their-respects",
-  "datum": "2026-11-02T23:12:25.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Gamescom Asia x Thailand Game Show Dubbed the 'Most International Yet' with Almost 220,000 Attendees",
-  "link": "https://www.ign.com/articles/gamescom-asia-x-thailand-game-show-dubbed-the-most-international-yet-with-almost-220000-attendees",
-  "datum": "2026-11-02T23:11:56.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Johnny Depp Says He’d Return as Jack Sparrow in ‘Pirates of the Caribbean 6’ for Only One Reason: ‘I Want to Send Them Off on a Better Note’",
-  "link": "https://variety.com/2026/film/news/johnny-depp-explains-pirates-of-the-caribbean-6-return-jack-sparrow-1236937928/",
-  "datum": "2026-11-02T23:08:14.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "FilmLA Extends Lower-Priced Permits for Small and Independent Projects – Film News in Brief",
-  "link": "https://variety.com/2026/film/news/film-news-in-brief-nov-2-2026-1236937671/",
-  "datum": "2026-11-02T23:06:28.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "Olivia Colman’s R-Rated Fairy Tale Officially Beats ‘Street Fighter’ at the Box Office",
-  "link": "https://collider.com/wicker-box-office-13-million/",
-  "datum": "2026-11-02T23:00:12.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "The 6 Best Action Movies Released Between 2000 and Now",
-  "link": "https://collider.com/best-action-movies-since-2000/",
-  "datum": "2026-11-02T22:53:12.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "ND Stevenson’s ‘Scarlet Morning’ in the Works as Movie From Kate Herron, Roy Lee at Amazon MGM (Exclusive)",
-  "link": "https://www.hollywoodreporter.com/movies/movie-news/scarlet-morning-kate-herron-nd-stevenson-roy-lee-amazon-1236746290/",
-  "datum": "2026-11-02T22:42:49.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Blackpink's Jisoo Confirms She Referenced Resident Evil's Ada Wong in New Music Video",
-  "link": "https://www.ign.com/articles/blackpinks-jisoo-confirms-she-referenced-resident-evils-ada-wong-in-new-music-video",
-  "datum": "2026-11-02T22:39:14.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Dave Bautista Reveals He Gained 20 Pounds of Muscle for ‘God of War’ Series",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/dave-bautista-gains-20-pounds-muscle-god-of-war-kratos-1236746335/",
-  "datum": "2026-11-02T22:38:52.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "6 Thriller Shows From the 2010s That Are Perfect From Start to Finish",
-  "link": "https://collider.com/thriller-shows-2010s-perfect-start-to-finish/",
-  "datum": "2026-11-02T22:36:12.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Mckenna Grace Rejects ‘Nudity or Hypersexual Things’ in Acting Roles Because ‘My Dream Is to Be a Disney Princess Someday’",
-  "link": "https://variety.com/2026/film/news/mckenna-grace-nudity-sexuality-movie-roles-1236937900/",
-  "datum": "2026-11-02T22:31:56.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Neve Campbell Says As Far As ‘Scream 8’ Goes, \"I\"ll Be In It\"; Latest Installment Still In Development",
-  "link": "https://deadline.com/2026/11/scream-8-neve-campbell-return-1237211716/",
-  "datum": "2026-11-02T22:31:29.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "‘Severance’ Star’s New Movie Officially Explodes 1,173% at the Box Office",
-  "link": "https://collider.com/the-only-living-pickpocket-in-new-york-box-office-2-million/",
-  "datum": "2026-11-02T22:30:12.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Hollywood Unions Wonder Whether Next California Governor Will Share Newsom’s Commitment To Expanding Film Tax Credits",
-  "link": "https://deadline.com/2026/11/hollywood-unions-react-newsom-1-billion-film-tax-credit-1237211519/",
-  "datum": "2026-11-02T22:28:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "The Slick Looking TSA-Approved Talix 20,000mAh 140W Power Bank Drops to $39 Ahead of Black Friday",
-  "link": "https://www.ign.com/articles/talix-20000mah-140w-power-bank-deal-november-2026",
-  "datum": "2026-11-02T22:25:00.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "The Battlestar Galactica Franchise Officially Returns In 2027",
-  "link": "https://collider.com/battlestar-galactica-board-game-new-edition-2027-return/",
-  "datum": "2026-11-02T22:21:26.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "‘Those Are the Wrong Reasons to Make a Movie’ — Godzilla Minus Zero Director Takashi Yamazaki on Setting Aside the Urge to One-Up Godzilla Minus One",
-  "link": "https://www.ign.com/articles/those-are-the-wrong-reasons-to-make-a-movie-godzilla-minus-zero-director-takashi-yamazaki-on-setting-aside-the-urge-to-one-up-godzilla-minus-one",
-  "datum": "2026-11-02T22:19:13.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Josh Hartnett, Emma Thompson, Sally Hawkins, Danny Huston, Robert Aramayo  Chloe Pirrie Join Elle Fanning  Julianne Moore In Rebecca Miller’s ‘Moonsong: A Life In Seven Verses’ – AFM",
-  "link": "https://deadline.com/2026/11/hartnett-thompson-hawkins-huston-aramayo-miller-moonsong-1237211647/",
-  "datum": "2026-11-02T22:16:50.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Justin Timberlake to Release Four-Part ‘Tell-All’ Docuseries, Featuring Janet Jackson, on Apple (EXCLUSIVE)",
-  "link": "https://variety.com/2026/music/news/justin-timberlake-apple-docuseries-janet-jackson-1236937847/",
-  "datum": "2026-11-02T22:11:37.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Sony Wants to Buy Your PS5 Console for $400",
-  "link": "https://www.ign.com/articles/sony-wants-to-buy-your-ps5-console-for-400",
-  "datum": "2026-11-02T22:08:16.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Apple Services Revenue Hits New Record of $31.6 Billion, up 10%, in September Quarter",
-  "link": "https://variety.com/2026/digital/news/apple-september-2026-earnings-services-revenue-hits-new-record-1236937903/",
-  "datum": "2026-11-02T22:04:38.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Bruce Springsteen Endorses Abdul El-Sayed for Senator: ‘He’s a Fighter Against’ Trump’s ‘Corrupt, Lawless, Anti-American Leadership’",
-  "link": "https://variety.com/2026/music/news/bruce-springsteen-abdul-el-sayed-senator-election-1236937898/",
-  "datum": "2026-11-02T22:03:36.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "'Coraline' Meets 'The Boogeyman' as Jessica Chastain's 93-Minute Movie Officially Hits a Box Office Milestone",
-  "link": "https://collider.com/other-mommy-100-million-box-office-milestone/",
-  "datum": "2026-11-02T22:00:12.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Fox News Sets Midterm Elections Coverage: Here’s How to Stream ‘Democracy 26’ Online Free",
-  "link": "https://variety.com/2026/shopping/news/watch-midterm-elections-coverage-fox-news-livestream-online-1236935544/",
-  "datum": "2026-11-02T22:00:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "The Legend of Zelda: Ocarina of Time Remake Added Fast Travel Before Devs Decided It Never Needed It in the First Place",
-  "link": "https://www.ign.com/articles/the-legend-of-zelda-ocarina-of-time-remake-added-fast-travel-before-devs-decided-it-never-needed-it-in-the-first-place",
-  "datum": "2026-11-02T21:55:35.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "A Buggy World of Warcraft Mount Has Renewed Player Frustrations at the State of Retail",
-  "link": "https://www.ign.com/articles/a-buggy-world-of-warcraft-mount-has-renewed-player-frustrations-at-the-state-of-retail",
-  "datum": "2026-11-02T21:52:18.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "‘Dancing With the Stars’ Disney Night Rescheduled Ahead of Midterms: When and Where to Watch Online",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-dancing-with-the-stars-disney-night-2026-free-stream-1236746242/",
-  "datum": "2026-11-02T21:52:03.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Grail Names ‘Skateland’ Director Anthony Burns As In-House Creative Producer",
-  "link": "https://deadline.com/2026/11/grail-skateland-director-anthony-burns-creative-producer-1237211655/",
-  "datum": "2026-11-02T21:50:13.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "These 5 Clint Eastwood Movies Are Masterpieces",
-  "link": "https://collider.com/clint-eastwood-movie-masterpieces/",
-  "datum": "2026-11-02T21:48:12.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Apple FYQ4 Revenue Tops Forecasts On iPhone Sales As New CEO John Ternus Steps Up",
-  "link": "https://deadline.com/2026/11/apple-iphone-fyq4-earnings-new-ceo-john-ternus-1237211541/",
-  "datum": "2026-11-02T21:48:11.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "3 Elite Netflix Series to Binge This Week (Nov 2-6)",
-  "link": "https://collider.com/netflix-shows-binge-november-2-2026/",
-  "datum": "2026-11-02T21:47:11.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Former ‘Ellen’ Executive Producer Matthew Wright Dies as Ellen DeGeneres Posts Tearful Video Calling Him \"The Glue to Our Entire Family\"",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/matthew-wright-dead-ellen-degeneres-executive-producer-1236746277/",
-  "datum": "2026-11-02T21:46:51.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Oscar Predictions: Documentary Feature — Will the Branch Embrace ‘You Can See Everything’ or Snub the Frontrunner (Again)?",
-  "link": "https://variety.com/feature/2027-oscars-best-documentary-feature-predictions-1236878524/",
-  "datum": "2026-11-02T21:45:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "The First Time Producers Had to Find a New James Bond, the Result Was the Best 007 Movie Ever",
-  "link": "https://www.indiewire.com/features/commentary/george-lazenby-james-bond-on-her-majestys-secret-service-1235224936/",
-  "datum": "2026-11-02T21:45:00.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Bruce Springsteen Endorses Michigan Senate Candidate Abdul El-Sayed: \"I’m In His Corner 100%\"",
-  "link": "https://deadline.com/2026/11/springsteen-endorses-el-sayed-michigan-1237211618/",
-  "datum": "2026-11-02T21:38:15.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "Netflix’s 10/10 Crime Thriller Officially Wraps Filming on a Bigger Season 2",
-  "link": "https://collider.com/dept-q-season-2-filming-wrap-netflix-2027/",
-  "datum": "2026-11-02T21:36:43.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Sharon Horgan Comedy ‘Youth’ Renewed for Second Season at HBO",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/youth-renewed-season-2-hbo-sharon-horgan-1236746286/",
-  "datum": "2026-11-02T21:36:00.000Z"
- },
- {
-  "quelle": "Collider",
-  "art": "film",
-  "titel": "20 Years Later, One of Sci-Fi’s Greatest Masterpieces Is Officially Getting a New Release",
-  "link": "https://collider.com/dune-new-audiobook-recording-frank-herbert-november-24/",
-  "datum": "2026-11-02T21:34:03.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Zach Cregger Says He Still Wants to 'Have a Hand' in Future Resident Evil Sequels",
-  "link": "https://www.ign.com/articles/zach-cregger-says-he-still-wants-to-have-a-hand-in-future-resident-evil-sequels",
-  "datum": "2026-11-02T21:32:16.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "HBO Renews Sharon Horgan Comedy ‘Youth’ For a Season 2",
-  "link": "https://variety.com/2026/tv/news/youth-sharon-horgan-hbo-renewed-season-2-1236937886/",
-  "datum": "2026-11-02T21:30:24.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Sharon Horgan’s ‘Youth’ Renewed For Season 2 At HBO",
-  "link": "https://deadline.com/2026/11/youth-renewed-season-2-hbo-1237211644/",
-  "datum": "2026-11-02T21:30:00.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "‘The Liberation’ Trailer: Carrie Coon Stars In Guy Nattiv’s Complex Cult Thriller",
-  "link": "https://deadline.com/2026/11/the-liberation-trailer-carrie-coon-guy-nattiv-1237211620/",
-  "datum": "2026-11-02T21:30:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘The Liberation’ Trailer: Carrie Coon Is Lured Into Lily James’ Cult in a Gut-Wrenching Drama",
-  "link": "https://www.indiewire.com/news/trailers/the-liberation-trailer-carrie-coon-1235225057/",
-  "datum": "2026-11-02T21:30:00.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Roku Sees Soaring Sales, Net Income of $183M, As It Blasts Past Analyst Expectations",
-  "link": "https://www.hollywoodreporter.com/business/business-news/roku-earnings-sales-net-income-beats-analyst-expectations-1236746261/",
-  "datum": "2026-11-02T21:20:47.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "As Roku’s Merger With Fox Clears More Hurdles, Streaming Provider Delivers Strong Q3 Results",
-  "link": "https://deadline.com/2026/11/roku-fox-merger-q3-2026-earnings-streaming-1237211628/",
-  "datum": "2026-11-02T21:20:36.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "The Avatar: Seven Havens Season 1 Blu-ray and Steelbook Is Up for Preorder at Amazon",
-  "link": "https://www.ign.com/articles/the-avatar-seven-havens-season-1-blu-ray-where-to-buy",
-  "datum": "2026-11-02T21:19:09.000Z"
- },
- {
-  "quelle": "Variety",
-  "art": "film",
-  "titel": "Golden Globes Predictions: ‘The Odyssey’ Eyes Double Digits as Studios Flood the Comedy Races",
-  "link": "https://variety.com/lists/2027-golden-globes-predictions/",
-  "datum": "2026-11-02T21:15:00.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Zoe Kazan’s ‘East Of Eden’ Adaptation Manifests Audience Growth Comparable To ‘Adolescence’ — Here’s How It Happened",
-  "link": "https://deadline.com/2026/11/east-of-eden-audience-growth-adolescence-zoe-kazan-explains-1237211507/",
-  "datum": "2026-11-02T21:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘Godzilla Minus Zero’ Review: The King of the Monsters Returns with a Direct Sequel That’s One Better Than the Last Movie in Almost Every Way",
-  "link": "https://www.indiewire.com/criticism/movies/godzilla-minus-zero-movie-review-1235218720/",
-  "datum": "2026-11-02T21:00:00.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "‘The Lives of Others’ Theater Review: Keira Knightley Shines in Stage Version of Oscar-Winning Cold War Drama",
-  "link": "https://www.hollywoodreporter.com/lifestyle/arts/the-lives-of-others-theater-review-keira-knightley-1236745815/",
-  "datum": "2026-11-02T20:55:57.000Z"
- },
- {
-  "quelle": "Deadline",
-  "art": "film",
-  "titel": "Antonin Baudry  Simon Abkarian Talk French Box Office Hit ‘De Gaulle’: \"The National Icon Did Not Exist In 1940\"",
-  "link": "https://deadline.com/2026/11/antonin-baudry-simon-abkarian-charles-de-gaulle-1237211598/",
-  "datum": "2026-11-02T20:51:37.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Project Hail Mary Author Says He 'Might Be Among the Last Generation of Fully Human Writers'",
-  "link": "https://www.ign.com/articles/project-hail-mary-author-says-he-might-be-among-the-last-generation-of-fully-human-writers",
-  "datum": "2026-11-02T20:45:09.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Never Run Out of Ports Again With This Sabrent 8-Port 252W USB Charging Station, on Sale for Black Friday",
-  "link": "https://www.ign.com/articles/sabrent-voltik-8-port-252w-usb-desktop-charging-station-deal-october-2026",
-  "datum": "2026-11-02T20:40:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Capcom Doubles Down on Movie Strategy After Street Fighter Film's Box Office Debut",
-  "link": "https://www.ign.com/articles/capcom-doubles-down-on-movie-strategy-after-street-fighter-films-box-office-debut",
-  "datum": "2026-11-02T20:25:05.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Jon Bernthal Adds Another Notch on Packed 2026 Résumé by Fronting Fear of God Campaign",
-  "link": "https://www.hollywoodreporter.com/lifestyle/style/jon-bernthal-fear-of-god-campaign-2026-1236746205/",
-  "datum": "2026-11-02T20:16:12.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Michael Wilbon Takes Leave From ESPN for Health Reasons",
-  "link": "https://www.hollywoodreporter.com/tv/tv-news/pardon-the-interruption-michael-wilbon-on-leave-1236746211/",
-  "datum": "2026-11-02T20:15:03.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Today’s Best Deals: Save on 007 First Light, Bose QuietComfort Headphones, and Gears of War: E-Day",
-  "link": "https://www.ign.com/articles/best-deals-for-november-2-2026",
-  "datum": "2026-11-02T20:15:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Alien: Isolation 2 Sticking With Pure Survival Horror Roots, Says Creative Director",
-  "link": "https://www.ign.com/articles/alien-isolation-2-sticking-with-pure-survival-horror-roots-says-creative-director",
-  "datum": "2026-11-02T20:06:39.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Here's Every New LEGO Set Releasing in November",
-  "link": "https://www.ign.com/articles/every-new-lego-set-november-2026",
-  "datum": "2026-11-02T20:02:33.000Z"
- },
- {
-  "quelle": "The Hollywood Reporter",
-  "art": "film",
-  "titel": "Lionsgate Inks Deal With Meta to Bring New ‘Hunger Games’ Movie to VR Glasses",
-  "link": "https://www.hollywoodreporter.com/business/digital/hunger-games-sunrise-on-the-reaping-1236745888/",
-  "datum": "2026-11-02T20:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘The Hunger Games: Sunrise on the Reaping’ Will Be in 3D in Theaters — and on Meta’s New VR Glasses",
-  "link": "https://www.indiewire.com/news/breaking-news/hunger-games-sunrise-reaping-3d-version-meta-vr-glasses-1235225062/",
-  "datum": "2026-11-02T20:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘Mouse’ Review: ‘Saint Frances’ and ‘Ghostlight’ Filmmakers Bring Their Singular Humanity to a Coming-of-Age Tale",
-  "link": "https://www.indiewire.com/criticism/movies/mouse-review-kelly-osullivan-alex-thompson-1235178567/",
-  "datum": "2026-11-02T20:00:00.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Ben Wang Reportedly in Talks to Play Iceman in MCU X-Men Reboot",
-  "link": "https://www.ign.com/articles/ben-wang-reportedly-in-talks-to-play-iceman-in-mcu-x-men-reboot",
-  "datum": "2026-11-02T19:46:49.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Cyberpunk Edgerunner 2: Erklärt der Anime ein Ende von 2077 zum Kanon? Showrunner schafft Klarheit",
-  "link": "https://www.play3.de/2026/11/02/cyberpunk-edgerunner-2-erklaert-der-anime-ein-ende-von-2077-zum-kanon-showrunner-schafft-klarheit/",
-  "datum": "2026-11-02T19:44:45.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "Call of Duty: Warzone Is Adding a Weather System This Week",
-  "link": "https://www.ign.com/articles/call-of-duty-warzone-is-adding-a-weather-system-this-week",
-  "datum": "2026-11-02T19:41:59.000Z"
- },
- {
-  "quelle": "IGN",
-  "art": "spiel",
-  "titel": "'No Amount of Competition Will Ever Unseat Steam' – Former Epic Games Engineer Rails Against Valve",
-  "link": "https://www.ign.com/articles/no-amount-of-competition-will-ever-unseat-steam-former-epic-games-engineer-rails-against-valve",
-  "datum": "2026-11-02T19:39:04.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Borderlands: Franchise knackt gigantischen Meilenstein – und lässt Randy Pitchfords kühne Ansage wahr werden",
-  "link": "https://www.play3.de/2026/11/02/borderlands-franchise-knackt-gigantischen-meilenstein-und-laesst-randy-pitchfords-kuehne-ansage-wahr-werden/",
-  "datum": "2026-11-02T19:05:31.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Weltpremiere bei Netflix: Neuer Thriller direkt in 64 Ländern auf Platz 1",
-  "link": "https://www.moviepilot.de/news/netflix-thriller-neu-charts-1165290",
-  "datum": "2026-11-02T19:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘I Play Rocky’ Review: Sylvester Stallone’s Wild Hollywood Underdog Story Gets a Punchy Crowdpleaser",
-  "link": "https://www.indiewire.com/criticism/movies/i-play-rocky-review-sylvester-stallone-1235216617/",
-  "datum": "2026-11-02T19:00:00.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Overwatch: 5v5 oder 6v6? Bei dieser Frage gibt es keinen Sieger",
-  "link": "https://www.pcgames.de/Overwatch-Spiel-55018/News/Spielmodi-5v5-6v6-1558587/",
-  "datum": "2026-11-02T19:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "IndieWire’s Trevor Wallace Wins Daytime Emmy for Editing ‘IndieWire Craft Roundtables’",
-  "link": "https://www.indiewire.com/awards/results/trevor-wallace-wins-emmy-indiewire-craft-roundtables-1235225038/",
-  "datum": "2026-11-02T18:28:45.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "The Legend of Zelda Ocarina of Time: Modernes Komfort-Feature wurde für das Switch-2-Remake gestrichen",
-  "link": "https://www.play3.de/2026/11/02/the-legend-of-zelda-ocarina-of-time-modernes-komfort-feature-wurde-fuer-das-switch-2-remake-gestrichen/",
-  "datum": "2026-11-02T18:13:02.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Das ist doch kein Zufall: Lupin-Star Omar Sy spielt bald in der besten Meisterdieb-Filmreihe mit",
-  "link": "https://www.moviepilot.de/news/das-ist-doch-kein-zufall-lupin-star-omar-sy-spielt-bald-in-der-besten-meisterdieb-filmreihe-mit-1165323",
-  "datum": "2026-11-02T18:00:00.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "„The Gilded Age“ Staffel 4: Wer ist wer an der Fifth Avenue?",
-  "link": "https://www.serienjunkies.de/news/serien/the-gilded-age-staffel-wer-ist-wer-an-der-fifth-avenue-94570863.html",
-  "datum": "2026-11-02T18:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘The Fall and Rise of Reggie Dinkins’ Is the Funniest Series of the Year",
-  "link": "https://www.indiewire.com/criticism/shows/the-fall-and-rise-of-reggie-dinkins-season-2-review-1235224563/",
-  "datum": "2026-11-02T18:00:00.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Final Fantasy 14: In Japan stehlen die Cosplayer selbst Evercold die Show",
-  "link": "https://www.pcgames.de/Final-Fantasy-14-A-Realm-Reborn-Spiel-16140/Specials/square-enix-cosplay-1558554/",
-  "datum": "2026-11-02T18:00:00.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Until Dawn 2: Gameplay-Enthüllung angekündigt – wann gibt es endlich mehr zu sehen?",
-  "link": "https://www.play3.de/2026/11/02/until-dawn-2-gameplay-enthuellung-angekuendigt-wann-gibt-es-endlich-mehr-zu-sehen/",
-  "datum": "2026-11-02T17:47:00.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "Zelda: Ocarina of Time - Entwickler erklären die Puppentheater-Optik des Remakes",
-  "link": "https://www.eurogamer.de/zelda-ocarina-time-remake-puppentheater-optik",
-  "datum": "2026-11-02T17:39:02.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Ausraster wegen Kino-Flop: Einst gefeierter Marvel-Regisseur legt sich mit Kritikern an",
-  "link": "https://www.pcgames.de/Kino-Thema-130800/News/neuer-film-mit-wednesday-jenna-ortega-taika-waititi-ueber-kritiker-und-bewertungen-klara-and-the-sun-1558624/",
-  "datum": "2026-11-02T17:30:00.000Z"
- },
- {
-  "quelle": "VGC",
-  "art": "spiel",
-  "titel": "Not even the most frustrating hands-on could stop me being excited for Stage Tour",
-  "link": "https://www.videogameschronicle.com/features/not-even-the-most-frustrating-hands-on-could-stop-me-being-excited-for-stage-tour/",
-  "datum": "2026-11-02T17:25:10.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Die größte Fantasyserie von Disney+ geht weiter: Langer Trailer zu Staffel 3, die endlich einen alten Fluch der Reihe bricht",
-  "link": "https://www.moviepilot.de/news/die-grosste-fantasyserie-von-disney-geht-weiter-langer-trailer-zu-staffel-3-die-endlich-einen-alten-fluch-der-reihe-bricht-1165310",
-  "datum": "2026-11-02T17:13:00.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Thief The Dark Project Remastered: Release-Termin und brandneue Kampagne bestätigt",
-  "link": "https://www.play3.de/2026/11/02/thief-the-dark-project-remastered-release-termin-und-brandneue-kampagne-bestaetigt/",
-  "datum": "2026-11-02T17:11:00.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "The Legend of Zelda: Nintendo erklärt, warum ausgerechnet ein Ocarina of Time-Remake kommt",
-  "link": "https://www.eurogamer.de/nintendo-the-legend-of-zelda-warum-weiterers-ocarina-of-time-remake",
-  "datum": "2026-11-02T17:05:09.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Fallout Staffel 3 erreicht Meilenstein: Walton Goggins verabschiedet sich auf ganz besondere Art",
-  "link": "https://www.moviepilot.de/news/fallout-staffel-3-walton-goggins-led-zeppelin-1165322",
-  "datum": "2026-11-02T17:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "Netflix Will Give Joel Coen’s Gothic Mystery ‘Jack of Spades’ a Theatrical Release in 2027",
-  "link": "https://www.indiewire.com/news/breaking-news/netflix-joel-coen-jack-of-spades-theatrical-release-2027-1235225019/",
-  "datum": "2026-11-02T17:00:00.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "The Wolf Among Us 2: Eure alten Entscheidungen haben Folgen",
-  "link": "https://www.pcgames.de/The-Wolf-Among-Us-2-Spiel-61177/News/eure-alten-Entscheidungen-haben-Folgen-1558575/",
-  "datum": "2026-11-02T17:00:00.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "World of Warcraft Forever: Erscheint das MMO auch für Konsolen? Xbox heizt Gerüchte an",
-  "link": "https://www.play3.de/2026/11/02/world-of-warcraft-forever-erscheint-das-mmo-auch-fuer-konsolen-xbox-heizt-geruechte-an/",
-  "datum": "2026-11-02T16:37:21.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "The Legend of Zelda Ocarina of Time: Switch-2-Remake zu originalgetreu? Selbst Produzent Aonuma ist überrascht",
-  "link": "https://www.play3.de/2026/11/02/the-legend-of-zelda-ocarina-of-time-switch-2-remake-zu-originalgetreu-selbst-produzent-aonuma-ist-ueberrascht/",
-  "datum": "2026-11-02T16:18:57.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Portal: Verschollenes Valve-Projekt nach fast 20 Jahren wieder spielbar",
-  "link": "https://www.pcgames.de/Portal-Spiel-28231/News/Portal-Ableger-F-Stop-feiert-Comeback-1558619/",
-  "datum": "2026-11-02T16:15:00.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "Mike Flanagan reflektiert über die erste Staffel Carrie und gibt Warhammer 40.000-Update",
-  "link": "https://www.eurogamer.de/mike-flanagan-carrie-serie-und-warhammer-40000-update",
-  "datum": "2026-11-02T16:00:10.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "In 6 Wochen startet das größte Kinoevent des Jahres, an dem kein Filmfan vorbeikommt",
-  "link": "https://www.moviepilot.de/news/kino-event-dune-3-avengers-5-start-1165317",
-  "datum": "2026-11-02T16:00:00.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "Für Fans von Harlan Coben: Diese düstere Netflix-Miniserie fesselt mit irrem Twist am Ende",
-  "link": "https://www.serienjunkies.de/news/serien/netflix-thrillerserie-sie-weiss-von-dir-lohnt-das-wiedersehen-94569982.html",
-  "datum": "2026-11-02T16:00:00.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "Podcast-Interview mit Urs Spörri zur TeleVisionale in Weimar",
-  "link": "https://www.serienjunkies.de/news/serien/podcast-interview-mit-urs-spoerri-zur-televisionale-in-weimar-94570594.html",
-  "datum": "2026-11-02T16:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "As Production Jobs Flee California, Governor Gavin Newsom Pushes to Expand Film and TV Tax Credit to $1 Billion Annually",
-  "link": "https://www.indiewire.com/news/breaking-news/production-jobs-flee-california-governor-newsom-film-tax-credit-plan-1235225005/",
-  "datum": "2026-11-02T16:00:00.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Die Switch 2 bricht drastisch ein: Nintendo wird das nicht gefallen – ausgerechnet in Japan gibt es Grund zur Sorge",
-  "link": "https://www.pcgames.de/Nintendo-Switch-2-Konsolen-280469/News/verkaufszahlen-rueckgang-1558582/",
-  "datum": "2026-11-02T16:00:00.000Z"
- },
- {
-  "quelle": "Spiegel Kultur",
-  "art": "film",
-  "titel": "Dustin Hoffman: Hollywoodstar über seinen Durchbruch »Die Reifeprüfung«",
-  "link": "https://www.spiegel.de/kultur/kino/dustin-hoffman-musste-ohrfeigen-szene-27-mal-drehen-dann-war-sie-nicht-mal-im-film-zu-sehen-a-80ba62c5-a20a-49fd-8834-dfe400a74eea#ref=rss",
-  "datum": "2026-11-02T15:57:00.000Z"
- },
- {
-  "quelle": "VGC",
-  "art": "spiel",
-  "titel": "Classic PC strategy game Dune 2 is a ‘holy grail’ re-release but it’s a licensing nightmare, GOG says",
-  "link": "https://www.videogameschronicle.com/news/classic-pc-strategy-game-dune-2-is-a-holy-grail-re-release-but-its-a-licensing-nightmare-gog-says/",
-  "datum": "2026-11-02T15:53:48.000Z"
- },
- {
-  "quelle": "DWDL",
-  "art": "film",
-  "titel": "\"Das Vergessen\" legt durch zeitversetzte Nutzung stark zu",
-  "link": "https://www.dwdl.de/zahlenzentrale/108430/das_vergessen_legt_durch_zeitversetzte_nutzung_stark_zu/",
-  "datum": "2026-11-02T15:48:00.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Nächstes Jahr kommt die wichtigste Sci-Fi-Verfilmung seit Dune: Vor 40 Jahren war Blade Runner-Regisseur Ridley Scott dafür im Gespräch",
-  "link": "https://www.moviepilot.de/news/2027-wichtigste-sci-fi-verfilmung-seit-dune-1160846",
-  "datum": "2026-11-02T15:45:00.000Z"
- },
- {
-  "quelle": "DWDL",
-  "art": "film",
-  "titel": "Ziegler-Filmpreis: Ihr Wunsch und Vermächtnis fürs Morgen",
-  "link": "https://www.dwdl.de/25wuensche/108432/zieglerfilmpreis_ihr_wunsch_und_vermaechtnis_fuers_morgen/",
-  "datum": "2026-11-02T15:45:00.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "Aus ZDFneo wird „neo von ARD und ZDF“ – was über den neuen Sender bekannt ist",
-  "link": "https://www.serienjunkies.de/news/serien/neo-von-ard-und-zdf-ersetzt-zdfneo-ab-2027-jetzt-94570519.html",
-  "datum": "2026-11-02T15:37:19.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Bloodborne: Wie beliebt ist das Kult-Soulslike heute noch? Neue Zahlen liefern Antworten",
-  "link": "https://www.play3.de/2026/11/02/bloodborne-wie-beliebt-ist-das-kult-soulslike-heute-noch-neue-zahlen-liefern-antworten/",
-  "datum": "2026-11-02T15:36:14.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Erster langer Trailer zu Alan Ritchsons neuer Amazon-Action: Er spielt neben einem der größten Stars des Planeten",
-  "link": "https://www.moviepilot.de/news/alan-ritchson-geklaute-weihnachten-trailer-1165320",
-  "datum": "2026-11-02T15:30:00.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "Hideo Kojima lachte die Idee für einen Anime zu Metal Gear Solid einfach weg",
-  "link": "https://www.eurogamer.de/metal-gear-solid-anime-kojima",
-  "datum": "2026-11-02T15:23:56.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Final Fantasy Resonance: „Wollte diesen Weg nicht gehen“ – Square Enix hatte zunächst andere Pläne",
-  "link": "https://www.play3.de/2026/11/02/final-fantasy-resonance-wollte-diesen-weg-nicht-gehen-square-enix-hatte-zunaechst-andere-plaene/",
-  "datum": "2026-11-02T15:22:50.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Ist er der neue James Bond? Das sagt Jack Lowden selbst dazu",
-  "link": "https://www.moviepilot.de/news/james-bond-jack-lowden-007-1165321",
-  "datum": "2026-11-02T15:16:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "‘Earthlings in Love’ Review: A Sentimental Sci-fi Journey Makes the Leap from TikTok to the Tokyo International Film Festival",
-  "link": "https://www.indiewire.com/criticism/movies/earthlings-in-love-movie-review-microdrama-1235225000/",
-  "datum": "2026-11-02T15:15:00.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Darauf haben Stephen King-Fans ewig gewartet: Legendäre Figur des Autors hatte gerade ihren ersten Auftritt in besonderer Serienfolge",
-  "link": "https://www.moviepilot.de/news/stephen-king-a-story-of-derry-maturin-1165319",
-  "datum": "2026-11-02T15:00:00.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Star Wars als Romanze: Oh nein, Disney – dieses Gerücht darf bitte nicht wahr werden",
-  "link": "https://www.pcgames.de/Star-Wars-Brands-25101/News/episode-10-handlung-1558617/",
-  "datum": "2026-11-02T15:00:00.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "Fast keiner bemerkt: Zwei Superstars verstecken sich in dieser HBO-Serie",
-  "link": "https://www.serienjunkies.de/news/serien/fast-keiner-bemerkt-zwei-superstars-verstecken-sich-in-dieser-hbo-serie-94570356.html",
-  "datum": "2026-11-02T14:48:03.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "God of War: Dave Bautista zeigt seine Transformation in Kratos für die Amazon-Serie",
-  "link": "https://www.eurogamer.de/god-of-war-serie-dave-bautista-kratos-transformation",
-  "datum": "2026-11-02T14:40:19.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Saros: Patch 02.000.003 ist da – Housemarque bessert im Endgame  Boss-Rush nach",
-  "link": "https://www.play3.de/2026/11/02/saros-saros-patch-02-000-003-ist-da-housemarque-bessert-im-endgame-boss-rush-nach/",
-  "datum": "2026-11-02T14:30:11.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "„Geklaute Weihnachten“: Schwarzenegger und Ritchson planen den großen Weihnachts-Heist",
-  "link": "https://www.serienjunkies.de/news/serien/geklaute-weihnachten-trailer-zum-prime-video-film-94570301.html",
-  "datum": "2026-11-02T14:30:06.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "WoW Forever: Kurz vor Release teasert Blizzard eine neue legendäre Waffe an",
-  "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/Forever-Release-Legendary-legendaere-Waffe-neu-1558591/",
-  "datum": "2026-11-02T14:30:00.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "Assassin's Creed Valhalla: Drei Jahre nach finalem Update liefert Ubisoft doch noch New Game+",
-  "link": "https://www.eurogamer.de/assassins-creed-valhalla-new-game-plus",
-  "datum": "2026-11-02T14:28:59.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "Über zehn Jahre nach Release: Bloodborne verkaufte sich dieses Jahr über 250.000 Mal",
-  "link": "https://www.eurogamer.de/bloodborne-verkaufszahlen-fromsoftware-playstation",
-  "datum": "2026-11-02T14:24:39.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "GTA 6 auf der PS5: Rockstar-Spiel verlangt jetzt Firmware 26.07-14.22.00 – Schlag gegen Jailbreak-Szene?",
-  "link": "https://www.play3.de/2026/11/02/gta-6-auf-der-ps5-rockstar-verlangt-jetzt-firmware-14-22-schlag-gegen-jailbreak-szene/",
-  "datum": "2026-11-02T14:16:07.000Z"
- },
- {
-  "quelle": "DWDL",
-  "art": "film",
-  "titel": "Neue Location und neuer Sendeplatz für die \"Promi Darts-WM\"",
-  "link": "https://www.dwdl.de/nachrichten/108429/neue_location_und_neuer_sendeplatz_fuer_die_promi_dartswm/",
-  "datum": "2026-11-02T14:03:00.000Z"
- },
- {
-  "quelle": "VGC",
-  "art": "spiel",
-  "titel": "Zelda producer Aonuma wanted to remake Ocarina of Time to ‘trigger new insights’ in the team’s younger developers",
-  "link": "https://www.videogameschronicle.com/news/zelda-producer-aonuma-wanted-to-remake-ocarina-of-time-to-trigger-new-insights-in-the-teams-younger-developers/",
-  "datum": "2026-11-02T14:00:21.000Z"
- },
- {
-  "quelle": "Moviepilot",
-  "art": "film",
-  "titel": "Neue Miniserie erobert Netflix-Charts: Die Thriller-Adaption beginnt und endet an einem Nachmittag",
-  "link": "https://www.moviepilot.de/news/netflix-miniserie-charts-thriller-1165311",
-  "datum": "2026-11-02T14:00:00.000Z"
- },
- {
-  "quelle": "DWDL",
-  "art": "film",
-  "titel": "Kai Gniffke nun Top-Verdiener unter ARD-Intendanten",
-  "link": "https://www.dwdl.de/nachrichten/108428/kai_gniffke_nun_topverdiener_unter_ardintendanten/",
-  "datum": "2026-11-02T14:00:00.000Z"
- },
- {
-  "quelle": "IndieWire",
-  "art": "film",
-  "titel": "Ruth Madeley Never Thought Acting Was an Option — Now, She’s Playing a Disability Rights Legend in ‘Being Heumann’",
-  "link": "https://www.indiewire.com/features/interviews/being-heumann-ruth-madeley-interview-1235224957/",
-  "datum": "2026-11-02T14:00:00.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "Overwatch: Blizzard gesteht Fehler bei Stadium ein – „Wir sind zu weit gegangen“",
-  "link": "https://www.pcgames.de/Overwatch-Spiel-55018/News/Stadium-1558589/",
-  "datum": "2026-11-02T14:00:00.000Z"
- },
- {
-  "quelle": "Eurogamer.de",
-  "art": "spiel",
-  "titel": "Thief: The Dark Project Remastered erscheint am 3. Dezember – wahlweise im klassischen Trapezkarton",
-  "link": "https://www.eurogamer.de/thief-the-dark-project-remastered-erscheint-am-3-dezember-wahlweise-im-klassischen-trapezkarton",
-  "datum": "2026-11-02T14:00:00.000Z"
- },
- {
-  "quelle": "Play3",
-  "art": "spiel",
-  "titel": "Godzilla Minus Zero: Geht der Kaiju-Kampf in die 3. Runde? Regisseur spricht über die Zukunft der Filmreihe",
-  "link": "https://www.play3.de/2026/11/02/godzilla-minus-zero-geht-der-kaiju-kampf-in-die-3-runde-regisseur-spricht-ueber-die-zukunft-der-filmreihe/",
-  "datum": "2026-11-02T13:40:16.000Z"
- },
- {
-  "quelle": "PC Games",
-  "art": "spiel",
-  "titel": "WoW Forever: Massive Klassenänderungen machen die Klassenwahl schwerer",
-  "link": "https://www.pcgames.de/World-of-Warcraft-Spiel-42971/News/WoW-Forever-Klassenaenderungen-for-Release-1558567/",
-  "datum": "2026-11-02T13:30:00.000Z"
- },
- {
-  "quelle": "Serienjunkies",
-  "art": "film",
-  "titel": "Kultserie aus dem VOX-Nachmittagsprogramm bekommt neues Leben, und die Produzentin wird deutlich",
-  "link": "https://www.serienjunkies.de/news/serien/eine-himmlische-familie-jessica-biel-verspricht-ein-reboot-mit-mehr-mut-94570063.html",
-  "datum": "2026-11-02T13:15:00.000Z"
  }
 ]

@@ -1,53 +1,7 @@
 {
- "von": "2026-11-30",
- "bis": "2027-04-01",
+ "von": "2026-12-01",
+ "bis": "2027-04-02",
  "eintraege": [
-  {
-   "id": "tv-80748-s9-2026-11-30",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "FBI",
-   "datum": "2026-11-30",
-   "text": "S9E8",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-   "anbieter": [
-    "Amazon Prime Video",
-    "Paramount+"
-   ],
-   "link": "https://www.themoviedb.org/tv/80748",
-   "info": "tv-80748"
-  },
-  {
-   "id": "tv-344186-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Melbourne Mates",
-   "datum": "2026-11-30",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/344186",
-   "info": "tv-344186"
-  },
-  {
-   "id": "tv-337600-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "The Boy Who Stole Billions",
-   "datum": "2026-11-30",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/1VBEnGprHEmhABgbAzihQYwZRKJ.jpg",
-   "anbieter": [
-    "Amazon Prime Video"
-   ],
-   "link": "https://www.themoviedb.org/tv/337600",
-   "info": "tv-337600"
-  },
   {
    "id": "tv-340862-s1",
    "art": "serie",
@@ -125,6 +79,36 @@
    ],
    "link": "https://www.themoviedb.org/tv/294607",
    "info": "tv-294607"
+  },
+  {
+   "id": "tv-341091-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Der perfekte Chef",
+   "datum": "2026-12-02",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/cFxBVanScx47X8gCDfzJ1ddWEpA.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/341091",
+   "info": "tv-341091"
+  },
+  {
+   "id": "tv-343798-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "datum": "2026-12-02",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/sZQgq7L0pfqy2hRLzfOH7kYNcmN.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/343798",
+   "info": "tv-343798"
   },
   {
    "id": "tv-288672-s1",
@@ -518,7 +502,7 @@
    "datum": "2026-12-10",
    "text": "Kinostart",
    "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+   "bild": "https://image.tmdb.org/t/p/w342/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1117898",
    "info": "movie-1117898"
@@ -639,7 +623,7 @@
    "datum": "2026-12-16",
    "text": "Kinostart",
    "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg",
+   "bild": "https://image.tmdb.org/t/p/w342/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1003596",
    "info": "movie-1003596"
@@ -892,6 +876,21 @@
    "info": "movie-1437981"
   },
   {
+   "id": "tv-3034-s58",
+   "art": "serie",
+   "typ": "staffelstart",
+   "titel": "Tatort",
+   "datum": "2027-01-01",
+   "text": "Staffel 58",
+   "jahr": "1970",
+   "bild": "https://image.tmdb.org/t/p/w342/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+   "anbieter": [
+    "Amazon Prime Video"
+   ],
+   "link": "https://www.themoviedb.org/tv/3034",
+   "info": "tv-3034"
+  },
+  {
    "id": "tv-456-s38-2027-01-03",
    "art": "serie",
    "typ": "folge",
@@ -982,21 +981,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/79744",
    "info": "tv-79744"
-  },
-  {
-   "id": "tv-75219-s10-2027-01-07",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "9-1-1 Notruf L.A.",
-   "datum": "2027-01-07",
-   "text": "S10E7",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/sv17SPivB8UHa1yU4RW9C7rWclh.jpg",
-   "anbieter": [
-    "Disney+"
-   ],
-   "link": "https://www.themoviedb.org/tv/75219",
-   "info": "tv-75219"
   },
   {
    "id": "movie-1401459-kino",
@@ -1139,19 +1123,17 @@
    "info": "tv-243214"
   },
   {
-   "id": "tv-75219-s10-2027-01-14",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "9-1-1 Notruf L.A.",
+   "id": "movie-1532610-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Ink",
    "datum": "2027-01-14",
-   "text": "S10E8",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/sv17SPivB8UHa1yU4RW9C7rWclh.jpg",
-   "anbieter": [
-    "Disney+"
-   ],
-   "link": "https://www.themoviedb.org/tv/75219",
-   "info": "tv-75219"
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1532610",
+   "info": "movie-1532610"
   },
   {
    "id": "movie-1440769-kino",
@@ -1223,19 +1205,6 @@
    "info": "movie-1391239"
   },
   {
-   "id": "movie-947493-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Iron Boy",
-   "datum": "2027-01-21",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/947493",
-   "info": "movie-947493"
-  },
-  {
    "id": "movie-1096228-kino",
    "art": "film",
    "typ": "kino",
@@ -1301,6 +1270,34 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1425859",
    "info": "movie-1425859"
+  },
+  {
+   "id": "movie-1074074-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "The Beloved - Mein liebster Mensch",
+   "datum": "2027-02-04",
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1074074",
+   "info": "movie-1074074"
+  },
+  {
+   "id": "tv-241709-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "THE ONE PIECE",
+   "datum": "2027-02-04",
+   "text": "Neue Serie",
+   "jahr": "2027",
+   "bild": "https://image.tmdb.org/t/p/w342/6xP18XnYymHoAeYZxIhL0WETyvO.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/241709",
+   "info": "tv-241709"
   },
   {
    "id": "movie-1147572-kino",
@@ -1396,19 +1393,6 @@
    "info": "movie-1497464"
   },
   {
-   "id": "movie-1517333-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "K-POP: The Debut",
-   "datum": "2027-03-04",
-   "text": "Kinostart",
-   "jahr": "2027",
-   "bild": "https://image.tmdb.org/t/p/w342/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1517333",
-   "info": "movie-1517333"
-  },
-  {
    "id": "movie-1297467-kino",
    "art": "film",
    "typ": "kino",
@@ -1501,7 +1485,7 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=4nHEbnIUEHg",
    "link": "https://www.themoviedb.org/movie/1003596",
-   "bild": "https://image.tmdb.org/t/p/w500/6SrvLAaMnFRt8qIjFhBmCtC4qQc.jpg",
+   "bild": "https://image.tmdb.org/t/p/w500/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
    "news": [
     {
      "quelle": "Variety",
@@ -1654,6 +1638,13 @@
      "datum": "2026-11-26T16:30:00.000Z"
     },
     {
+     "quelle": "Spiegel Kultur",
+     "art": "film",
+     "titel": "»You Can See Everything« über Elizabeth Holmes: Im Kaninchenbau der Vorstellungskraft",
+     "link": "https://www.spiegel.de/kultur/kino/you-can-see-everything-ueber-elizabeth-holmes-im-kaninchenbau-der-vorstellungskraft-a-32e5aa86-ebd6-4e06-9058-e6861321c0d1#ref=rss",
+     "datum": "2026-11-26T12:00:00.000Z"
+    },
+    {
      "quelle": "Moviepilot",
      "art": "film",
      "titel": "Die Kino-Sensation You Can See Everything schafft, was noch keinem anderen Film zuvor gelungen ist",
@@ -1666,13 +1657,70 @@
      "titel": "‘You Can See Everything’ Now Streaming: Where to Watch Nathan Fielder’s Elizabeth Holmes Doc Online",
      "link": "https://www.hollywoodreporter.com/movies/movie-news/you-can-see-everything-streaming-release-fielder-holmes-doc-1236761736/",
      "datum": "2026-11-24T05:01:50.000Z"
-    },
+    }
+   ]
+  },
+  "movie-1170608": {
+   "titel": "Dune: Part Three",
+   "original": "Dune: Part Three",
+   "leitsatz": "Vergib mir, alles was ich getan habe.",
+   "handlung": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
+   "genres": [
+    "Science Fiction",
+    "Abenteuer"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 30 Min"
+    ],
+    [
+     "Regie",
+     "Denis Villeneuve"
+    ],
+    [
+     "Mit",
+     "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=TIKkCdEuk-Y",
+   "link": "https://www.themoviedb.org/movie/1170608",
+   "bild": "https://image.tmdb.org/t/p/w500/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
+   "news": [
     {
      "quelle": "Variety",
      "art": "film",
-     "titel": "‘You Can See Everything’ Becomes Rare Documentary to Surpass $100 Million Globally",
-     "link": "https://variety.com/2026/film/box-office/you-can-see-everything-crosses-100-million-global-box-office-1236955393/",
-     "datum": "2026-11-22T19:57:37.000Z"
+     "titel": "‘Dune: Part Three’ World Premiere Photos: Zendaya, Timothée Chalamet, Florence Pugh and More Stun and Bid Franchise Goodbye",
+     "link": "https://variety.com/gallery/dune-three-premiere-photos-zendaya-timothee-chalamet/",
+     "datum": "2026-12-03T03:04:43.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "Forget 'Dune: Part Three,' Rebecca Ferguson's New Fantasy Film Officially Takes Over Streaming",
+     "link": "https://collider.com/rebecca-ferguson-the-magic-faraway-tree-streaming-success-hbo-max-november-2026/",
+     "datum": "2026-12-03T02:00:12.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "Before ‘Dune: Part Three,’ Timothée Chalamet’s Crime Romance Is Officially Being Removed From Streaming",
+     "link": "https://collider.com/timothee-chalamet-hot-summer-nights-leaving-plex-december-2026/",
+     "datum": "2026-11-29T13:00:12.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Denis Villeneuve \"Deeply Disappointed\" That ‘Avengers: Doomsday’ Will Launch On Same Weekend As ‘Dune: Part Three’",
+     "link": "https://deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307/",
+     "datum": "2026-11-27T17:39:23.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Dune: Part Three’ Stars Set For Very Childish BBC Prank Tonight",
+     "link": "https://deadline.com/2026/11/chalamet-dune-part-three-prank-bbc-children-in-need-1237222621/",
+     "datum": "2026-11-13T10:44:26.000Z"
     }
    ]
   },
@@ -1701,7 +1749,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.5 / 10"
+     "7.6 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
@@ -1732,56 +1780,6 @@
    ],
    "sprache": "en"
   },
-  "movie-1170608": {
-   "titel": "Dune: Part Three",
-   "original": "Dune: Part Three",
-   "leitsatz": "Vergib mir, alles was ich getan habe.",
-   "handlung": "Fast zwei Jahrzehnte, nachdem Paul Atreides als skrupelloser Imperator die Macht über das Universum übernommen hat, sieht er sich nun mit den Folgen seiner Herrschaft konfrontiert: Alte Verbündete kehren zurück, schreckliche neue Bedrohungen erheben sich – und in jedem Schatten lauert Verrat. Geplagt von Visionen vom Untergang des Imperiums und von der Rückkehr seiner längst verlorenen Liebe gerät Paul immer tiefer in eine weitreichende Verschwörung, in der Chani eine entscheidende Rolle zu spielen scheint. Während sich eine Rebellion anbahnt und die Feinde immer näher rücken, muss sich Paul mit dem wahren Preis der Macht und dem Schicksal derer auseinandersetzen, die er am meisten liebt.",
-   "genres": [
-    "Science Fiction",
-    "Abenteuer"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 30 Min"
-    ],
-    [
-     "Regie",
-     "Denis Villeneuve"
-    ],
-    [
-     "Mit",
-     "Timothée Chalamet, Zendaya, Jason Momoa, Florence Pugh"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=TIKkCdEuk-Y",
-   "link": "https://www.themoviedb.org/movie/1170608",
-   "bild": "https://image.tmdb.org/t/p/w500/7JcLIa7aK0UOahsevVwW9bGRgiE.jpg",
-   "news": [
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "Before ‘Dune: Part Three,’ Timothée Chalamet’s Crime Romance Is Officially Being Removed From Streaming",
-     "link": "https://collider.com/timothee-chalamet-hot-summer-nights-leaving-plex-december-2026/",
-     "datum": "2026-11-29T13:00:12.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Denis Villeneuve \"Deeply Disappointed\" That ‘Avengers: Doomsday’ Will Launch On Same Weekend As ‘Dune: Part Three’",
-     "link": "https://deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307/",
-     "datum": "2026-11-27T17:39:23.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘Dune: Part Three’ Stars Set For Very Childish BBC Prank Tonight",
-     "link": "https://deadline.com/2026/11/chalamet-dune-part-three-prank-bbc-children-in-need-1237222621/",
-     "datum": "2026-11-13T10:44:26.000Z"
-    }
-   ]
-  },
   "movie-1078446": {
    "titel": "Violent Night - Eine Tödliche Bescherung",
    "original": "Violent Night 2",
@@ -1808,7 +1806,15 @@
    "trailer": "https://www.youtube.com/watch?v=KsgHHcqzAys",
    "link": "https://www.themoviedb.org/movie/1078446",
    "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
-   "news": []
+   "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Violent Night 2’ Review: David Harbour Reprises His Ass-Kicking Santa in a Less Jolly, Thematically Incoherent Sequel",
+     "link": "https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/",
+     "datum": "2026-12-02T19:33:49.000Z"
+    }
+   ]
   },
   "movie-1117898": {
    "titel": "Der Kater mit Hut",
@@ -1825,7 +1831,7 @@
    "fakten": [
     [
      "Laufzeit",
-     "1 Std 48 Min"
+     "1 Std 54 Min"
     ],
     [
      "Regie",
@@ -1840,9 +1846,9 @@
      "7.4 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=XBQXIBsLQsY",
+   "trailer": "https://www.youtube.com/watch?v=liuve08IwzE",
    "link": "https://www.themoviedb.org/movie/1117898",
-   "bild": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
+   "bild": "https://image.tmdb.org/t/p/w500/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
    "news": [
     {
      "quelle": "Collider",
@@ -1866,6 +1872,33 @@
      "datum": "2026-11-06T19:16:12.000Z"
     }
    ]
+  },
+  "movie-1301248": {
+   "titel": "2 Aile Arasında",
+   "original": "2 Aile Arasında",
+   "leitsatz": null,
+   "handlung": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
+   "genres": [
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 23 Min"
+    ],
+    [
+     "Regie",
+     "Ozan Açıktan"
+    ],
+    [
+     "Mit",
+     "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=lQL4U6OQ6ck",
+   "link": "https://www.themoviedb.org/movie/1301248",
+   "bild": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
+   "news": []
   },
   "movie-1401459": {
    "titel": "Fjord",
@@ -1934,33 +1967,6 @@
     }
    ]
   },
-  "movie-1301248": {
-   "titel": "2 Aile Arasında",
-   "original": "2 Aile Arasında",
-   "leitsatz": null,
-   "handlung": "Fikret (Fiko) und Solmaz sind nach den Ereignissen des ersten Films zu einer echten Familie geworden. Doch Jahre später taucht die aus Adana stammende Familie Kurt wieder auf und bringt alte Konflikte, Verletzungen und neue Geheimnisse ans Licht. Als die Missverständnisse zwischen den beiden Familien auf Fikrets panische Reaktionen treffen, verwandelt sich alles erneut in ein urkomisches Chaos.",
-   "genres": [
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 23 Min"
-    ],
-    [
-     "Regie",
-     "Ozan Açıktan"
-    ],
-    [
-     "Mit",
-     "Engin Günaydın, Demet Evgar, Erdal Özyağcılar, Devrim Yakut"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=lQL4U6OQ6ck",
-   "link": "https://www.themoviedb.org/movie/1301248",
-   "bild": "https://image.tmdb.org/t/p/w500/yxN4HqPSZxXcThktZNHd7zdInuM.jpg",
-   "news": []
-  },
   "movie-1260649": {
    "titel": "Jumanji: Open World",
    "original": "Jumanji: Open World",
@@ -2023,6 +2029,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
    "news": [
     {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "Watch the ‘Club Kid’ Casting Director Explain Why Jordan Firstman’s Close Friends Still Had to Audition",
+     "link": "https://www.indiewire.com/features/craft/club-kid-casting-director-craft-roundtables-1235232600/",
+     "datum": "2026-12-03T00:00:00.000Z"
+    },
+    {
      "quelle": "Deadline",
      "art": "film",
      "titel": "Indie Holiday Push: ‘Minotaur’, ‘Elsinore’  ‘Josephine’ Debut With Cameron Winter Concert Film; ‘Club Kid’ Expands – Specialty Preview",
@@ -2049,13 +2062,6 @@
      "titel": "How Casting the New ‘Harry Potter’ Helped ‘Club Kid’ Find Its Adorable 10-Year-Old Star",
      "link": "https://www.indiewire.com/features/craft/casting-harry-potter-club-kid-jordan-firstman-son-1235226517/",
      "datum": "2026-11-10T21:02:21.000Z"
-    },
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "‘Club Kid,’ ‘Queen at Sea’ Earn Top Prizes at Philadelphia Film Festival; 35th Edition Sets All-Time Attendance Record (EXCLUSIVE)",
-     "link": "https://variety.com/2026/film/news/club-kid-earn-philadelphia-film-festival-winners-1236939676/",
-     "datum": "2026-11-04T21:03:28.000Z"
     }
    ]
   },
@@ -2086,6 +2092,20 @@
    "link": "https://www.themoviedb.org/movie/1452168",
    "bild": "https://image.tmdb.org/t/p/w500/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
    "news": [
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘Behemoth!’ Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/behemoth-filmmaker-tony-gilroy-los-angeles-chamber-orchestra-1236768191/",
+     "datum": "2026-12-03T01:31:07.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Behemoth!’ Writer-Director Tony Gilroy Among L.A. Chamber Orchestra’s 2027 Gala Honorees",
+     "link": "https://deadline.com/2026/12/behemoth-tony-gilroy-la-chamber-orchestra-2027-gala-honoree-1237238806/",
+     "datum": "2026-12-02T22:01:08.000Z"
+    },
     {
      "quelle": "IndieWire",
      "art": "film",
@@ -2197,6 +2217,47 @@
    "link": "https://www.themoviedb.org/movie/1421903",
    "bild": "https://image.tmdb.org/t/p/w500/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg",
    "news": []
+  },
+  "movie-1437981": {
+   "titel": "Coward",
+   "original": "Les Braves",
+   "leitsatz": null,
+   "handlung": "Während sich der Erste Weltkrieg immer weiter hinzieht, brennt Pierre, ein neu an der Front eingetroffener Soldat, darauf, sich zu beweisen. Hinter den Linien begegnet er Francis, der seine Kameraden mit einer Theaterrevue aufheitern will. Während die Gewalt unvermindert anhält, suchen beide Männer nach Wegen, der Brutalität des Krieges zu entkommen – und sei es nur für einen Augenblick.",
+   "genres": [
+    "Drama",
+    "Liebesfilm",
+    "Kriegsfilm"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 0 Min"
+    ],
+    [
+     "Regie",
+     "Lukas Dhont"
+    ],
+    [
+     "Mit",
+     "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.6 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=6E28mNqDIQU",
+   "link": "https://www.themoviedb.org/movie/1437981",
+   "bild": "https://image.tmdb.org/t/p/w500/xGiQYHSBXVlMqCdhEoSBjcMUWex.jpg",
+   "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Coward’ Trailer: Lukas Dhont’s Belgian Oscar Entry Is a Queer Stunner",
+     "link": "https://www.indiewire.com/news/trailers/coward-trailer-lukas-dhont-belgian-oscar-entry-1235230581/",
+     "datum": "2026-11-24T16:00:00.000Z"
+    }
+   ]
   },
   "movie-1165366": {
    "titel": "De Gaulle: Zeit des Widerstands",
@@ -2417,52 +2478,11 @@
     }
    ]
   },
-  "movie-1437981": {
-   "titel": "Coward",
-   "original": "Les Braves",
-   "leitsatz": null,
-   "handlung": "Während sich der Erste Weltkrieg immer weiter hinzieht, brennt Pierre, ein neu an der Front eingetroffener Soldat, darauf, sich zu beweisen. Hinter den Linien begegnet er Francis, der seine Kameraden mit einer Theaterrevue aufheitern will. Während die Gewalt unvermindert anhält, suchen beide Männer nach Wegen, der Brutalität des Krieges zu entkommen – und sei es nur für einen Augenblick.",
-   "genres": [
-    "Drama",
-    "Liebesfilm",
-    "Kriegsfilm"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 0 Min"
-    ],
-    [
-     "Regie",
-     "Lukas Dhont"
-    ],
-    [
-     "Mit",
-     "Emmanuel Macchia, Valentin Campagne, Jef Jacobs, Willem De Schryver"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.5 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=6E28mNqDIQU",
-   "link": "https://www.themoviedb.org/movie/1437981",
-   "bild": "https://image.tmdb.org/t/p/w500/xGiQYHSBXVlMqCdhEoSBjcMUWex.jpg",
-   "news": [
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘Coward’ Trailer: Lukas Dhont’s Belgian Oscar Entry Is a Queer Stunner",
-     "link": "https://www.indiewire.com/news/trailers/coward-trailer-lukas-dhont-belgian-oscar-entry-1235230581/",
-     "datum": "2026-11-24T16:00:00.000Z"
-    }
-   ]
-  },
   "movie-1554956": {
    "titel": "Der Festländer",
    "original": "The Incomer",
    "leitsatz": null,
-   "handlung": "On an Orkney isle, siblings Isla and Sandy survive by hunting seabirds, retelling the stories of their ancestors, and defending the isle from dreaded \"Incomers\". Their world is upended with the arrival of an awkward council worker who has come to uproot them from their homeland.",
+   "handlung": "Auf einer der Orkney-Inseln schlagen sich die Geschwister Isla und Sandy mit der Jagd auf Seevögel, dem Weitererzählen der Geschichten ihrer Vorfahren und der Verteidigung der Insel gegen die gefürchteten „Festländer“ durch. Ihre Welt wird durch die Ankunft eines unbeholfenen Gemeindemitarbeiters auf den Kopf gestellt, der gekommen ist, um sie aus ihrer Heimat zu vertreiben.",
    "genres": [
     "Komödie",
     "Drama"
@@ -2485,11 +2505,10 @@
      "7.2 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=0gXMYWbppNM",
+   "trailer": "https://www.youtube.com/watch?v=1PWP-8UNze4",
    "link": "https://www.themoviedb.org/movie/1554956",
    "bild": "https://image.tmdb.org/t/p/w500/GtMzqttY4jn1x5rnHt7saLWKJC.jpg",
-   "news": [],
-   "sprache": "en"
+   "news": []
   },
   "movie-1165369": {
    "titel": "De Gaulle - Zeit der Freiheit",
@@ -2654,37 +2673,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/8ESrQhJW1q3a96CkQ4TZjCIo91r.jpg",
    "news": []
   },
-  "movie-1096228": {
-   "titel": "Musk",
-   "original": "Musk",
-   "leitsatz": "Ein schonungsloser Blick auf den ungezügeltesten Mann der Erde.",
-   "handlung": "Eine schonungslose Analyse von Elon Musk, dem Technologie-Milliardär und CEO von Tesla, SpaceX und Twitter.",
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "3 Std 58 Min"
-    ],
-    [
-     "Regie",
-     "Alex Gibney"
-    ],
-    [
-     "Mit",
-     "Elon Musk, Alex Gibney, Justine Musk, Ashley St. Clair"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.7 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=eY_8SyndC10",
-   "link": "https://www.themoviedb.org/movie/1096228",
-   "bild": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-   "news": []
-  },
   "movie-1404684": {
    "titel": "Nur geträumt",
    "original": "Juste une illusion",
@@ -2717,70 +2705,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/aeEqPMjDCP9zrfViDb7xrcRbN5p.jpg",
    "news": []
   },
-  "movie-1629109": {
-   "titel": "Unholy Night",
-   "original": "Unholy Night",
-   "leitsatz": null,
-   "handlung": "Als wäre der Weihnachtsabend in einer italienischen Großfamilie nicht anstrengend genug: Als plötzlich Ginos vor Jahren verstorbene Nonna reichlich verwest in der Küche steht, ist schnelles Handeln gefragt. Die tote Oma hat schlechte Laune, was der K.-o.-Schlag von Onkel Bruno mittels einer Bratpfanne belegt. Schließlich fehlt im Nudelwasser das Salz und die Jugend von heute hat vor nichts mehr Respekt. Wer zum Teufel hat es gewagt, ihr Haus zu verkaufen? Ein paar Kämpfe und Leichen später kann Nonna Pina im Keller unschädlich gemacht werden. Zunächst. Denn sie ist nicht die einzige Untote, die sich an diesem Heiligen Abend aus dem Grab erhebt.",
-   "genres": [
-    "Horror",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 31 Min"
-    ],
-    [
-     "Regie",
-     "Michael Gabriele"
-    ],
-    [
-     "Mit",
-     "Marc Bendavid, Shailene Garnett, Jacqueline Robbins, Ron Lea"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KoaW6VfYa6k",
-   "link": "https://www.themoviedb.org/movie/1629109",
-   "bild": "https://image.tmdb.org/t/p/w500/ciistWOpV69FicybWfmN36xyIUF.jpg",
-   "news": []
-  },
-  "movie-539745": {
-   "titel": "Animal Farm",
-   "original": "Animal Farm",
-   "leitsatz": null,
-   "handlung": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Drama",
-    "Familie",
-    "Science Fiction"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 35 Min"
-    ],
-    [
-     "Regie",
-     "Andy Serkis"
-    ],
-    [
-     "Mit",
-     "Seth Rogen, Gaten Matarazzo, Steve Buscemi, Glenn Close"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=X1b6_699HqY",
-   "link": "https://www.themoviedb.org/movie/539745",
-   "bild": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
-   "news": [],
-   "sprache": "en"
-  },
   "movie-1372443": {
    "titel": "Ein Leben für einen Traum - Mr. Irrelevant",
    "original": "Mr. Irrelevant",
@@ -2809,6 +2733,65 @@
    "news": [],
    "sprache": "en"
   },
+  "movie-1629109": {
+   "titel": "Unholy Night",
+   "original": "Unholy Night",
+   "leitsatz": null,
+   "handlung": "Als wäre der Weihnachtsabend in einer italienischen Großfamilie nicht anstrengend genug: Als plötzlich Ginos vor Jahren verstorbene Nonna reichlich verwest in der Küche steht, ist schnelles Handeln gefragt. Die tote Oma hat schlechte Laune, was der K.-o.-Schlag von Onkel Bruno mittels einer Bratpfanne belegt. Schließlich fehlt im Nudelwasser das Salz und die Jugend von heute hat vor nichts mehr Respekt. Wer zum Teufel hat es gewagt, ihr Haus zu verkaufen? Ein paar Kämpfe und Leichen später kann Nonna Pina im Keller unschädlich gemacht werden. Zunächst. Denn sie ist nicht die einzige Untote, die sich an diesem Heiligen Abend aus dem Grab erhebt.",
+   "genres": [
+    "Horror",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 31 Min"
+    ],
+    [
+     "Regie",
+     "Michael Gabriele"
+    ],
+    [
+     "Mit",
+     "Marc Bendavid, Shailene Garnett, Jacqueline Robbins, Ron Lea"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KoaW6VfYa6k",
+   "link": "https://www.themoviedb.org/movie/1629109",
+   "bild": "https://image.tmdb.org/t/p/w500/ciistWOpV69FicybWfmN36xyIUF.jpg",
+   "news": []
+  },
+  "movie-1096228": {
+   "titel": "Musk",
+   "original": "Musk",
+   "leitsatz": "Ein schonungsloser Blick auf den ungezügeltesten Mann der Erde.",
+   "handlung": "Eine schonungslose Analyse von Elon Musk, dem Technologie-Milliardär und CEO von Tesla, SpaceX und Twitter.",
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "3 Std 58 Min"
+    ],
+    [
+     "Regie",
+     "Alex Gibney"
+    ],
+    [
+     "Mit",
+     "Elon Musk, Alex Gibney, Justine Musk, Ashley St. Clair"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.8 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eY_8SyndC10",
+   "link": "https://www.themoviedb.org/movie/1096228",
+   "bild": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+   "news": []
+  },
   "movie-1297467": {
    "titel": "Der Exorzist: Märtyrer",
    "original": "The Exorcist: Martyrs",
@@ -2831,62 +2814,6 @@
    "link": "https://www.themoviedb.org/movie/1297467",
    "bild": "https://image.tmdb.org/t/p/w500/nituVk6sSSyOk1Q3SWjs5DmefVU.jpg",
    "news": []
-  },
-  "movie-458896": {
-   "titel": "Die Nachtigall",
-   "original": "The Nightingale",
-   "leitsatz": null,
-   "handlung": "Basierend auf dem weltweiten Bestseller von Kristin Hannah, erzählt DIE NACHTIGALL die bewegende Geschichte zweier Schwestern, die während des Zweiten Weltkriegs auf unterschiedliche, aber gleichermaßen mutige Wege geraten. Inmitten von Krieg und Widerstand kämpfen sie für ihr Überleben und ihre Freiheit. Die mehrfach ausgezeichneten Schauspielerinnen und Schwestern Elle Fanning und Dakota Fanning stehen dafür erstmals gemeinsam vor der Kamera.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Michael Morris"
-    ],
-    [
-     "Mit",
-     "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=t_zHjNW_Cjs",
-   "link": "https://www.themoviedb.org/movie/458896",
-   "bild": "https://image.tmdb.org/t/p/w500/mAdIrA5V1fjoyN04UCIxsBzdJlO.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Everything We Know About ‘The Nightingale’ Movie So Far: Release Date, Stars  More",
-     "link": "https://deadline.com/feature/the-nightingale-movie-news-updates-kristin-hannah-book-1236690359/",
-     "datum": "2026-11-19T21:40:48.000Z"
-    }
-   ]
-  },
-  "movie-1517333": {
-   "titel": "K-POP: The Debut",
-   "original": "K-POP: The Debut",
-   "leitsatz": null,
-   "handlung": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
-   "genres": [
-    "Musik",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Benson Lee"
-    ],
-    [
-     "Mit",
-     "Ji-young Yoo, Eric Nam, Tony Revolori, Yoo Ji-tae"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=j8mVWxWRvO0",
-   "link": "https://www.themoviedb.org/movie/1517333",
-   "bild": "https://image.tmdb.org/t/p/w500/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
-   "news": [],
-   "sprache": "en"
   },
   "movie-621304": {
    "titel": "Children of Blood and Bone",
@@ -2925,88 +2852,72 @@
    ],
    "sprache": "en"
   },
-  "movie-1425859": {
-   "titel": "Remain",
-   "original": "Remain",
+  "movie-539745": {
+   "titel": "Animal Farm",
+   "original": "Animal Farm",
    "leitsatz": null,
-   "handlung": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
+   "handlung": "A group of farm animals rise up against their neglectful owner, dreaming of equality and freedom. But as the pigs take control, the revolution turns into tyranny, with truth rewritten and dissent crushed.",
    "genres": [
-    "Liebesfilm",
-    "Mystery",
-    "Horror"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "M. Night Shyamalan"
-    ],
-    [
-     "Mit",
-     "Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters, Julie Hagerty"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
-   "link": "https://www.themoviedb.org/movie/1425859",
-   "bild": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "movie-1288438": {
-   "titel": "Godzilla x Kong: Supernova",
-   "original": "Godzilla x Kong: Supernova",
-   "leitsatz": null,
-   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
-   "genres": [
-    "Science Fiction",
-    "Action",
-    "Abenteuer"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Grant Sputore"
-    ],
-    [
-     "Mit",
-     "Kaitlyn Dever, Dan Stevens, Jack O'Connell, Delroy Lindo"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
-   "link": "https://www.themoviedb.org/movie/1288438",
-   "bild": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "movie-1496491": {
-   "titel": "Comédie Française",
-   "original": "De la Comédie-Française",
-   "leitsatz": null,
-   "handlung": "Macbeth als durchgeknallte Komödie? Nein, hierbei handelt es sich nicht um eine halsbrecherische Neuinterpretation des klassischen Stoffes am geschichtsträchtigen Nationaltheater Comédie-Française. Vielmehr sind es die in der Tat halsbrecherischen letzten drei Stunden, die der jungen Regisseurin Nina noch bleiben, um ihren Premierenabend gut über die Bühne zu bringen. Gut über oder auf die Bühne bringen lässt sich an diesem Tag jedoch rein gar nichts! Ein peinlich-pedantischer Portier oder ein über der Bühne schwebender Kinderwagen sind dabei noch das geringere Übel. Selbst die Bühnenbeleuchtung macht unmissverständlich klar, dass das absolute Chaos Einzug in die altehrwürdigen Gemäuer Einzug gehalten hat. Eigentlich Grund genug für Nina, alles abzublasen, doch in der Comédie-Française gilt ein ungeschriebenes Gesetz: die Vorstellung wird nicht abgesagt – unter keinen Umständen!",
-   "genres": [
-    "Komödie"
+    "Animation",
+    "Komödie",
+    "Drama",
+    "Familie",
+    "Science Fiction"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "1 Std 25 Min"
+     "1 Std 35 Min"
     ],
     [
      "Regie",
-     "Bertrand Usclat, Martin Darondeau"
+     "Andy Serkis"
     ],
     [
      "Mit",
-     "Pauline Clément, Laurent Stocker, Julien Frison, Marina Hands"
+     "Seth Rogen, Gaten Matarazzo, Steve Buscemi, Glenn Close"
     ],
     [
      "TMDB-Wertung",
-     "6.7 / 10"
+     "6.2 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=5XIcnV-1qZI",
-   "link": "https://www.themoviedb.org/movie/1496491",
-   "bild": "https://image.tmdb.org/t/p/w500/tmfj0vwLuFRPeyGXWAYCyZ2zxHQ.jpg",
-   "news": []
+   "trailer": "https://www.youtube.com/watch?v=X1b6_699HqY",
+   "link": "https://www.themoviedb.org/movie/539745",
+   "bild": "https://image.tmdb.org/t/p/w500/6pzI1DIlxwAFffw9OZcG6cr031U.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "movie-458896": {
+   "titel": "Die Nachtigall",
+   "original": "The Nightingale",
+   "leitsatz": null,
+   "handlung": "Basierend auf dem weltweiten Bestseller von Kristin Hannah, erzählt DIE NACHTIGALL die bewegende Geschichte zweier Schwestern, die während des Zweiten Weltkriegs auf unterschiedliche, aber gleichermaßen mutige Wege geraten. Inmitten von Krieg und Widerstand kämpfen sie für ihr Überleben und ihre Freiheit. Die mehrfach ausgezeichneten Schauspielerinnen und Schwestern Elle Fanning und Dakota Fanning stehen dafür erstmals gemeinsam vor der Kamera.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Michael Morris"
+    ],
+    [
+     "Mit",
+     "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=t_zHjNW_Cjs",
+   "link": "https://www.themoviedb.org/movie/458896",
+   "bild": "https://image.tmdb.org/t/p/w500/mAdIrA5V1fjoyN04UCIxsBzdJlO.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Everything We Know About ‘The Nightingale’ Movie So Far: Release Date, Stars  More",
+     "link": "https://deadline.com/feature/the-nightingale-movie-news-updates-kristin-hannah-book-1236690359/",
+     "datum": "2026-11-19T21:40:48.000Z"
+    }
+   ]
   },
   "movie-1198746": {
    "titel": "Above the Below",
@@ -3037,62 +2948,80 @@
    "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
    "news": []
   },
-  "movie-1074074": {
-   "titel": "The Beloved - Mein liebster Mensch",
-   "original": "El ser querido",
+  "movie-1425859": {
+   "titel": "Remain",
+   "original": "Remain",
    "leitsatz": null,
-   "handlung": "Der gefeierte Filmregisseur Esteban Martínez ist nicht nur wegen seiner Filme eine Legende, sondern auch wegen seiner von Gewalt und Exzessen geprägten Vergangenheit. Für sein neuestes Projekt bietet er seiner Tochter Emilia eine Rolle an – unter dem Vorwand, ihr bei ihrer ins Stocken geratenen Schauspielkarriere helfen zu wollen. Das gemeinsame Leben am Set wird eine Nähe schaffen, die sie seit Jahren nicht mehr erlebt haben, aber es wird auch alte Wunden wieder aufreißen, die nie verheilt sind.",
+   "handlung": "When reclusive architect Tate Gordon moves to small coastal town to complete his latest project, he encounters an alluring young woman who pulls him out of his shell, and into the center of a deadly mystery that hangs over the town.",
    "genres": [
-    "Drama"
+    "Liebesfilm",
+    "Mystery",
+    "Horror"
    ],
    "fakten": [
     [
-     "Laufzeit",
-     "2 Std 16 Min"
-    ],
-    [
      "Regie",
-     "Rodrigo Sorogoyen"
+     "M. Night Shyamalan"
     ],
     [
      "Mit",
-     "Javier Bardem, Victoria Luengo, Melina Matthews, Malena Villa"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.0 / 10"
+     "Jake Gyllenhaal, Phoebe Dynevor, Ashley Walters, Julie Hagerty"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=2I5LLG2XBco",
-   "link": "https://www.themoviedb.org/movie/1074074",
-   "bild": "https://image.tmdb.org/t/p/w500/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-   "news": []
+   "trailer": "https://www.youtube.com/watch?v=Fso81Ypg9T4",
+   "link": "https://www.themoviedb.org/movie/1425859",
+   "bild": "https://image.tmdb.org/t/p/w500/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
+   "news": [],
+   "sprache": "en"
   },
-  "movie-1603262": {
-   "titel": "Everest: The Other Side",
-   "original": "Everest: The Other Side",
+  "movie-1517333": {
+   "titel": "K-POP: The Debut",
+   "original": "K-POP: The Debut",
    "leitsatz": null,
-   "handlung": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down.",
+   "handlung": "Lizzy Lee, a young Korean-American woman, has spent her life following the path her family chose for her, but when she earns a spot in a globally televised competition to form the next K-pop girl group, she travels to Seoul, South Korea, to pursue the dream she must still keep hidden.",
    "genres": [
-    "Dokumentarfilm"
+    "Musik",
+    "Komödie"
    ],
    "fakten": [
     [
-     "Laufzeit",
-     "1 Std 55 Min"
-    ],
-    [
      "Regie",
-     "Jimmy Chin, Elizabeth Chai Vasarhelyi"
+     "Benson Lee"
     ],
     [
      "Mit",
-     "Hilaree Nelson, Jim Morrison, Jimmy Chin, Elizabeth Chai Vasarhelyi"
+     "Ji-young Yoo, Eric Nam, Tony Revolori, Yoo Ji-tae"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=q6XUlPdTuto",
-   "link": "https://www.themoviedb.org/movie/1603262",
-   "bild": "https://image.tmdb.org/t/p/w500/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+   "trailer": "https://www.youtube.com/watch?v=j8mVWxWRvO0",
+   "link": "https://www.themoviedb.org/movie/1517333",
+   "bild": "https://image.tmdb.org/t/p/w500/9MED2GFhwsMJvYKEc9Wt7aB0S2a.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "movie-1288438": {
+   "titel": "Godzilla x Kong: Supernova",
+   "original": "Godzilla x Kong: Supernova",
+   "leitsatz": null,
+   "handlung": "Godzilla and Kong are back, bigger than ever. When a mysterious cosmic threat crashes on Earth, nature is turned on itself and catastrophic Titan activity breaks out all over the world. Kong is infected and turned into a foe, while Godzilla is faced with his deadliest opponent to date. Now people and the Titans must join forces to prevent a global disaster.",
+   "genres": [
+    "Science Fiction",
+    "Action",
+    "Abenteuer"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Grant Sputore"
+    ],
+    [
+     "Mit",
+     "Kaitlyn Dever, Dan Stevens, Jack O'Connell, Delroy Lindo"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=pa3nW0EYYcQ",
+   "link": "https://www.themoviedb.org/movie/1288438",
+   "bild": "https://image.tmdb.org/t/p/w500/gEGDDG6QMDFZ1sV32CGxvzaVPnv.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -3136,6 +3065,121 @@
      "datum": "2026-11-11T16:00:00.000Z"
     }
    ]
+  },
+  "movie-1496491": {
+   "titel": "Comédie Française",
+   "original": "De la Comédie-Française",
+   "leitsatz": null,
+   "handlung": "Macbeth als durchgeknallte Komödie? Nein, hierbei handelt es sich nicht um eine halsbrecherische Neuinterpretation des klassischen Stoffes am geschichtsträchtigen Nationaltheater Comédie-Française. Vielmehr sind es die in der Tat halsbrecherischen letzten drei Stunden, die der jungen Regisseurin Nina noch bleiben, um ihren Premierenabend gut über die Bühne zu bringen. Gut über oder auf die Bühne bringen lässt sich an diesem Tag jedoch rein gar nichts! Ein peinlich-pedantischer Portier oder ein über der Bühne schwebender Kinderwagen sind dabei noch das geringere Übel. Selbst die Bühnenbeleuchtung macht unmissverständlich klar, dass das absolute Chaos Einzug in die altehrwürdigen Gemäuer Einzug gehalten hat. Eigentlich Grund genug für Nina, alles abzublasen, doch in der Comédie-Française gilt ein ungeschriebenes Gesetz: die Vorstellung wird nicht abgesagt – unter keinen Umständen!",
+   "genres": [
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 25 Min"
+    ],
+    [
+     "Regie",
+     "Bertrand Usclat, Martin Darondeau"
+    ],
+    [
+     "Mit",
+     "Pauline Clément, Laurent Stocker, Julien Frison, Marina Hands"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.7 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=5XIcnV-1qZI",
+   "link": "https://www.themoviedb.org/movie/1496491",
+   "bild": "https://image.tmdb.org/t/p/w500/tmfj0vwLuFRPeyGXWAYCyZ2zxHQ.jpg",
+   "news": []
+  },
+  "movie-1532610": {
+   "titel": "Ink",
+   "original": "Ink",
+   "leitsatz": null,
+   "handlung": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
+   "genres": [
+    "Drama",
+    "Historie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 56 Min"
+    ],
+    [
+     "Regie",
+     "Danny Boyle"
+    ],
+    [
+     "Mit",
+     "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=-IK_cCkRqfU",
+   "link": "https://www.themoviedb.org/movie/1532610",
+   "bild": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning,’ ‘Savage House,’ ‘Ink’  ‘The Magic Faraway Tree’ Among Craft Winners",
+     "link": "https://deadline.com/2026/11/bifas-craft-awards-ink-the-magic-faraway-tree-1237232480/",
+     "datum": "2026-11-24T12:47:30.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Danny Boyle Talks ‘Ink’, The Common Architecture Of His Movies And More ‘28 Years Later’ As He Receives The Deadline Legend Award",
+     "link": "https://deadline.com/2026/11/danny-boyle-interview-ink-more-28-years-later-1237224197/",
+     "datum": "2026-11-15T01:00:33.000Z"
+    },
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Ink’ Trailer: Guy Pearce’s Rupert Murdoch Builds His Tabloid Empire in Danny Boyle’s Fleet Street Thriller",
+     "link": "https://www.indiewire.com/news/trailers/ink-trailer-danny-boyle-rupert-murdoch-jack-oconnell-1235226422/",
+     "datum": "2026-11-10T14:30:00.000Z"
+    }
+   ],
+   "sprache": "en"
+  },
+  "movie-1241803": {
+   "titel": "Les Misérables",
+   "original": "Les Misérables",
+   "leitsatz": null,
+   "handlung": "Nach 19 Jahren im Gefängnis, verurteilt wegen eines gestohlenen Brotes, kommt Jean Valjean frei. Unter falschem Namen beginnt er ein neues Leben. Als die todkranke Fabrikarbeiterin Fantine ihn um Hilfe bittet, verspricht er ihr, für ihre Tochter Cosette zu sorgen. Das Mädchen wächst bei den Thénardiers auf, die es ausbeuten und misshandeln.  Valjean nimmt Cosette zu sich und zieht sie auf wie seine eigene Tochter. Doch Inspektor Javert lässt nicht locker und will ihn um jeden Preis zurück hinter Gitter bringen. Im aufständischen Paris werden schließlich Valjean, Javert, Cosette und ihr geliebter Marius in die Wirren einer Gesellschaft im Umbruch hineingezogen.",
+   "genres": [
+    "Historie",
+    "Liebesfilm",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 58 Min"
+    ],
+    [
+     "Regie",
+     "Fred Cavayé"
+    ],
+    [
+     "Mit",
+     "Vincent Lindon, Tahar Rahim, Camille Cottin, Benjamin Lavernhe"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=PyBTjrK43Hg",
+   "link": "https://www.themoviedb.org/movie/1241803",
+   "bild": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
+   "news": []
   },
   "movie-920167": {
    "titel": "Witch on the Holy Night",
@@ -3196,89 +3240,36 @@
    "bild": "https://image.tmdb.org/t/p/w500/sT1TQeAy1PdRfPIb6rrM2DB7DB.jpg",
    "news": []
   },
-  "movie-1241803": {
-   "titel": "Les Misérables",
-   "original": "Les Misérables",
+  "movie-1074074": {
+   "titel": "The Beloved - Mein liebster Mensch",
+   "original": "El ser querido",
    "leitsatz": null,
-   "handlung": "Nach 19 Jahren im Gefängnis, verurteilt wegen eines gestohlenen Brotes, kommt Jean Valjean frei. Unter falschem Namen beginnt er ein neues Leben. Als die todkranke Fabrikarbeiterin Fantine ihn um Hilfe bittet, verspricht er ihr, für ihre Tochter Cosette zu sorgen. Das Mädchen wächst bei den Thénardiers auf, die es ausbeuten und misshandeln.  Valjean nimmt Cosette zu sich und zieht sie auf wie seine eigene Tochter. Doch Inspektor Javert lässt nicht locker und will ihn um jeden Preis zurück hinter Gitter bringen. Im aufständischen Paris werden schließlich Valjean, Javert, Cosette und ihr geliebter Marius in die Wirren einer Gesellschaft im Umbruch hineingezogen.",
+   "handlung": "Der gefeierte Filmregisseur Esteban Martínez ist nicht nur wegen seiner Filme eine Legende, sondern auch wegen seiner von Gewalt und Exzessen geprägten Vergangenheit. Für sein neuestes Projekt bietet er seiner Tochter Emilia eine Rolle an – unter dem Vorwand, ihr bei ihrer ins Stocken geratenen Schauspielkarriere helfen zu wollen. Das gemeinsame Leben am Set wird eine Nähe schaffen, die sie seit Jahren nicht mehr erlebt haben, aber es wird auch alte Wunden wieder aufreißen, die nie verheilt sind.",
    "genres": [
-    "Historie",
-    "Liebesfilm",
     "Drama"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "2 Std 58 Min"
+     "2 Std 16 Min"
     ],
     [
      "Regie",
-     "Fred Cavayé"
+     "Rodrigo Sorogoyen"
     ],
     [
      "Mit",
-     "Vincent Lindon, Tahar Rahim, Camille Cottin, Benjamin Lavernhe"
+     "Javier Bardem, Victoria Luengo, Melina Matthews, Malena Villa"
     ],
     [
      "TMDB-Wertung",
-     "6.9 / 10"
+     "7.0 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=PyBTjrK43Hg",
-   "link": "https://www.themoviedb.org/movie/1241803",
-   "bild": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
+   "trailer": "https://www.youtube.com/watch?v=2I5LLG2XBco",
+   "link": "https://www.themoviedb.org/movie/1074074",
+   "bild": "https://image.tmdb.org/t/p/w500/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
    "news": []
-  },
-  "movie-1532610": {
-   "titel": "Ink",
-   "original": "Ink",
-   "leitsatz": null,
-   "handlung": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
-   "genres": [
-    "Drama",
-    "Historie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 56 Min"
-    ],
-    [
-     "Regie",
-     "Danny Boyle"
-    ],
-    [
-     "Mit",
-     "Jack O'Connell, Guy Pearce, Claire Foy, Blake Harrison"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=-IK_cCkRqfU",
-   "link": "https://www.themoviedb.org/movie/1532610",
-   "bild": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning,’ ‘Savage House,’ ‘Ink’  ‘The Magic Faraway Tree’ Among Craft Winners",
-     "link": "https://deadline.com/2026/11/bifas-craft-awards-ink-the-magic-faraway-tree-1237232480/",
-     "datum": "2026-11-24T12:47:30.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Danny Boyle Talks ‘Ink’, The Common Architecture Of His Movies And More ‘28 Years Later’ As He Receives The Deadline Legend Award",
-     "link": "https://deadline.com/2026/11/danny-boyle-interview-ink-more-28-years-later-1237224197/",
-     "datum": "2026-11-15T01:00:33.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘Ink’ Trailer: Guy Pearce’s Rupert Murdoch Builds His Tabloid Empire in Danny Boyle’s Fleet Street Thriller",
-     "link": "https://www.indiewire.com/news/trailers/ink-trailer-danny-boyle-rupert-murdoch-jack-oconnell-1235226422/",
-     "datum": "2026-11-10T14:30:00.000Z"
-    }
-   ],
-   "sprache": "en"
   },
   "movie-1319522": {
    "titel": "Gohan – Drei Leben auf vier Pfoten",
@@ -3307,36 +3298,62 @@
    "bild": "https://image.tmdb.org/t/p/w500/ai1aZhF6NZ5LqHWxX1GziBN8luj.jpg",
    "news": []
   },
-  "movie-1316999": {
-   "titel": "Tangles – Durcheinander",
-   "original": "Tangles",
+  "movie-1603262": {
+   "titel": "Everest: The Other Side",
+   "original": "Everest: The Other Side",
    "leitsatz": null,
-   "handlung": "A young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+   "handlung": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down.",
    "genres": [
-    "Animation",
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 55 Min"
+    ],
+    [
+     "Regie",
+     "Jimmy Chin, Elizabeth Chai Vasarhelyi"
+    ],
+    [
+     "Mit",
+     "Hilaree Nelson, Jim Morrison, Jimmy Chin, Elizabeth Chai Vasarhelyi"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=q6XUlPdTuto",
+   "link": "https://www.themoviedb.org/movie/1603262",
+   "bild": "https://image.tmdb.org/t/p/w500/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "movie-1475768": {
+   "titel": "Maatrubhumi: May War Rest in Peace",
+   "original": "मातृभूमि",
+   "leitsatz": null,
+   "handlung": "Ausgehend von den Ereignissen, die sich am 15. Juni 2020 in der Region Galwan zwischen indischen und chinesischen Truppen ereigneten, als 200 indische Soldaten ihr Territorium tapfer gegen eine Streitmacht von 1.200 Soldaten der chinesischen Volksbefreiungsarmee verteidigten",
+   "genres": [
+    "Action",
     "Drama",
-    "Komödie",
     "Historie"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "1 Std 42 Min"
+     "2 Std 34 Min"
     ],
     [
      "Regie",
-     "Leah Nelson"
+     "Apoorva Lakhia"
     ],
     [
      "Mit",
-     "Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston, Samira Wiley"
+     "Salman Khan, Chitrangada Singh, Anoop Bikram Shahi, Abhilash Chaudhary"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=rP58f4PPOwY",
-   "link": "https://www.themoviedb.org/movie/1316999",
-   "bild": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
-   "news": [],
-   "sprache": "en"
+   "trailer": null,
+   "link": "https://www.themoviedb.org/movie/1475768",
+   "bild": "https://image.tmdb.org/t/p/w500/si4RdbdCGZSy39N2EzN8dabszim.jpg",
+   "news": []
   },
   "movie-1466228": {
    "titel": "The Comeback King",
@@ -3372,6 +3389,37 @@
    ],
    "sprache": "en"
   },
+  "movie-1316999": {
+   "titel": "Tangles – Durcheinander",
+   "original": "Tangles",
+   "leitsatz": null,
+   "handlung": "A young woman is forced to return to the conservative small town where her bizarre family lives to take care of her mother, having to deal with the cruel reality of her mom's Alzheimer disease and become the daughter they need.",
+   "genres": [
+    "Animation",
+    "Drama",
+    "Komödie",
+    "Historie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 42 Min"
+    ],
+    [
+     "Regie",
+     "Leah Nelson"
+    ],
+    [
+     "Mit",
+     "Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston, Samira Wiley"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=rP58f4PPOwY",
+   "link": "https://www.themoviedb.org/movie/1316999",
+   "bild": "https://image.tmdb.org/t/p/w500/agQGw5Cux2CYaxI8UHlLbta2bgw.jpg",
+   "news": [],
+   "sprache": "en"
+  },
   "tv-294607": {
    "titel": "Trinity",
    "original": "Trinity",
@@ -3398,11 +3446,15 @@
     [
      "Sender/Dienst",
      "Netflix"
+    ],
+    [
+     "TMDB-Wertung",
+     "5.8 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=anlqL9CIUJ0",
    "link": "https://www.themoviedb.org/tv/294607",
-   "bild": "https://image.tmdb.org/t/p/w500/4V1DsqIwLmEKsgfzQayDF60eRYc.jpg",
+   "bild": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
    "news": [
     {
      "quelle": "Variety",
@@ -3447,6 +3499,13 @@
     {
      "quelle": "Moviepilot",
      "art": "film",
+     "titel": "Rupert Grint spielt wieder Ron Weasley: Erstes Bild des großen Harry Potter-Comebacks enthüllt",
+     "link": "https://www.moviepilot.de/news/rupert-grint-spielt-wieder-ron-weasley-erstes-bild-des-grossen-harry-potter-comebacks-enthullt-1165778",
+     "datum": "2026-12-02T18:10:00.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
      "titel": "Harry Potter-Star Warwick Davis, der Professor Flitwick in den Filmen und der Serie spielt, zeigt erstmals neuen Hogwarts-Look",
      "link": "https://www.moviepilot.de/news/harry-potter-warwick-davis-serie-1165762",
      "datum": "2026-12-02T11:00:00.000Z"
@@ -3471,13 +3530,6 @@
      "titel": "Harry Potter-Serie startet mit Doppelfolge – jetzt stehen die genauen Zeiten und Tage bei HBO Max fest",
      "link": "https://www.moviepilot.de/news/harry-potter-serie-start-hbo-max-uhrzeit-tag-episodenguide-1165753",
      "datum": "2026-12-01T22:51:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Harry Potter“ als Hörbuch: Diese bekannten Sprecher sind dabei und so kann man es hören",
-     "link": "https://www.serienjunkies.de/news/serien/harry-potter-hoerbuch-kammer-des-schreckens-bei-audible-94616919.html",
-     "datum": "2026-12-01T11:41:08.000Z"
     }
    ]
   },
@@ -3508,17 +3560,73 @@
      "Prime Video"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=uSOD8_uyJb8",
+   "trailer": "https://www.youtube.com/watch?v=McbQb0OTFLI",
    "link": "https://www.themoviedb.org/tv/337372",
    "bild": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
    "news": [],
    "sprache": "en"
   },
+  "tv-343798": {
+   "titel": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "original": "World War II: Behind Enemy Lines",
+   "leitsatz": null,
+   "handlung": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
+   "genres": [
+    "Dokumentarfilm",
+    "War & Politics"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 4 Folgen"
+    ],
+    [
+     "Mit",
+     "Josh Brolin"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=7eqt8zY3D0Y",
+   "link": "https://www.themoviedb.org/tv/343798",
+   "bild": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+   "news": []
+  },
+  "tv-341091": {
+   "titel": "Der perfekte Chef",
+   "original": "Il capo perfetto",
+   "leitsatz": null,
+   "handlung": "Im Herzen der italienischen Autoindustrie ringt der eigensinnige Leiter einer Lenkradfabrik um die Kontrolle über den Familienbetrieb – und sein eigenes Leben.",
+   "genres": [
+    "Komödie",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 6 Folgen"
+    ],
+    [
+     "Mit",
+     "Luca Zingaretti, Francesco Colella, Giovanni Esposito, Alessia Giuliani"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/341091",
+   "bild": "https://image.tmdb.org/t/p/w500/o50sQ5IGbtY19WH733xqyQsvrNH.jpg",
+   "news": []
+  },
   "tv-288672": {
    "titel": "Stolz und Vorurteil",
    "original": "Pride and Prejudice",
    "leitsatz": "„Es ist eine allgemein anerkannte Wahrheit, … “",
-   "handlung": "Elizabeth Bennet is an unmarried woman and the second of five daughters of Mr and Mrs Bennet from Hertfordshire, near London. The Bennet home can only be inherited by males in the family, so the pressure is on for the daughters to marry well or risk losing everything. While out in society, Elizabeth interacts with single men like Mr Darcy, an outwardly, misunderstood curmudgeon.",
+   "handlung": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
    "genres": [
     "Drama"
    ],
@@ -3571,43 +3679,6 @@
      "titel": "’Pride and Prejudice’s 10-Part Spin-Off Is the Perfect Binge Before Its Christmas Special",
      "link": "https://collider.com/britbox-pride-and-prejudice-replacement-the-other-bennet-sister-christmas-special/",
      "datum": "2026-11-18T19:41:34.000Z"
-    }
-   ],
-   "sprache": "en"
-  },
-  "tv-337600": {
-   "titel": "The Boy Who Stole Billions",
-   "original": "The Boy Who Stole Billions",
-   "leitsatz": null,
-   "handlung": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
-   "genres": [
-    "Dokumentarfilm",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 3 Folgen"
-    ],
-    [
-     "Mit",
-     "Sam Bankman-Fried"
-    ],
-    [
-     "Sender/Dienst",
-     "Prime Video"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=mrAqd_Yxq00",
-   "link": "https://www.themoviedb.org/tv/337600",
-   "bild": "https://image.tmdb.org/t/p/w500/hyeUQX6kwouMca3BY6afqbFkTwr.jpg",
-   "news": [
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘The Boy Who Stole Billions?’ Director Explains the Title’s Question Mark",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-boy-who-stole-billions-director-explains-question-mark-1236765087/",
-     "datum": "2026-11-30T23:11:09.000Z"
     }
    ],
    "sprache": "en"
@@ -3687,6 +3758,36 @@
      "datum": "2026-12-01T05:00:00.000Z"
     }
    ],
+   "sprache": "en"
+  },
+  "tv-241709": {
+   "titel": "THE ONE PIECE",
+   "original": "THE ONE PIECE",
+   "leitsatz": null,
+   "handlung": "Determined to become King of the Pirates, Monkey D. Luffy leads his Straw Hat crew across treacherous seas in search of the legendary One Piece while facing ruthless rivals, powerful enemies, and countless dangers along the way.",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 7 Folgen"
+    ],
+    [
+     "Mit",
+     "Mayumi Tanaka, 岡村明美, Kazuya Nakai, Kappei Yamaguchi"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=Dh8wBxUv3Is",
+   "link": "https://www.themoviedb.org/tv/241709",
+   "bild": "https://image.tmdb.org/t/p/w500/xGcPlcZ3fx3DlEGYB7ybky3V6Rh.jpg",
+   "news": [],
    "sprache": "en"
   },
   "tv-243214": {
@@ -3858,34 +3959,6 @@
    "trailer": "https://www.youtube.com/watch?v=nT8Mdw5nKd0",
    "link": "https://www.themoviedb.org/tv/285887",
    "bild": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-344186": {
-   "titel": "Melbourne Mates",
-   "original": "Melbourne Mates",
-   "leitsatz": null,
-   "handlung": "When two couples become housemates in Melbourne, their personalities clash as they navigate the ups and downs of relationships, money and their dreams.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Mit",
-     "Kaushik Ghantasala, దివ్య శ్రీపాద, Abhignya Vuthaluru"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=pxu40-Yh7O4",
-   "link": "https://www.themoviedb.org/tv/344186",
-   "bild": "https://image.tmdb.org/t/p/w500/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -4095,6 +4168,34 @@
    "bild": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "news": []
   },
+  "tv-3034": {
+   "titel": "Tatort",
+   "original": "Tatort",
+   "leitsatz": null,
+   "handlung": "Unter dem Titel Tatort sind streng genommen Dutzende von Krimiserien vereint. Jede ARD-Anstalt produziert innerhalb der Tatort-Reihe 90 Minuten lange Filme mit eigenen Ermittlern, die in der Regel Mordfälle aufzuklären haben. Auch das Schweizer und das Österreichische Fernsehen schicken eigene Polizisten ins Rennen.",
+   "genres": [
+    "Drama",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "58 Staffeln, 1352 Folgen"
+    ],
+    [
+     "Sender/Dienst",
+     "ORF 1, Das Erste"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=25xwL4s_tQU",
+   "link": "https://www.themoviedb.org/tv/3034",
+   "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+   "news": []
+  },
   "tv-4419": {
    "titel": "Real Time with Bill Maher",
    "original": "Real Time with Bill Maher",
@@ -4127,41 +4228,76 @@
    "bild": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
    "news": []
   },
-  "tv-456": {
-   "titel": "Die Simpsons",
-   "original": "The Simpsons",
+  "tv-81723": {
+   "titel": "The Gilded Age",
+   "original": "The Gilded Age",
    "leitsatz": null,
-   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "handlung": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
    "genres": [
-    "Animation",
-    "Komödie"
+    "Drama"
    ],
    "fakten": [
     [
      "Umfang",
-     "38 Staffeln, 816 Folgen"
+     "5 Staffeln, 33 Folgen"
     ],
     [
      "Von",
-     "Matt Groening"
+     "Julian Fellowes"
     ],
     [
      "Mit",
-     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
+     "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton"
     ],
     [
      "Sender/Dienst",
-     "FOX"
+     "HBO"
     ],
     [
      "TMDB-Wertung",
-     "8.0 / 10"
+     "7.7 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
-   "link": "https://www.themoviedb.org/tv/456",
-   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
-   "news": []
+   "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
+   "link": "https://www.themoviedb.org/tv/81723",
+   "bild": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘The Gilded Age’s Denée Benton Is \"Lobbying\" The Writers’ Room To Include U.S. History’s First Black Drag Queen",
+     "link": "https://deadline.com/2026/12/the-gilded-age-denee-benton-lobbying-first-black-drag-queen-1237238890/",
+     "datum": "2026-12-02T22:43:39.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Für alle Fans von „Downton Abbey“: „The Gilded Age“ wird für Staffel 5 von HBO verlängert",
+     "link": "https://www.serienjunkies.de/news/serien/fuer-alle-fans-von-downton-abbey-the-gilded-age-wird-fuer-staffel-von-hbo-verlaengert-94599441.html",
+     "datum": "2026-11-20T07:50:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Officially Gets Massive Expansion at HBO",
+     "link": "https://collider.com/the-gilded-age-season-5-renewed-hbo/",
+     "datum": "2026-11-19T19:37:15.000Z"
+    },
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Renewed for Fifth Season Following Ratings Boom",
+     "link": "https://www.indiewire.com/news/breaking-news/gilded-age-renewed-for-fifth-season-hbo-1235229564/",
+     "datum": "2026-11-19T19:00:00.000Z"
+    },
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘The Gilded Age’ Is Serving Up Ambition and Shame in Season 4 Return",
+     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-ambition-shame-season-4-analysis-1236751042/",
+     "datum": "2026-11-09T19:12:37.000Z"
+    }
+   ]
   },
   "tv-2734": {
    "titel": "Law & Order: Special Victims Unit",
@@ -4200,76 +4336,41 @@
    "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "news": []
   },
-  "tv-81723": {
-   "titel": "The Gilded Age",
-   "original": "The Gilded Age",
+  "tv-456": {
+   "titel": "Die Simpsons",
+   "original": "The Simpsons",
    "leitsatz": null,
-   "handlung": "Marian Brook ist Spross einer alteingesessenen, konservativen Familie im New York der 1880er Jahre. Sie kommt mit einer Nachbarsfamilie in Kontakt, der der skrupellose Eisenbahn-Tycoon George Russell vorsteht. Dessen Sohn ist der schnittige und zugängliche Larry, daneben gehört die ehrgeizige Ehefrau Bertha zur Familie. Die Tatsache, dass die Russells eben erst „kürzlich“ zu ihrem Reichtum gekommen sind, bildet eine Barriere für den Einstieg in die höhere Gesellschaft, in der Familientradition groß geschrieben wird. Marian stößt in eine neue Welt vor, die sich direkt vor ihrer Haustür befindet.",
+   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
    "genres": [
-    "Drama"
+    "Animation",
+    "Komödie"
    ],
    "fakten": [
     [
      "Umfang",
-     "5 Staffeln, 33 Folgen"
+     "38 Staffeln, 816 Folgen"
     ],
     [
      "Von",
-     "Julian Fellowes"
+     "Matt Groening"
     ],
     [
      "Mit",
-     "Carrie Coon, Morgan Spector, Louisa Jacobson, Denée Benton"
+     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
     ],
     [
      "Sender/Dienst",
-     "HBO"
+     "FOX"
     ],
     [
      "TMDB-Wertung",
-     "7.7 / 10"
+     "8.0 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=wKj1cMz3yfI",
-   "link": "https://www.themoviedb.org/tv/81723",
-   "bild": "https://image.tmdb.org/t/p/w500/eTAHRmVSE0vdtpvjzxOiM5yuQhs.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Für alle Fans von „Downton Abbey“: „The Gilded Age“ wird für Staffel 5 von HBO verlängert",
-     "link": "https://www.serienjunkies.de/news/serien/fuer-alle-fans-von-downton-abbey-the-gilded-age-wird-fuer-staffel-von-hbo-verlaengert-94599441.html",
-     "datum": "2026-11-20T07:50:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Officially Gets Massive Expansion at HBO",
-     "link": "https://collider.com/the-gilded-age-season-5-renewed-hbo/",
-     "datum": "2026-11-19T19:37:15.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Renewed for Fifth Season Following Ratings Boom",
-     "link": "https://www.indiewire.com/news/breaking-news/gilded-age-renewed-for-fifth-season-hbo-1235229564/",
-     "datum": "2026-11-19T19:00:00.000Z"
-    },
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Is Serving Up Ambition and Shame in Season 4 Return",
-     "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-ambition-shame-season-4-analysis-1236751042/",
-     "datum": "2026-11-09T19:12:37.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘The Gilded Age’ Season 4 Debuts To Series’ Best Premiere Audience Yet",
-     "link": "https://deadline.com/2026/11/the-gilded-age-season-4-premiere-audience-record-hbo-1237214741/",
-     "datum": "2026-11-05T20:17:08.000Z"
-    }
-   ]
+   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
+   "link": "https://www.themoviedb.org/tv/456",
+   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
+   "news": []
   },
   "tv-1416": {
    "titel": "Grey's Anatomy",
@@ -4311,50 +4412,6 @@
      "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
      "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
      "datum": "2026-11-12T09:51:24.000Z"
-    }
-   ]
-  },
-  "tv-549": {
-   "titel": "Law & Order",
-   "original": "Law & Order",
-   "leitsatz": null,
-   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "26 Staffeln, 552 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf"
-    ],
-    [
-     "Mit",
-     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
-   "link": "https://www.themoviedb.org/tv/549",
-   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
-     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
-     "datum": "2026-11-13T13:45:00.000Z"
     }
    ]
   },
@@ -4431,6 +4488,88 @@
     }
    ]
   },
+  "tv-549": {
+   "titel": "Law & Order",
+   "original": "Law & Order",
+   "leitsatz": null,
+   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
+   "genres": [
+    "Krimi",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "26 Staffeln, 552 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf"
+    ],
+    [
+     "Mit",
+     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.3 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
+   "link": "https://www.themoviedb.org/tv/549",
+   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
+     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
+     "datum": "2026-11-13T13:45:00.000Z"
+    }
+   ]
+  },
+  "tv-1877": {
+   "titel": "Phineas und Ferb",
+   "original": "Phineas and Ferb",
+   "leitsatz": null,
+   "handlung": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus. Dummerweise erweist sich ihre große Schwester Candace als reinste Spaßbremse, die nur darauf wartet, die Jungs bei der Mutter verpetzen zu können. Ganz nebenbei ist das Familien-Schnabeltier Perry in Wirklichkeit ein Geheimagent namens \"Agent P.\", der die Welt vor dem skrupellosen Dr. Doofenschmirtz retten muss.",
+   "genres": [
+    "Animation",
+    "Komödie",
+    "Familie",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 264 Folgen"
+    ],
+    [
+     "Von",
+     "Dan Povenmire, Jeff 'Swampy' Marsh"
+    ],
+    [
+     "Mit",
+     "Vincent Martella, Ashley French, Alyson Stoner, David Errigo Jr."
+    ],
+    [
+     "Sender/Dienst",
+     "Disney XD, Disney Channel"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=th9hxCGH_ms",
+   "link": "https://www.themoviedb.org/tv/1877",
+   "bild": "https://image.tmdb.org/t/p/w500/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
+   "news": []
+  },
   "tv-153312": {
    "titel": "Tulsa King",
    "original": "Tulsa King",
@@ -4490,72 +4629,6 @@
     }
    ]
   },
-  "tv-1877": {
-   "titel": "Phineas und Ferb",
-   "original": "Phineas and Ferb",
-   "leitsatz": null,
-   "handlung": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus. Dummerweise erweist sich ihre große Schwester Candace als reinste Spaßbremse, die nur darauf wartet, die Jungs bei der Mutter verpetzen zu können. Ganz nebenbei ist das Familien-Schnabeltier Perry in Wirklichkeit ein Geheimagent namens \"Agent P.\", der die Welt vor dem skrupellosen Dr. Doofenschmirtz retten muss.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Familie",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 264 Folgen"
-    ],
-    [
-     "Von",
-     "Dan Povenmire, Jeff 'Swampy' Marsh"
-    ],
-    [
-     "Mit",
-     "Vincent Martella, Ashley French, Alyson Stoner, David Errigo Jr."
-    ],
-    [
-     "Sender/Dienst",
-     "Disney XD, Disney Channel"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=th9hxCGH_ms",
-   "link": "https://www.themoviedb.org/tv/1877",
-   "bild": "https://image.tmdb.org/t/p/w500/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
-   "news": []
-  },
-  "tv-3034": {
-   "titel": "Tatort",
-   "original": "Tatort",
-   "leitsatz": null,
-   "handlung": "Unter dem Titel Tatort sind streng genommen Dutzende von Krimiserien vereint. Jede ARD-Anstalt produziert innerhalb der Tatort-Reihe 90 Minuten lange Filme mit eigenen Ermittlern, die in der Regel Mordfälle aufzuklären haben. Auch das Schweizer und das Österreichische Fernsehen schicken eigene Polizisten ins Rennen.",
-   "genres": [
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "57 Staffeln, 1352 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "ORF 1, Das Erste"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=25xwL4s_tQU",
-   "link": "https://www.themoviedb.org/tv/3034",
-   "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-   "news": []
-  },
   "tv-44006": {
    "titel": "Chicago Fire",
    "original": "Chicago Fire",
@@ -4590,6 +4663,13 @@
    "link": "https://www.themoviedb.org/tv/44006",
    "bild": "https://image.tmdb.org/t/p/w500/c1gvOG6a4UWkP4d6IUomYdwGs4G.jpg",
    "news": [
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘Chicago Fire’ Star’s Long-Awaited Sequel Officially Sets 2027 Release Date",
+     "link": "https://collider.com/the-family-stone-2-release-date-november-2027/",
+     "datum": "2026-12-03T03:01:12.000Z"
+    },
     {
      "quelle": "Serienjunkies",
      "art": "film",
@@ -4686,73 +4766,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
    "news": []
   },
-  "tv-30983": {
-   "titel": "Detektiv Conan",
-   "original": "名探偵コナン",
-   "leitsatz": null,
-   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
-   "genres": [
-    "Animation",
-    "Krimi",
-    "Mystery",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 1225 Folgen"
-    ],
-    [
-     "Mit",
-     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
-    ],
-    [
-     "Sender/Dienst",
-     "YTV"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
-   "link": "https://www.themoviedb.org/tv/30983",
-   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
-   "news": []
-  },
-  "tv-45790": {
-   "titel": "JoJo's Bizarre Adventure",
-   "original": "ジョジョの奇妙な冒険",
-   "leitsatz": null,
-   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
-   "genres": [
-    "Animation",
-    "Action & Adventure",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 202 Folgen"
-    ],
-    [
-     "Mit",
-     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix, TOKYO MX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.6 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
-   "link": "https://www.themoviedb.org/tv/45790",
-   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
-   "news": []
-  },
   "tv-65334": {
    "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
    "original": "Miraculous, les aventures de Ladybug et Chat Noir",
@@ -4790,57 +4803,72 @@
    "bild": "https://image.tmdb.org/t/p/w500/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
    "news": []
   },
-  "tv-75219": {
-   "titel": "9-1-1 Notruf L.A.",
-   "original": "9-1-1",
+  "tv-45790": {
+   "titel": "JoJo's Bizarre Adventure",
+   "original": "ジョジョの奇妙な冒険",
    "leitsatz": null,
-   "handlung": "Die Serie folgt den Leben der Ersthelfer von Los Angeles: Polizisten, Sanitäter, Feuerwehrleute und Mitarbeitern der Leitstelle.",
+   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
    "genres": [
-    "Drama",
-    "Krimi",
-    "Action & Adventure"
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
    ],
    "fakten": [
     [
      "Umfang",
-     "10 Staffeln, 150 Folgen"
-    ],
-    [
-     "Von",
-     "Ryan Murphy, Brad Falchuk"
+     "6 Staffeln, 202 Folgen"
     ],
     [
      "Mit",
-     "Angela Bassett, Jennifer Love Hewitt, Oliver Stark, Aisha Hinds"
+     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
     ],
     [
      "Sender/Dienst",
-     "ABC, FOX"
+     "Netflix, TOKYO MX"
     ],
     [
      "TMDB-Wertung",
-     "8.2 / 10"
+     "8.6 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=R4vKvvmt9vk",
-   "link": "https://www.themoviedb.org/tv/75219",
-   "bild": "https://image.tmdb.org/t/p/w500/sv17SPivB8UHa1yU4RW9C7rWclh.jpg",
-   "news": [
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘Final Destination’ Director Officially Returns to ‘9-1-1’ for Season 10",
-     "link": "https://collider.com/james-wong-final-destination-9-1-1season-10-directing/",
-     "datum": "2026-11-23T12:00:12.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Wann kehren „Grey‘s Anatomy“, „High Potential“, „9-1-1“ und „The Rookie“ mit neuen Staffeln zurück?",
-     "link": "https://www.serienjunkies.de/news/serien/abc-midseason-2027-alle-starttermine-im-ueberblick-94580446.html",
-     "datum": "2026-11-09T07:59:49.000Z"
-    }
-   ]
+   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
+   "link": "https://www.themoviedb.org/tv/45790",
+   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "news": []
+  },
+  "tv-30983": {
+   "titel": "Detektiv Conan",
+   "original": "名探偵コナン",
+   "leitsatz": null,
+   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
+   "genres": [
+    "Animation",
+    "Krimi",
+    "Mystery",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 1225 Folgen"
+    ],
+    [
+     "Mit",
+     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
+    ],
+    [
+     "Sender/Dienst",
+     "YTV"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
+   "link": "https://www.themoviedb.org/tv/30983",
+   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
+   "news": []
   }
  }
 }
