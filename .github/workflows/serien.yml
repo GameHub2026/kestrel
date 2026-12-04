@@ -26,7 +26,7 @@ jobs:
           done
           [ "$code" = "200" ] || { echo "Trakt nicht erreichbar ($code)"; exit 0; }
           echo "Trakt: $(jq length trakt.json) Serien im Verlauf"
-          curl -sf -X POST -H "x-merk-token: $MERK_TOKEN" -H "content-type: application/json" --data @trakt.json "https://kestrel-2tf.pages.dev/api/serien/trakt" | jq -c .
+          curl -sf -X POST -H "x-merk-token: $MERK_TOKEN" -H "content-type: application/json" --data @trakt.json "https://kestrelpress.org/api/serien/trakt" | jq -c .
       - name: Serien prüfen
         env:
           MERK_TOKEN: ${{ secrets.MERK_TOKEN }}
@@ -34,7 +34,7 @@ jobs:
           if [ -z "$MERK_TOKEN" ]; then echo "GitHub-Geheimnis MERK_TOKEN fehlt (Repo → Settings → Secrets → Actions)"; exit 1; fi
           ab=0
           while [ "$ab" != "null" ]; do
-            antwort=$(curl -sf -X POST -H "x-merk-token: $MERK_TOKEN" "https://kestrel-2tf.pages.dev/api/serien/pruefen?ab=$ab")
+            antwort=$(curl -sf -X POST -H "x-merk-token: $MERK_TOKEN" "https://kestrelpress.org/api/serien/pruefen?ab=$ab")
             echo "$antwort" | jq -c '{geprueft, gesamt, weiter, trakt, fehler: (.fehler | length)}'
             ab=$(echo "$antwort" | jq -r '.weiter')
           done
