@@ -200,7 +200,7 @@ const FEEDS = [
 const ARCHIV = path.resolve(import.meta.dirname, '../src/data/news-archiv.json');
 const ent = (t) => t.replace(/<!\[CDATA\[|\]\]>/g, '').replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;|&#8217;/g, '’').replace(/&#8216;/g, '‘').replace(/&#8220;|&#8221;/g, '"').replace(/&#8211;/g, '–').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#\d+;/g, '').trim();
 async function feed([quelle, url, art = 'film']) {
-  const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (Kestrel; +https://kestrel-2tf.pages.dev)' } });
+  const r = await fetch(url, { headers: { 'user-agent': 'Mozilla/5.0 (Kestrel; +https://kestrelpress.org)' } });
   if (!r.ok) throw new Error(`${quelle} ${r.status}`);
   const x = await r.text();
   return [...x.matchAll(/<item[\s>][\s\S]*?<\/item>/g)].map(([it]) => {
