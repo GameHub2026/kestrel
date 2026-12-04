@@ -1,85 +1,7 @@
 {
- "von": "2026-12-01",
- "bis": "2027-04-02",
+ "von": "2026-12-02",
+ "bis": "2027-04-03",
  "eintraege": [
-  {
-   "id": "tv-340862-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Collect & Praise",
-   "datum": "2026-12-01",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/4V1ivZYT4l8lqR2nUR9hO2Xg73M.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/340862",
-   "info": "tv-340862"
-  },
-  {
-   "id": "tv-344318-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Honey Trap",
-   "datum": "2026-12-01",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/6EfkLkxY3LcQyutAHdisgt3hQzw.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/344318",
-   "info": "tv-344318"
-  },
-  {
-   "id": "tv-4614-s24-2026-12-01",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Navy CIS",
-   "datum": "2026-12-01",
-   "text": "S24E7",
-   "jahr": "2003",
-   "bild": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-   "anbieter": [
-    "Disney+",
-    "Paramount+",
-    "WOW",
-    "Sky Go"
-   ],
-   "link": "https://www.themoviedb.org/tv/4614",
-   "info": "tv-4614"
-  },
-  {
-   "id": "tv-1877-s6-2026-12-01",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Phineas und Ferb",
-   "datum": "2026-12-01",
-   "text": "S6E3",
-   "jahr": "2007",
-   "bild": "https://image.tmdb.org/t/p/w342/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
-   "anbieter": [
-    "Disney+"
-   ],
-   "link": "https://www.themoviedb.org/tv/1877",
-   "info": "tv-1877"
-  },
-  {
-   "id": "tv-294607-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Trinity",
-   "datum": "2026-12-01",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/294607",
-   "info": "tv-294607"
-  },
   {
    "id": "tv-341091-s1",
    "art": "serie",
@@ -271,12 +193,28 @@
    "datum": "2026-12-04",
    "text": "Neue Serie",
    "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/jNWgYoIGpDMwfjI7k29N6lH4Dxf.jpg",
+   "bild": "https://image.tmdb.org/t/p/w342/oytDugo3QJg35XRmmJlABmeNotU.jpg",
    "anbieter": [
     "HBO Max"
    ],
    "link": "https://www.themoviedb.org/tv/300398",
    "info": "tv-300398"
+  },
+  {
+   "id": "tv-45790-s6-2026-12-04",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "JoJo's Bizarre Adventure",
+   "datum": "2026-12-04",
+   "text": "S6E12",
+   "jahr": "2012",
+   "bild": "https://image.tmdb.org/t/p/w342/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "anbieter": [
+    "Netflix",
+    "Crunchyroll"
+   ],
+   "link": "https://www.themoviedb.org/tv/45790",
+   "info": "tv-45790"
   },
   {
    "id": "tv-153312-s4-2026-12-04",
@@ -598,6 +536,21 @@
    ],
    "link": "https://www.themoviedb.org/tv/337372",
    "info": "tv-337372"
+  },
+  {
+   "id": "tv-331822-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Sunshine Girls",
+   "datum": "2026-12-15",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/331822",
+   "info": "tv-331822"
   },
   {
    "id": "movie-1003596-kino",
@@ -948,6 +901,19 @@
    "info": "tv-58841"
   },
   {
+   "id": "movie-1603262-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Everest: The Other Side",
+   "datum": "2027-01-06",
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1603262",
+   "info": "movie-1603262"
+  },
+  {
    "id": "tv-79744-s9",
    "art": "serie",
    "typ": "staffelstart",
@@ -1286,19 +1252,6 @@
    "info": "movie-1425859"
   },
   {
-   "id": "movie-1074074-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "The Beloved - Mein liebster Mensch",
-   "datum": "2027-02-04",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1074074",
-   "info": "movie-1074074"
-  },
-  {
    "id": "tv-241709-s1",
    "art": "serie",
    "typ": "serienstart",
@@ -1502,6 +1455,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
    "news": [
     {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
+     "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
+     "datum": "2026-12-03T23:59:22.000Z"
+    },
+    {
      "quelle": "Deadline",
      "art": "film",
      "titel": "‘Jumanji: Open World’ To Keep Holiday Moviegoing Festive With $45M+ Opening As ‘Avengers: Doomsday’ Soars To $300M+",
@@ -1528,13 +1488,6 @@
      "titel": "‘Avengers: Doomsday’ Directors Tease First Scene  Reveal \"There’s A Reason\" No MCU Movies Until ‘Secret Wars’",
      "link": "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/",
      "datum": "2026-12-01T01:30:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘Avengers: Doomsday’ Officially Confirms the Name of Victor Von Doom’s Son in New Footage",
-     "link": "https://collider.com/avengers-doomsday-doctor-doom-son-malachi-new-footage/",
-     "datum": "2026-11-27T22:44:09.000Z"
     }
    ]
   },
@@ -1704,6 +1657,13 @@
     {
      "quelle": "IndieWire",
      "art": "film",
+     "titel": "AFI Awards: ‘Dune: Part Three,’ ‘Disclosure Day,’ ‘Cliff Booth,’ ‘Obsession’ Among Year’s Best Films",
+     "link": "https://www.indiewire.com/awards/results/afi-awards-2026-dune-cliff-booth-1235232878/",
+     "datum": "2026-12-03T20:00:00.000Z"
+    },
+    {
+     "quelle": "IndieWire",
+     "art": "film",
      "titel": "‘Dune: Part Three’ First Reactions: Denis Villeneuve Ends His Trilogy with ‘Awe-Inducing Spectacle’ and a Polarizing Time Jump",
      "link": "https://www.indiewire.com/news/general-news/dune-part-three-first-reactions-1235232557/",
      "datum": "2026-12-03T05:51:03.000Z"
@@ -1728,13 +1688,6 @@
      "titel": "Before ‘Dune: Part Three,’ Timothée Chalamet’s Crime Romance Is Officially Being Removed From Streaming",
      "link": "https://collider.com/timothee-chalamet-hot-summer-nights-leaving-plex-december-2026/",
      "datum": "2026-11-29T13:00:12.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Denis Villeneuve \"Deeply Disappointed\" That ‘Avengers: Doomsday’ Will Launch On Same Weekend As ‘Dune: Part Three’",
-     "link": "https://deadline.com/2026/11/denis-villeneuve-disappointed-avengers-dune-release-date-1237234307/",
-     "datum": "2026-11-27T17:39:23.000Z"
     }
    ]
   },
@@ -1755,7 +1708,7 @@
     ],
     [
      "Regie",
-     "Alex Huston Fischer, Eleanor Wilson"
+     "Eleanor Wilson, Alex Huston Fischer"
     ],
     [
      "Mit",
@@ -1763,7 +1716,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.6 / 10"
+     "7.5 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
@@ -1821,6 +1774,13 @@
    "link": "https://www.themoviedb.org/movie/1078446",
    "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
    "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Violent Night 2’ Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise",
+     "link": "https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292/",
+     "datum": "2026-12-04T00:47:05.000Z"
+    },
     {
      "quelle": "Moviepilot",
      "art": "film",
@@ -1894,7 +1854,7 @@
      "7.4 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=liuve08IwzE",
+   "trailer": "https://www.youtube.com/watch?v=XBQXIBsLQsY",
    "link": "https://www.themoviedb.org/movie/1117898",
    "bild": "https://image.tmdb.org/t/p/w500/kZD7MgnjSPUnApgEfp2bgWr9ztv.jpg",
    "news": [
@@ -1920,6 +1880,44 @@
      "datum": "2026-11-06T19:16:12.000Z"
     }
    ]
+  },
+  "movie-1260649": {
+   "titel": "Jumanji: Open World",
+   "original": "Jumanji: Open World",
+   "leitsatz": null,
+   "handlung": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+   "genres": [
+    "Abenteuer",
+    "Komödie",
+    "Fantasy"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "2 Std 6 Min"
+    ],
+    [
+     "Regie",
+     "Jake Kasdan"
+    ],
+    [
+     "Mit",
+     "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=1y9vp9GLoYU",
+   "link": "https://www.themoviedb.org/movie/1260649",
+   "bild": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Jumanji: Open World’ To Keep Holiday Moviegoing Festive With $45M+ Opening As ‘Avengers: Doomsday’ Soars To $300M+",
+     "link": "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/",
+     "datum": "2026-12-03T17:16:19.000Z"
+    }
+   ],
+   "sprache": "en"
   },
   "movie-1401459": {
    "titel": "Fjord",
@@ -1987,44 +1985,6 @@
      "datum": "2026-11-08T03:50:26.000Z"
     }
    ]
-  },
-  "movie-1260649": {
-   "titel": "Jumanji: Open World",
-   "original": "Jumanji: Open World",
-   "leitsatz": null,
-   "handlung": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-   "genres": [
-    "Abenteuer",
-    "Komödie",
-    "Fantasy"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "2 Std 6 Min"
-    ],
-    [
-     "Regie",
-     "Jake Kasdan"
-    ],
-    [
-     "Mit",
-     "Dwayne Johnson, Kevin Hart, Jack Black, Karen Gillan"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=1y9vp9GLoYU",
-   "link": "https://www.themoviedb.org/movie/1260649",
-   "bild": "https://image.tmdb.org/t/p/w500/ntjF2gemedf3ZcWzARGt6cuZlnJ.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘Jumanji: Open World’ To Keep Holiday Moviegoing Festive With $45M+ Opening As ‘Avengers: Doomsday’ Soars To $300M+",
-     "link": "https://deadline.com/2026/12/box-office-jumanji-open-world-doomsday-projections-1237239674/",
-     "datum": "2026-12-03T17:16:19.000Z"
-    }
-   ],
-   "sprache": "en"
   },
   "movie-1585239": {
    "titel": "Club Kid",
@@ -2122,6 +2082,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/tuEaXf3y7i0C4DODmwLq3BczeqJ.jpg",
    "news": [
     {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Behemoth!’ Review: Pedro Pascal Plays a Wayward Cellist in Tony Gilroy’s Movingly Atonal Character Study About How People Conduct Themselves",
+     "link": "https://www.indiewire.com/criticism/movies/behemoth-movie-review-pedro-pascal-1235220030/",
+     "datum": "2026-12-03T19:24:35.000Z"
+    },
+    {
      "quelle": "The Hollywood Reporter",
      "art": "film",
      "titel": "‘Behemoth!’ Filmmaker Tony Gilroy to Be Honored by Los Angeles Chamber Orchestra",
@@ -2180,6 +2147,13 @@
    "link": "https://www.themoviedb.org/movie/940009",
    "bild": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
    "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "‘Ray Gunn’ Review: Brad Bird’s Longtime Passion Project Is a Retro-Futurist Detective Story with a Muddled Message",
+     "link": "https://www.indiewire.com/criticism/movies/ray-gunn-review-brad-bird-retro-detective-sam-rockwell-1235220330/",
+     "datum": "2026-12-03T21:15:00.000Z"
+    },
     {
      "quelle": "Serienjunkies",
      "art": "film",
@@ -2771,7 +2745,7 @@
     ],
     [
      "TMDB-Wertung",
-     "6.8 / 10"
+     "6.7 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=eY_8SyndC10",
@@ -2802,7 +2776,7 @@
      "Marc Bendavid, Shailene Garnett, Jacqueline Robbins, Ron Lea"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=KoaW6VfYa6k",
+   "trailer": "https://www.youtube.com/watch?v=NK6jh04qNyY",
    "link": "https://www.themoviedb.org/movie/1629109",
    "bild": "https://image.tmdb.org/t/p/w500/ciistWOpV69FicybWfmN36xyIUF.jpg",
    "news": []
@@ -2930,7 +2904,15 @@
    "trailer": "https://www.youtube.com/watch?v=iv15pVtCjK0",
    "link": "https://www.themoviedb.org/movie/1198746",
    "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
-   "news": []
+   "news": [
+    {
+     "quelle": "Variety",
+     "art": "film",
+     "titel": "‘Above the Below’ Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller",
+     "link": "https://variety.com/2026/film/reviews/above-the-below-review-1236965234/",
+     "datum": "2026-12-04T01:52:10.000Z"
+    }
+   ]
   },
   "movie-458896": {
    "titel": "Die Nachtigall",
@@ -3338,7 +3320,7 @@
     ],
     [
      "TMDB-Wertung",
-     "6.7 / 10"
+     "6.6 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=5XIcnV-1qZI",
@@ -3379,207 +3361,35 @@
    "bild": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
    "news": []
   },
-  "tv-294607": {
-   "titel": "Trinity",
-   "original": "Trinity",
+  "movie-1213227": {
+   "titel": "Train",
+   "original": "ட்ரெயின்",
    "leitsatz": null,
-   "handlung": "Als eine Marineoffizierin den Verteidigungsminister näher kennenlernt, kommt sie Geheimnissen auf die Spur, die ihn mit einer globalen Bedrohung in Verbindung bringen könnten.",
+   "handlung": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
    "genres": [
-    "War & Politics",
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 7 Folgen"
-    ],
-    [
-     "Von",
-     "Jed Mercurio"
-    ],
-    [
-     "Mit",
-     "Gugu Mbatha-Raw, Richard Madden, J. D. Pardo, Marcia Gay Harden"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ],
-    [
-     "TMDB-Wertung",
-     "5.7 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=anlqL9CIUJ0",
-   "link": "https://www.themoviedb.org/tv/294607",
-   "bild": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
-   "news": [
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "Netflix’s ‘Trinity’ Sets December Release Date, Drops Tense New Trailer (TV News Roundup)",
-     "link": "https://variety.com/2026/tv/news/tv-news-roundup-week-of-nov-2-1236937906/",
-     "datum": "2026-11-04T19:22:55.000Z"
-    }
-   ]
-  },
-  "tv-337372": {
-   "titel": "Eşref Tek",
-   "original": "Eşref Tek",
-   "leitsatz": null,
-   "handlung": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
-   "genres": [
-    "Action & Adventure",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 8 Folgen"
-    ],
-    [
-     "Von",
-     "Ethem Özışık"
-    ],
-    [
-     "Mit",
-     "Çağatay Ulusoy, Aybüke Pusat, Görkem Sevindik, Kübra Balcan"
-    ],
-    [
-     "Sender/Dienst",
-     "Prime Video"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=McbQb0OTFLI",
-   "link": "https://www.themoviedb.org/tv/337372",
-   "bild": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
-   "news": [],
-   "sprache": "en"
-  },
-  "tv-224377": {
-   "titel": "Harry Potter",
-   "original": "Harry Potter",
-   "leitsatz": null,
-   "handlung": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 8 Folgen"
-    ],
-    [
-     "Von",
-     "Francesca Gardiner"
-    ],
-    [
-     "Mit",
-     "Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow"
-    ],
-    [
-     "Sender/Dienst",
-     "HBO"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=SJVmeJaS44s",
-   "link": "https://www.themoviedb.org/tv/224377",
-   "bild": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "HBO Max: Neue Serien und Filme im Dezember 2026 mit „Harry Potter“, „Strike“ und mehr",
-     "link": "https://www.serienjunkies.de/news/serien/hbo-max-neue-serien-und-filme-im-dezember-2026-94620045.html",
-     "datum": "2026-12-03T07:39:26.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Rupert Grint spielt wieder Ron Weasley: Erstes Bild des großen Harry Potter-Comebacks enthüllt",
-     "link": "https://www.moviepilot.de/news/rupert-grint-spielt-wieder-ron-weasley-erstes-bild-des-grossen-harry-potter-comebacks-enthullt-1165778",
-     "datum": "2026-12-02T18:10:00.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Harry Potter-Star Warwick Davis, der Professor Flitwick in den Filmen und der Serie spielt, zeigt erstmals neuen Hogwarts-Look",
-     "link": "https://www.moviepilot.de/news/harry-potter-warwick-davis-serie-1165762",
-     "datum": "2026-12-02T11:00:00.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Neuer Fantasyfilm sieht aus wie ein dreister Harry Potter-Klon und sogar ein One Piece-Hauptdarsteller ist dabei",
-     "link": "https://www.moviepilot.de/news/neuer-fantasyfilm-sieht-aus-wie-ein-dreister-harry-potter-klon-1165758",
-     "datum": "2026-12-02T09:30:00.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Harry Potter und der Stein der Weisen“: Startzeiten für die HBO-Serie stehen fest",
-     "link": "https://www.serienjunkies.de/news/serien/harry-potter-serie-start-und-sendeplan-stehen-fest-94618146.html",
-     "datum": "2026-12-02T07:56:17.000Z"
-    }
-   ]
-  },
-  "tv-343798": {
-   "titel": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
-   "original": "World War II: Behind Enemy Lines",
-   "leitsatz": null,
-   "handlung": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
-   "genres": [
-    "Dokumentarfilm",
-    "War & Politics"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 4 Folgen"
-    ],
-    [
-     "Mit",
-     "Josh Brolin"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=7eqt8zY3D0Y",
-   "link": "https://www.themoviedb.org/tv/343798",
-   "bild": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-   "news": []
-  },
-  "tv-341091": {
-   "titel": "Der perfekte Chef",
-   "original": "Il capo perfetto",
-   "leitsatz": null,
-   "handlung": "Im Herzen der italienischen Autoindustrie ringt der eigensinnige Leiter einer Lenkradfabrik um die Kontrolle über den Familienbetrieb – und sein eigenes Leben.",
-   "genres": [
-    "Komödie",
+    "Action",
+    "Thriller",
     "Drama"
    ],
    "fakten": [
     [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
+     "Laufzeit",
+     "2 Std 26 Min"
+    ],
+    [
+     "Regie",
+     "Mysskin"
     ],
     [
      "Mit",
-     "Luca Zingaretti, Francesco Colella, Giovanni Esposito, Alessia Giuliani"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
+     "Vijay Sethupathi, Nassar, Shruti Haasan, Yugi Sethu"
     ]
    ],
    "trailer": null,
-   "link": "https://www.themoviedb.org/tv/341091",
-   "bild": "https://image.tmdb.org/t/p/w500/o50sQ5IGbtY19WH733xqyQsvrNH.jpg",
-   "news": []
+   "link": "https://www.themoviedb.org/movie/1213227",
+   "bild": "https://image.tmdb.org/t/p/w500/3u6yleXoPaqpzmje3dqnCktzt5C.jpg",
+   "news": [],
+   "sprache": "en"
   },
   "tv-288672": {
    "titel": "Stolz und Vorurteil",
@@ -3649,13 +3459,143 @@
    ],
    "sprache": "en"
   },
-  "tv-340862": {
-   "titel": "Collect & Praise",
-   "original": "Collect & Praise",
+  "tv-337372": {
+   "titel": "Eşref Tek",
+   "original": "Eşref Tek",
    "leitsatz": null,
-   "handlung": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
+   "handlung": "Set before the events of Eşref Rüya, Eşref Tek follows Eşref’s early years in the criminal underworld and his alliance with Kadir. The series explores the past, choices, and relationships that shaped Eşref into the man he would become.",
    "genres": [
-    "Komödie"
+    "Action & Adventure",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Ethem Özışık"
+    ],
+    [
+     "Mit",
+     "Çağatay Ulusoy, Aybüke Pusat, Görkem Sevindik, Kübra Balcan"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=McbQb0OTFLI",
+   "link": "https://www.themoviedb.org/tv/337372",
+   "bild": "https://image.tmdb.org/t/p/w500/e1hj14Ry0CnYeZfcheKbpt2LXXz.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-224377": {
+   "titel": "Harry Potter",
+   "original": "Harry Potter",
+   "leitsatz": null,
+   "handlung": "Eine neue, treue Adaption der ikonischen und megaerfolgreichen Buchreihe von J.K. Rowling.",
+   "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Francesca Gardiner"
+    ],
+    [
+     "Mit",
+     "Dominic McLaughlin, Arabella Stanton, Alastair Stout, John Lithgow"
+    ],
+    [
+     "Sender/Dienst",
+     "HBO"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=SJVmeJaS44s",
+   "link": "https://www.themoviedb.org/tv/224377",
+   "bild": "https://image.tmdb.org/t/p/w500/6spxkjxCcog8HR3cLsDVROsjz3h.jpg",
+   "news": [
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Stiller Protest gegen J.K. Rowling: Die Crew der Harry Potter-Serie soll am Set die trans Flagge gehisst haben",
+     "link": "https://www.moviepilot.de/news/harry-potter-serie-trans-flagge-1165798",
+     "datum": "2026-12-03T18:00:00.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "HBO Max: Neue Serien und Filme im Dezember 2026 mit „Harry Potter“, „Strike“ und mehr",
+     "link": "https://www.serienjunkies.de/news/serien/hbo-max-neue-serien-und-filme-im-dezember-2026-94620045.html",
+     "datum": "2026-12-03T07:39:26.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Rupert Grint spielt wieder Ron Weasley: Erstes Bild des großen Harry Potter-Comebacks enthüllt",
+     "link": "https://www.moviepilot.de/news/rupert-grint-spielt-wieder-ron-weasley-erstes-bild-des-grossen-harry-potter-comebacks-enthullt-1165778",
+     "datum": "2026-12-02T18:10:00.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Harry Potter-Star Warwick Davis, der Professor Flitwick in den Filmen und der Serie spielt, zeigt erstmals neuen Hogwarts-Look",
+     "link": "https://www.moviepilot.de/news/harry-potter-warwick-davis-serie-1165762",
+     "datum": "2026-12-02T11:00:00.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Neuer Fantasyfilm sieht aus wie ein dreister Harry Potter-Klon und sogar ein One Piece-Hauptdarsteller ist dabei",
+     "link": "https://www.moviepilot.de/news/neuer-fantasyfilm-sieht-aus-wie-ein-dreister-harry-potter-klon-1165758",
+     "datum": "2026-12-02T09:30:00.000Z"
+    }
+   ]
+  },
+  "tv-343798": {
+   "titel": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
+   "original": "World War II: Behind Enemy Lines",
+   "leitsatz": null,
+   "handlung": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
+   "genres": [
+    "Dokumentarfilm",
+    "War & Politics"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 4 Folgen"
+    ],
+    [
+     "Mit",
+     "Josh Brolin"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=7eqt8zY3D0Y",
+   "link": "https://www.themoviedb.org/tv/343798",
+   "bild": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
+   "news": []
+  },
+  "tv-341091": {
+   "titel": "Der perfekte Chef",
+   "original": "Il capo perfetto",
+   "leitsatz": null,
+   "handlung": "Im Herzen der italienischen Autoindustrie ringt der eigensinnige Leiter einer Lenkradfabrik um die Kontrolle über den Familienbetrieb – und sein eigenes Leben.",
+   "genres": [
+    "Komödie",
+    "Drama"
    ],
    "fakten": [
     [
@@ -3664,26 +3604,17 @@
     ],
     [
      "Mit",
-     "Druski, Mike Epps"
+     "Luca Zingaretti, Francesco Colella, Giovanni Esposito, Alessia Giuliani"
     ],
     [
      "Sender/Dienst",
      "Netflix"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=fyLw5nZWjs8",
-   "link": "https://www.themoviedb.org/tv/340862",
-   "bild": "https://image.tmdb.org/t/p/w500/xUoJkZ4zNYdMD8XrAAnSnTKYTv3.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Ab heute bei Netflix: Was man über die neue Serie „Collect & Praise“ wissen muss",
-     "link": "https://www.serienjunkies.de/news/serien/ab-heute-bei-netflix-was-man-ueber-die-neue-serie-collect-praise-wissen-muss-94616253.html",
-     "datum": "2026-12-01T05:00:00.000Z"
-    }
-   ],
-   "sprache": "en"
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/341091",
+   "bild": "https://image.tmdb.org/t/p/w500/o50sQ5IGbtY19WH733xqyQsvrNH.jpg",
+   "news": []
   },
   "tv-270596": {
    "titel": "The Murder of JonBenét Ramsey",
@@ -3864,38 +3795,6 @@
     }
    ]
   },
-  "tv-344318": {
-   "titel": "Honey Trap",
-   "original": "Honey Trap",
-   "leitsatz": null,
-   "handlung": "A group of friends simultaneously stage romantic 'honey traps' on people close to them while hidden cameras roll. In the studio, a panel of comedians reacts as the separate pranks collide.",
-   "genres": [
-    "Reality"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 5 Folgen"
-    ],
-    [
-     "Von",
-     "藤井健太郎"
-    ],
-    [
-     "Mit",
-     "川島明, ano, せいや, 野呂佳代"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/344318",
-   "bild": "https://image.tmdb.org/t/p/w500/vhH8lY3BTCt8r4QhsfIZSmGIct2.jpg",
-   "news": [],
-   "sprache": "en"
-  },
   "tv-285887": {
    "titel": "Bloodaxe",
    "original": "Bloodaxe",
@@ -3956,7 +3855,7 @@
    ],
    "trailer": null,
    "link": "https://www.themoviedb.org/tv/300398",
-   "bild": "https://image.tmdb.org/t/p/w500/jNWgYoIGpDMwfjI7k29N6lH4Dxf.jpg",
+   "bild": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
    "news": [],
    "sprache": "en"
   },
@@ -3992,6 +3891,33 @@
    "bild": "https://image.tmdb.org/t/p/w500/YCH3NPIVeJW9eK2JSnIwv5KEjY.jpg",
    "news": [],
    "sprache": "en"
+  },
+  "tv-331822": {
+   "titel": "Sunshine Girls",
+   "original": "Sunshine Girls",
+   "leitsatz": null,
+   "handlung": "Nach dem plötzlichen Umzug von New York nach Kalifornien landet die ehrgeizige Olivia an der Valley High. Influencerin Riley und Pferdefan Taylor mischen ihr erstes Jahr auf.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 1 Folgen"
+    ],
+    [
+     "Mit",
+     "Alma Marian, Isabella Fowler, Erin Rose Park, Richard Flippo"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=K6QAxqjr_0s",
+   "link": "https://www.themoviedb.org/tv/331822",
+   "bild": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+   "news": []
   },
   "tv-79744": {
    "titel": "The Rookie",
@@ -4258,85 +4184,6 @@
     }
    ]
   },
-  "tv-1416": {
-   "titel": "Grey's Anatomy",
-   "original": "Grey's Anatomy",
-   "leitsatz": "Das Leben, das Sie retten, kann Ihr eigenes sein.",
-   "handlung": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "23 Staffeln, 467 Folgen"
-    ],
-    [
-     "Von",
-     "Shonda Rhimes"
-    ],
-    [
-     "Mit",
-     "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone"
-    ],
-    [
-     "Sender/Dienst",
-     "ABC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=hc0ZFCHbR40",
-   "link": "https://www.themoviedb.org/tv/1416",
-   "bild": "https://image.tmdb.org/t/p/w500/4Cl0JlrdtFFKwrzKoa9zf13U6zM.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
-     "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
-     "datum": "2026-11-12T09:51:24.000Z"
-    }
-   ]
-  },
-  "tv-456": {
-   "titel": "Die Simpsons",
-   "original": "The Simpsons",
-   "leitsatz": null,
-   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
-   "genres": [
-    "Animation",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "38 Staffeln, 816 Folgen"
-    ],
-    [
-     "Von",
-     "Matt Groening"
-    ],
-    [
-     "Mit",
-     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
-    ],
-    [
-     "Sender/Dienst",
-     "FOX"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
-   "link": "https://www.themoviedb.org/tv/456",
-   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
-   "news": []
-  },
   "tv-2734": {
    "titel": "Law & Order: Special Victims Unit",
    "original": "Law & Order: Special Victims Unit",
@@ -4373,6 +4220,57 @@
    "link": "https://www.themoviedb.org/tv/2734",
    "bild": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
    "news": []
+  },
+  "tv-549": {
+   "titel": "Law & Order",
+   "original": "Law & Order",
+   "leitsatz": null,
+   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
+   "genres": [
+    "Krimi",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "26 Staffeln, 552 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf"
+    ],
+    [
+     "Mit",
+     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
+    ],
+    [
+     "Sender/Dienst",
+     "NBC"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.3 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
+   "link": "https://www.themoviedb.org/tv/549",
+   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+   "news": [
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "'Law & Order: SVU' Officially Airs Its Final Episode of 2026 Tonight",
+     "link": "https://collider.com/law-and-order-svu-final-2026-episode-december-3-return-date/",
+     "datum": "2026-12-03T16:36:21.000Z"
+    },
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
+     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
+     "datum": "2026-11-13T13:45:00.000Z"
+    }
+   ]
   },
   "tv-4614": {
    "titel": "Navy CIS",
@@ -4446,95 +4344,6 @@
      "datum": "2026-11-18T08:11:00.000Z"
     }
    ]
-  },
-  "tv-549": {
-   "titel": "Law & Order",
-   "original": "Law & Order",
-   "leitsatz": null,
-   "handlung": "Vertreter der Polizei und der Staatsanwaltschaft klären Kriminalverbrechen in und um New York auf. Mit allen zur Verfügung stehenden Mitteln versuchen die Ermittler dabei, den oder die Straftäter zur Verantwortung zu ziehen.",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "26 Staffeln, 552 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf"
-    ],
-    [
-     "Mit",
-     "Maura Tierney, David Ajala, James Badge Dale, Tony Goldwyn"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.3 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=RzN8cPlcMTU",
-   "link": "https://www.themoviedb.org/tv/549",
-   "bild": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-   "news": [
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "'Law & Order: SVU' Officially Airs Its Final Episode of 2026 Tonight",
-     "link": "https://collider.com/law-and-order-svu-final-2026-episode-december-3-return-date/",
-     "datum": "2026-12-03T16:36:21.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
-     "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
-     "datum": "2026-11-13T13:45:00.000Z"
-    }
-   ]
-  },
-  "tv-1877": {
-   "titel": "Phineas und Ferb",
-   "original": "Phineas and Ferb",
-   "leitsatz": null,
-   "handlung": "Die Stiefbrüder Phineas und Ferb sind fest entschlossen, an jedem Tag ihrer Sommerferien ein anderes aufregendes Abenteuer zu erleben. Deshalb denken sich die beiden jede Menge \"phinomenal-ferbastische\" Dinge aus. Dummerweise erweist sich ihre große Schwester Candace als reinste Spaßbremse, die nur darauf wartet, die Jungs bei der Mutter verpetzen zu können. Ganz nebenbei ist das Familien-Schnabeltier Perry in Wirklichkeit ein Geheimagent namens \"Agent P.\", der die Welt vor dem skrupellosen Dr. Doofenschmirtz retten muss.",
-   "genres": [
-    "Animation",
-    "Komödie",
-    "Familie",
-    "Sci-Fi & Fantasy"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "6 Staffeln, 264 Folgen"
-    ],
-    [
-     "Von",
-     "Dan Povenmire, Jeff 'Swampy' Marsh"
-    ],
-    [
-     "Mit",
-     "Vincent Martella, Ashley French, Alyson Stoner, David Errigo Jr."
-    ],
-    [
-     "Sender/Dienst",
-     "Disney XD, Disney Channel"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.9 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=th9hxCGH_ms",
-   "link": "https://www.themoviedb.org/tv/1877",
-   "bild": "https://image.tmdb.org/t/p/w500/tYbupI7MhsGc2HZS62m7uJh9BPw.jpg",
-   "news": []
   },
   "tv-153312": {
    "titel": "Tulsa King",
@@ -4659,42 +4468,48 @@
     }
    ]
   },
-  "tv-80748": {
-   "titel": "FBI",
-   "original": "FBI",
-   "leitsatz": null,
-   "handlung": "Die Agenten des New Yorker Büro des FBI arbeiten rund um die Uhr daran, die Stadt und ihr Land vor Terror, organisiertem Verbrechen und fremden Spionen zu beschützen. Unter der Leitung von Special Agent in Charge Dana Mosier setzt sich ihr Team aus verschiedenen Spezialisten mit einzigartigen Fähigkeiten zusammen.",
+  "tv-1416": {
+   "titel": "Grey's Anatomy",
+   "original": "Grey's Anatomy",
+   "leitsatz": "Das Leben, das Sie retten, kann Ihr eigenes sein.",
+   "handlung": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
    "genres": [
-    "Krimi",
-    "Action & Adventure",
     "Drama"
    ],
    "fakten": [
     [
      "Umfang",
-     "9 Staffeln, 167 Folgen"
+     "23 Staffeln, 467 Folgen"
     ],
     [
      "Von",
-     "Dick Wolf, Craig Turk"
+     "Shonda Rhimes"
     ],
     [
      "Mit",
-     "Missy Peregrym, Zeeko Zaki, John Boyd, Jeremy Sisto"
+     "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone"
     ],
     [
      "Sender/Dienst",
-     "CBS"
+     "ABC"
     ],
     [
      "TMDB-Wertung",
-     "7.9 / 10"
+     "8.2 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=r-btgaBL6-4",
-   "link": "https://www.themoviedb.org/tv/80748",
-   "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-   "news": []
+   "trailer": "https://www.youtube.com/watch?v=hc0ZFCHbR40",
+   "link": "https://www.themoviedb.org/tv/1416",
+   "bild": "https://image.tmdb.org/t/p/w500/4Cl0JlrdtFFKwrzKoa9zf13U6zM.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
+     "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
+     "datum": "2026-11-12T09:51:24.000Z"
+    }
+   ]
   },
   "tv-58841": {
    "titel": "Chicago P.D.",
@@ -4732,6 +4547,43 @@
    "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
    "news": []
   },
+  "tv-80748": {
+   "titel": "FBI",
+   "original": "FBI",
+   "leitsatz": null,
+   "handlung": "Die Agenten des New Yorker Büro des FBI arbeiten rund um die Uhr daran, die Stadt und ihr Land vor Terror, organisiertem Verbrechen und fremden Spionen zu beschützen. Unter der Leitung von Special Agent in Charge Dana Mosier setzt sich ihr Team aus verschiedenen Spezialisten mit einzigartigen Fähigkeiten zusammen.",
+   "genres": [
+    "Krimi",
+    "Action & Adventure",
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "9 Staffeln, 167 Folgen"
+    ],
+    [
+     "Von",
+     "Dick Wolf, Craig Turk"
+    ],
+    [
+     "Mit",
+     "Missy Peregrym, Zeeko Zaki, John Boyd, Jeremy Sisto"
+    ],
+    [
+     "Sender/Dienst",
+     "CBS"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.9 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=r-btgaBL6-4",
+   "link": "https://www.themoviedb.org/tv/80748",
+   "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "news": []
+  },
   "tv-65334": {
    "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
    "original": "Miraculous, les aventures de Ladybug et Chat Noir",
@@ -4767,40 +4619,6 @@
    "trailer": "https://www.youtube.com/watch?v=xK9KUNoMQCc",
    "link": "https://www.themoviedb.org/tv/65334",
    "bild": "https://image.tmdb.org/t/p/w500/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
-   "news": []
-  },
-  "tv-30983": {
-   "titel": "Detektiv Conan",
-   "original": "名探偵コナン",
-   "leitsatz": null,
-   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
-   "genres": [
-    "Animation",
-    "Krimi",
-    "Mystery",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 1225 Folgen"
-    ],
-    [
-     "Mit",
-     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
-    ],
-    [
-     "Sender/Dienst",
-     "YTV"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.0 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
-   "link": "https://www.themoviedb.org/tv/30983",
-   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
    "news": []
   },
   "tv-75219": {
@@ -4854,6 +4672,109 @@
      "datum": "2026-11-09T07:59:49.000Z"
     }
    ]
+  },
+  "tv-45790": {
+   "titel": "JoJo's Bizarre Adventure",
+   "original": "ジョジョの奇妙な冒険",
+   "leitsatz": null,
+   "handlung": "Im England des Jahres 1880 nimmt der Adlige George Joestar seinen neuen Adoptivsohn bei sich auf: den jungen Dio Brando, dessen Vater Georges Leben vor 12 Jahren gerettet hat. Doch statt friedlich in seinem neuen Heim einzuziehen, möchte der in Armut großgewordene Dio die Joestar-Familie zerstören und ihren Status für sich gewinnen. Was als simple Fehde mit Georges Sohn Jonathan beginnt, entwickelt sich bald zu einem Konflikt, welcher weit über 100 Jahre andauert und sämtliche Generationen der Joestars in den Kampf gegen Vampire, aztekische Gottheiten, Nazis und gewitzte Serienmörder schickt.",
+   "genres": [
+    "Animation",
+    "Action & Adventure",
+    "Sci-Fi & Fantasy"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "6 Staffeln, 202 Folgen"
+    ],
+    [
+     "Mit",
+     "Shogo Sakata, Yohei Azakami, Kaito Ishikawa, Kenta Miyake"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix, TOKYO MX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.6 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=2esDNWsLAXQ",
+   "link": "https://www.themoviedb.org/tv/45790",
+   "bild": "https://image.tmdb.org/t/p/w500/2Sc0veFPh9CcHMtNqMyiQqIW9ZF.jpg",
+   "news": []
+  },
+  "tv-30983": {
+   "titel": "Detektiv Conan",
+   "original": "名探偵コナン",
+   "leitsatz": null,
+   "handlung": "Conan Edogawa sieht aus wie ein Grundschüler. Tatsächlich ist er Shinichi Kudo, der 17-jährige Meisterdetektiv Japans, der von zwei Verbrechern vergiftet wurde. Er starb zwar nicht, entwickelte sich aber körperlich zum Kind zurück. Im Kopf ist er aber weiter der brillante Ermittler von einst und so stürzt er sich weiterhin auf geheimnisvolle Mordfälle.",
+   "genres": [
+    "Animation",
+    "Krimi",
+    "Mystery",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 1225 Folgen"
+    ],
+    [
+     "Mit",
+     "Minami Takayama, Kappei Yamaguchi, Wakana Yamazaki, 岡村明美"
+    ],
+    [
+     "Sender/Dienst",
+     "YTV"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=wkmijEtcr4w",
+   "link": "https://www.themoviedb.org/tv/30983",
+   "bild": "https://image.tmdb.org/t/p/w500/1IfcpJRkSUnXbzy2ZVjHtxtqtdL.jpg",
+   "news": []
+  },
+  "tv-456": {
+   "titel": "Die Simpsons",
+   "original": "The Simpsons",
+   "leitsatz": null,
+   "handlung": "Die Simpsons sind eine amerikanische Durchschnittsfamilie. Immer neue Geschichten gibt es über Homer, Marge, Bart, Lisa und Maggie und über die weiteren Bewohner von Springfield zu erzählen.",
+   "genres": [
+    "Animation",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "38 Staffeln, 816 Folgen"
+    ],
+    [
+     "Von",
+     "Matt Groening"
+    ],
+    [
+     "Mit",
+     "Dan Castellaneta, Julie Kavner, Nancy Cartwright, Yeardley Smith"
+    ],
+    [
+     "Sender/Dienst",
+     "FOX"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.0 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=_jgYEYERYFQ",
+   "link": "https://www.themoviedb.org/tv/456",
+   "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
+   "news": []
   }
  }
 }
