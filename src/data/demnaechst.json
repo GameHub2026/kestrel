@@ -1,37 +1,7 @@
 {
- "von": "2026-12-02",
- "bis": "2027-04-03",
+ "von": "2026-12-03",
+ "bis": "2027-04-04",
  "eintraege": [
-  {
-   "id": "tv-341091-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Der perfekte Chef",
-   "datum": "2026-12-02",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/cFxBVanScx47X8gCDfzJ1ddWEpA.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/341091",
-   "info": "tv-341091"
-  },
-  {
-   "id": "tv-343798-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
-   "datum": "2026-12-02",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/sZQgq7L0pfqy2hRLzfOH7kYNcmN.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/343798",
-   "info": "tv-343798"
-  },
   {
    "id": "movie-1301248-kino",
    "art": "film",
@@ -188,6 +158,21 @@
    "info": "movie-1078446"
   },
   {
+   "id": "tv-283437-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Westend Girl",
+   "datum": "2026-12-03",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/t3cDcZeOjJjkLhvTc4ZXfNf9yu7.jpg",
+   "anbieter": [
+    "ARTE"
+   ],
+   "link": "https://www.themoviedb.org/tv/283437",
+   "info": "tv-283437"
+  },
+  {
    "id": "movie-1765072-kino",
    "art": "film",
    "typ": "kino",
@@ -231,6 +216,21 @@
    "info": "tv-233732"
   },
   {
+   "id": "tv-334629-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Love Is Blind: South Africa",
+   "datum": "2026-12-04",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/334629",
+   "info": "tv-334629"
+  },
+  {
    "id": "tv-281722-s1",
    "art": "serie",
    "typ": "serienstart",
@@ -238,12 +238,55 @@
    "datum": "2026-12-04",
    "text": "Neue Serie",
    "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
+   "bild": "https://image.tmdb.org/t/p/w342/128mTdLoR0iCXCsVptyp2aNIy03.jpg",
    "anbieter": [
     "Netflix"
    ],
    "link": "https://www.themoviedb.org/tv/281722",
    "info": "tv-281722"
+  },
+  {
+   "id": "tv-328128-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "Seveso: Das Dioxin-Desaster",
+   "datum": "2026-12-04",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/hErLeElABUtVAjTbLNiituxmKK5.jpg",
+   "anbieter": [
+    "HBO Max"
+   ],
+   "link": "https://www.themoviedb.org/tv/328128",
+   "info": "tv-328128"
+  },
+  {
+   "id": "tv-340516-s1",
+   "art": "serie",
+   "typ": "serienstart",
+   "titel": "The December Breeze",
+   "datum": "2026-12-04",
+   "text": "Neue Serie",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/839hDU42J6mvKGo94rVUspios4r.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/340516",
+   "info": "tv-340516"
+  },
+  {
+   "id": "movie-1213227-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Train",
+   "datum": "2026-12-04",
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/3u6yleXoPaqpzmje3dqnCktzt5C.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1213227",
+   "info": "movie-1213227"
   },
   {
    "id": "tv-153312-s4-2026-12-04",
@@ -274,22 +317,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/30983",
    "info": "tv-30983"
-  },
-  {
-   "id": "tv-65334-s7-2026-12-05",
-   "art": "serie",
-   "typ": "folge",
-   "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
-   "datum": "2026-12-05",
-   "text": "S7E7",
-   "jahr": "2015",
-   "bild": "https://image.tmdb.org/t/p/w342/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
-   "anbieter": [
-    "Netflix",
-    "Disney+"
-   ],
-   "link": "https://www.themoviedb.org/tv/65334",
-   "info": "tv-65334"
   },
   {
    "id": "tv-456-s38-2026-12-06",
@@ -339,20 +366,21 @@
    "info": "tv-81723"
   },
   {
-   "id": "tv-80748-s9-2026-12-07",
+   "id": "tv-41149-s26-2026-12-08",
    "art": "serie",
    "typ": "folge",
-   "titel": "FBI",
-   "datum": "2026-12-07",
-   "text": "S9E9",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "titel": "Die Rosenheim-Cops",
+   "datum": "2026-12-08",
+   "text": "S26E9 · Unterstützung für Grasegger",
+   "jahr": "2002",
+   "bild": "https://image.tmdb.org/t/p/w342/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
    "anbieter": [
-    "Amazon Prime Video",
-    "Paramount+"
+    "Disney+",
+    "WOW",
+    "Sky Go"
    ],
-   "link": "https://www.themoviedb.org/tv/80748",
-   "info": "tv-80748"
+   "link": "https://www.themoviedb.org/tv/41149",
+   "info": "tv-41149"
   },
   {
    "id": "tv-4614-s24-2026-12-08",
@@ -366,7 +394,8 @@
    "anbieter": [
     "Disney+",
     "Paramount+",
-    "WOW"
+    "WOW",
+    "Sky Go"
    ],
    "link": "https://www.themoviedb.org/tv/4614",
    "info": "tv-4614"
@@ -535,20 +564,21 @@
    "info": "tv-81723"
   },
   {
-   "id": "tv-80748-s9-2026-12-14",
+   "id": "tv-41149-s26-2026-12-15",
    "art": "serie",
    "typ": "folge",
-   "titel": "FBI",
-   "datum": "2026-12-14",
-   "text": "S9E10",
-   "jahr": "2018",
-   "bild": "https://image.tmdb.org/t/p/w342/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "titel": "Die Rosenheim-Cops",
+   "datum": "2026-12-15",
+   "text": "S26E10 · Schretzmayers Deal",
+   "jahr": "2002",
+   "bild": "https://image.tmdb.org/t/p/w342/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
    "anbieter": [
-    "Amazon Prime Video",
-    "Paramount+"
+    "Disney+",
+    "WOW",
+    "Sky Go"
    ],
-   "link": "https://www.themoviedb.org/tv/80748",
-   "info": "tv-80748"
+   "link": "https://www.themoviedb.org/tv/41149",
+   "info": "tv-41149"
   },
   {
    "id": "tv-337372-s1",
@@ -564,21 +594,6 @@
    ],
    "link": "https://www.themoviedb.org/tv/337372",
    "info": "tv-337372"
-  },
-  {
-   "id": "tv-331822-s1",
-   "art": "serie",
-   "typ": "serienstart",
-   "titel": "Sunshine Girls",
-   "datum": "2026-12-15",
-   "text": "Neue Serie",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-   "anbieter": [
-    "Netflix"
-   ],
-   "link": "https://www.themoviedb.org/tv/331822",
-   "info": "tv-331822"
   },
   {
    "id": "movie-1003596-kino",
@@ -712,6 +727,23 @@
    "info": "tv-81723"
   },
   {
+   "id": "tv-41149-s26-2026-12-22",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Die Rosenheim-Cops",
+   "datum": "2026-12-22",
+   "text": "S26E11 · Eine griechische Tragödie",
+   "jahr": "2002",
+   "bild": "https://image.tmdb.org/t/p/w342/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
+   "anbieter": [
+    "Disney+",
+    "WOW",
+    "Sky Go"
+   ],
+   "link": "https://www.themoviedb.org/tv/41149",
+   "info": "tv-41149"
+  },
+  {
    "id": "movie-1300926-kino",
    "art": "film",
    "typ": "kino",
@@ -828,6 +860,23 @@
    "info": "tv-3034"
   },
   {
+   "id": "tv-41149-s26-2026-12-29",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Die Rosenheim-Cops",
+   "datum": "2026-12-29",
+   "text": "S26E12 · Kayas Geheimnis",
+   "jahr": "2002",
+   "bild": "https://image.tmdb.org/t/p/w342/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
+   "anbieter": [
+    "Disney+",
+    "WOW",
+    "Sky Go"
+   ],
+   "link": "https://www.themoviedb.org/tv/41149",
+   "info": "tv-41149"
+  },
+  {
    "id": "movie-1437981-kino",
    "art": "film",
    "typ": "kino",
@@ -886,6 +935,21 @@
    "info": "tv-456"
   },
   {
+   "id": "tv-4656-s35",
+   "art": "serie",
+   "typ": "staffelstart",
+   "titel": "Raw",
+   "datum": "2027-01-04",
+   "text": "Staffel 35",
+   "jahr": "1993",
+   "bild": "https://image.tmdb.org/t/p/w342/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+   "anbieter": [
+    "Netflix"
+   ],
+   "link": "https://www.themoviedb.org/tv/4656",
+   "info": "tv-4656"
+  },
+  {
    "id": "tv-2224-s32",
    "art": "serie",
    "typ": "staffelstart",
@@ -910,6 +974,23 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/tv/22980",
    "info": "tv-22980"
+  },
+  {
+   "id": "tv-41149-s26-2027-01-05",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Die Rosenheim-Cops",
+   "datum": "2027-01-05",
+   "text": "S26E13 · Das Rätsel um Frau Well",
+   "jahr": "2002",
+   "bild": "https://image.tmdb.org/t/p/w342/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
+   "anbieter": [
+    "Disney+",
+    "WOW",
+    "Sky Go"
+   ],
+   "link": "https://www.themoviedb.org/tv/41149",
+   "info": "tv-41149"
   },
   {
    "id": "tv-44006-s15-2027-01-06",
@@ -1077,7 +1158,8 @@
    "anbieter": [
     "Disney+",
     "Paramount+",
-    "WOW"
+    "WOW",
+    "Sky Go"
    ],
    "link": "https://www.themoviedb.org/tv/4614",
    "info": "tv-4614"
@@ -1186,6 +1268,24 @@
    "info": "tv-4419"
   },
   {
+   "id": "tv-4614-s24-2027-01-19",
+   "art": "serie",
+   "typ": "folge",
+   "titel": "Navy CIS",
+   "datum": "2027-01-19",
+   "text": "S24E10",
+   "jahr": "2003",
+   "bild": "https://image.tmdb.org/t/p/w342/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+   "anbieter": [
+    "Disney+",
+    "Paramount+",
+    "WOW",
+    "Sky Go"
+   ],
+   "link": "https://www.themoviedb.org/tv/4614",
+   "info": "tv-4614"
+  },
+  {
    "id": "tv-285887-s1",
    "art": "serie",
    "typ": "serienstart",
@@ -1227,19 +1327,6 @@
    "info": "movie-1391239"
   },
   {
-   "id": "movie-1096228-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Musk",
-   "datum": "2027-01-21",
-   "text": "Kinostart",
-   "jahr": "2026",
-   "bild": "https://image.tmdb.org/t/p/w342/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1096228",
-   "info": "movie-1096228"
-  },
-  {
    "id": "movie-1585239-kino",
    "art": "film",
    "typ": "kino",
@@ -1279,19 +1366,6 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1165366",
    "info": "movie-1165366"
-  },
-  {
-   "id": "movie-1425859-kino",
-   "art": "film",
-   "typ": "kino",
-   "titel": "Remain",
-   "datum": "2027-02-04",
-   "text": "Kinostart",
-   "jahr": "2027",
-   "bild": "https://image.tmdb.org/t/p/w342/5hPNq5h2y8Ux6nPBRMEwZ8npVTp.jpg",
-   "anbieter": [],
-   "link": "https://www.themoviedb.org/movie/1425859",
-   "info": "movie-1425859"
   },
   {
    "id": "tv-241709-s1",
@@ -1465,6 +1539,19 @@
    "anbieter": [],
    "link": "https://www.themoviedb.org/movie/1288438",
    "info": "movie-1288438"
+  },
+  {
+   "id": "movie-1241803-kino",
+   "art": "film",
+   "typ": "kino",
+   "titel": "Les Misérables",
+   "datum": "2027-03-25",
+   "text": "Kinostart",
+   "jahr": "2026",
+   "bild": "https://image.tmdb.org/t/p/w342/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
+   "anbieter": [],
+   "link": "https://www.themoviedb.org/movie/1241803",
+   "info": "movie-1241803"
   }
  ],
  "infos": {
@@ -1497,6 +1584,13 @@
    "bild": "https://image.tmdb.org/t/p/w500/7cdCaKM4dSUkzMOlCinHPuoD4Rk.jpg",
    "news": [
     {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Avengers: Doomsday’ To Pay Tribute To Chadwick Boseman, ‘Black Panther’s Letitia Wright Says",
+     "link": "https://deadline.com/2026/12/avengers-doomsday-tribute-chadwick-boseman-letitia-wright-1237241260/",
+     "datum": "2026-12-05T00:00:52.000Z"
+    },
+    {
      "quelle": "The Hollywood Reporter",
      "art": "film",
      "titel": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
@@ -1523,13 +1617,6 @@
      "titel": "‘Avengers: Doomsday’ Starts With the ‘Highest Stakes You Could Possibly Imagine’ in First Scene and ‘There’s a Reason’ There Are No Marvel Movies After Until ‘Secret Wars’",
      "link": "https://variety.com/2026/film/news/avengers-doomsday-opening-scene-highest-stakes-secret-war-1236961587/",
      "datum": "2026-12-01T02:17:32.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘Avengers: Doomsday’ Directors Tease First Scene  Reveal \"There’s A Reason\" No MCU Movies Until ‘Secret Wars’",
-     "link": "https://deadline.com/2026/11/avengers-doomsday-tease-first-scene-secret-wars-1237236371/",
-     "datum": "2026-12-01T01:30:00.000Z"
     }
    ]
   },
@@ -1733,6 +1820,74 @@
     }
    ]
   },
+  "movie-1078446": {
+   "titel": "Violent Night - Eine Tödliche Bescherung",
+   "original": "Violent Night 2",
+   "leitsatz": null,
+   "handlung": "Ausgerechnet Santa Claus vergisst die Bedeutung der wahren Weihnacht und landet somit auf der Liste der Unartigen. Seiner Magie beraubt, muss er einer quirligen Gruppe von Shopping-Center-Mitarbeitern helfen, sich gegen brutale Gangster zu behaupten. Unterstützt von Mrs. Claus und bewaffnet mit dem Skull Crusher, garantiert er den Gangstern und ihrem Anführer Mason eine tödliche Bescherung.",
+   "genres": [
+    "Action",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 50 Min"
+    ],
+    [
+     "Regie",
+     "Tommy Wirkola"
+    ],
+    [
+     "Mit",
+     "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris"
+    ],
+    [
+     "TMDB-Wertung",
+     "7.1 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=KsgHHcqzAys",
+   "link": "https://www.themoviedb.org/movie/1078446",
+   "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Sunrise On The Reaping’ Harvesting No. 1 With $21M; ‘Violent Night 2’ $13M+ WW Opening – Box Office Update",
+     "link": "https://deadline.com/2026/12/box-office-violent-night-2-hunger-games-1237240635/",
+     "datum": "2026-12-05T00:35:00.000Z"
+    },
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "David Harbour Talks ‘Violent Night 2’ and the Day Real Thieves Robbed a Fake Jewelry Store on Set",
+     "link": "https://www.hollywoodreporter.com/movies/movie-features/david-harbour-violent-night-2-avengers-doomsday-1236769760/",
+     "datum": "2026-12-04T20:59:23.000Z"
+    },
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘Dune: Part Three’ Debuts, ‘Violent Night 2’ Hits Hollywood and This Week’s Best Events",
+     "link": "https://www.hollywoodreporter.com/gallery/dune-part-three-violent-night-2-red-carpet-events-1236764668/",
+     "datum": "2026-12-04T20:51:18.000Z"
+    },
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "‘Violent Night 2’ Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise",
+     "link": "https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292/",
+     "datum": "2026-12-04T00:47:05.000Z"
+    },
+    {
+     "quelle": "Moviepilot",
+     "art": "film",
+     "titel": "Stranger Things-Star David Harbour bringt den härtesten Weihnachtsfilm des Jahres ins Kino: Violent Night 2 begeistert mit erstklassiger Action und sonst nichts",
+     "link": "https://www.moviepilot.de/news/stranger-things-star-david-harbour-bringt-den-hartesten-weihnachtsfilm-des-jahres-ins-kino-violent-night-2-begeistert-mit-erstklassiger-action-und-sonst-nichts-1165769",
+     "datum": "2026-12-03T10:30:00.000Z"
+    }
+   ]
+  },
   "movie-1195803": {
    "titel": "Wicker",
    "original": "Wicker",
@@ -1750,7 +1905,7 @@
     ],
     [
      "Regie",
-     "Alex Huston Fischer, Eleanor Wilson"
+     "Eleanor Wilson, Alex Huston Fischer"
     ],
     [
      "Mit",
@@ -1788,70 +1943,6 @@
     }
    ],
    "sprache": "en"
-  },
-  "movie-1078446": {
-   "titel": "Violent Night - Eine Tödliche Bescherung",
-   "original": "Violent Night 2",
-   "leitsatz": null,
-   "handlung": "Ausgerechnet Santa Claus vergisst die Bedeutung der wahren Weihnacht und landet somit auf der Liste der Unartigen. Seiner Magie beraubt, muss er einer quirligen Gruppe von Shopping-Center-Mitarbeitern helfen, sich gegen brutale Gangster zu behaupten. Unterstützt von Mrs. Claus und bewaffnet mit dem Skull Crusher, garantiert er den Gangstern und ihrem Anführer Mason eine tödliche Bescherung.",
-   "genres": [
-    "Action",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 50 Min"
-    ],
-    [
-     "Regie",
-     "Tommy Wirkola"
-    ],
-    [
-     "Mit",
-     "David Harbour, Kristen Bell, Daniela Melchior, Jared Harris"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=KsgHHcqzAys",
-   "link": "https://www.themoviedb.org/movie/1078446",
-   "bild": "https://image.tmdb.org/t/p/w500/h37dlv6kOJ5Gx6JXZWpflz3OftW.jpg",
-   "news": [
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "David Harbour Talks ‘Violent Night 2’ and the Day Real Thieves Robbed a Fake Jewelry Store on Set",
-     "link": "https://www.hollywoodreporter.com/movies/movie-features/david-harbour-violent-night-2-avengers-doomsday-1236769760/",
-     "datum": "2026-12-04T20:59:23.000Z"
-    },
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘Dune: Part Three’ Debuts, ‘Violent Night 2’ Hits Hollywood and This Week’s Best Events",
-     "link": "https://www.hollywoodreporter.com/gallery/dune-part-three-violent-night-2-red-carpet-events-1236764668/",
-     "datum": "2026-12-04T20:51:18.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "‘Violent Night 2’ Review: David Harbour Is Back As Kickass Santa Who Gets Down And Naughty In A Shopping Mall Of Terror For This Nutty Franchise",
-     "link": "https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292/",
-     "datum": "2026-12-04T00:47:05.000Z"
-    },
-    {
-     "quelle": "Moviepilot",
-     "art": "film",
-     "titel": "Stranger Things-Star David Harbour bringt den härtesten Weihnachtsfilm des Jahres ins Kino: Violent Night 2 begeistert mit erstklassiger Action und sonst nichts",
-     "link": "https://www.moviepilot.de/news/stranger-things-star-david-harbour-bringt-den-hartesten-weihnachtsfilm-des-jahres-ins-kino-violent-night-2-begeistert-mit-erstklassiger-action-und-sonst-nichts-1165769",
-     "datum": "2026-12-03T10:30:00.000Z"
-    },
-    {
-     "quelle": "IndieWire",
-     "art": "film",
-     "titel": "‘Violent Night 2’ Review: David Harbour Reprises His Ass-Kicking Santa in a Less Jolly, Thematically Incoherent Sequel",
-     "link": "https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/",
-     "datum": "2026-12-02T19:33:49.000Z"
-    }
-   ]
   },
   "movie-1301248": {
    "titel": "2 Aile Arasında",
@@ -1937,6 +2028,36 @@
     }
    ]
   },
+  "movie-1300926": {
+   "titel": "Angry Birds 3 - Der Film",
+   "original": "The Angry Birds Movie 3",
+   "leitsatz": null,
+   "handlung": "Red steht vor seiner bisher größten Herausforderung: das Vaterdasein zu überstehen – und gleichzeitig die Welt zu retten.",
+   "genres": [
+    "Abenteuer",
+    "Animation",
+    "Komödie",
+    "Familie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 36 Min"
+    ],
+    [
+     "Regie",
+     "John Rice"
+    ],
+    [
+     "Mit",
+     "Jason Sudeikis, Josh Gad, Danny McBride, Rachel Bloom"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+   "link": "https://www.themoviedb.org/movie/1300926",
+   "bild": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
+   "news": []
+  },
   "movie-1260649": {
    "titel": "Jumanji: Open World",
    "original": "Jumanji: Open World",
@@ -1950,7 +2071,7 @@
    "fakten": [
     [
      "Laufzeit",
-     "2 Std 6 Min"
+     "2 Std 1 Min"
     ],
     [
      "Regie",
@@ -1999,7 +2120,7 @@
     ],
     [
      "TMDB-Wertung",
-     "7.9 / 10"
+     "8.0 / 10"
     ]
    ],
    "trailer": "https://www.youtube.com/watch?v=guKEdb_iRXw",
@@ -2174,36 +2295,6 @@
     }
    ]
   },
-  "movie-1300926": {
-   "titel": "Angry Birds 3 - Der Film",
-   "original": "The Angry Birds Movie 3",
-   "leitsatz": null,
-   "handlung": "Red steht vor seiner bisher größten Herausforderung: das Vaterdasein zu überstehen – und gleichzeitig die Welt zu retten.",
-   "genres": [
-    "Abenteuer",
-    "Animation",
-    "Komödie",
-    "Familie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 36 Min"
-    ],
-    [
-     "Regie",
-     "John Rice"
-    ],
-    [
-     "Mit",
-     "Jason Sudeikis, Josh Gad, Danny McBride, Rachel Bloom"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-   "link": "https://www.themoviedb.org/movie/1300926",
-   "bild": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
-   "news": []
-  },
   "movie-940009": {
    "titel": "Ray Gunn",
    "original": "Ray Gunn",
@@ -2344,6 +2435,34 @@
     }
    ]
   },
+  "movie-1629109": {
+   "titel": "Unholy Night",
+   "original": "Unholy Night",
+   "leitsatz": null,
+   "handlung": "Als wäre der Weihnachtsabend in einer italienischen Großfamilie nicht anstrengend genug: Als plötzlich Ginos vor Jahren verstorbene Nonna reichlich verwest in der Küche steht, ist schnelles Handeln gefragt. Die tote Oma hat schlechte Laune, was der K.-o.-Schlag von Onkel Bruno mittels einer Bratpfanne belegt. Schließlich fehlt im Nudelwasser das Salz und die Jugend von heute hat vor nichts mehr Respekt. Wer zum Teufel hat es gewagt, ihr Haus zu verkaufen? Ein paar Kämpfe und Leichen später kann Nonna Pina im Keller unschädlich gemacht werden. Zunächst. Denn sie ist nicht die einzige Untote, die sich an diesem Heiligen Abend aus dem Grab erhebt.",
+   "genres": [
+    "Horror",
+    "Komödie"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 31 Min"
+    ],
+    [
+     "Regie",
+     "Michael Gabriele"
+    ],
+    [
+     "Mit",
+     "Marc Bendavid, Shailene Garnett, Jacqueline Robbins, Ron Lea"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=NK6jh04qNyY",
+   "link": "https://www.themoviedb.org/movie/1629109",
+   "bild": "https://image.tmdb.org/t/p/w500/ciistWOpV69FicybWfmN36xyIUF.jpg",
+   "news": []
+  },
   "movie-1599230": {
    "titel": "Elsinore",
    "original": "Elsinore",
@@ -2370,6 +2489,13 @@
    "link": "https://www.themoviedb.org/movie/1599230",
    "bild": "https://image.tmdb.org/t/p/w500/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
    "news": [
+    {
+     "quelle": "IndieWire",
+     "art": "film",
+     "titel": "How Do You Cast a Movie About Actors? Watch the ‘Elsinore’ Casting Director Explain",
+     "link": "https://www.indiewire.com/features/craft/elsinore-casting-director-craft-roundtables-1235232874/",
+     "datum": "2026-12-04T23:00:00.000Z"
+    },
     {
      "quelle": "Deadline",
      "art": "film",
@@ -2590,6 +2716,81 @@
    "bild": "https://image.tmdb.org/t/p/w500/GtMzqttY4jn1x5rnHt7saLWKJC.jpg",
    "news": []
   },
+  "movie-458896": {
+   "titel": "Die Nachtigall",
+   "original": "The Nightingale",
+   "leitsatz": null,
+   "handlung": "Basierend auf dem weltweiten Bestseller von Kristin Hannah, erzählt DIE NACHTIGALL die bewegende Geschichte zweier Schwestern, die während des Zweiten Weltkriegs auf unterschiedliche, aber gleichermaßen mutige Wege geraten. Inmitten von Krieg und Widerstand kämpfen sie für ihr Überleben und ihre Freiheit. Die mehrfach ausgezeichneten Schauspielerinnen und Schwestern Elle Fanning und Dakota Fanning stehen dafür erstmals gemeinsam vor der Kamera.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Regie",
+     "Michael Morris"
+    ],
+    [
+     "Mit",
+     "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=t_zHjNW_Cjs",
+   "link": "https://www.themoviedb.org/movie/458896",
+   "bild": "https://image.tmdb.org/t/p/w500/mAdIrA5V1fjoyN04UCIxsBzdJlO.jpg",
+   "news": [
+    {
+     "quelle": "Deadline",
+     "art": "film",
+     "titel": "Everything We Know About ‘The Nightingale’ Movie So Far: Release Date, Stars  More",
+     "link": "https://deadline.com/feature/the-nightingale-movie-news-updates-kristin-hannah-book-1236690359/",
+     "datum": "2026-11-19T21:40:48.000Z"
+    }
+   ]
+  },
+  "movie-1198746": {
+   "titel": "Above the Below",
+   "original": "Above the Below",
+   "leitsatz": null,
+   "handlung": "Sechzig Meilen über der Erde gerät eine Raumkapsel außer Kontrolle. An Board kämpfen Kapitän Jackson und seine beiden Mitastronauten Brooks und Rhodes verzweifelt darum, den Absturz zu verhindern - doch die Kapsel schlägt in den endlosen Weiten des Ozeans auf.",
+   "genres": [
+    "Action",
+    "Thriller",
+    "Science Fiction"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "1 Std 27 Min"
+    ],
+    [
+     "Regie",
+     "Martin Owen, Idris Elba"
+    ],
+    [
+     "Mit",
+     "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=iv15pVtCjK0",
+   "link": "https://www.themoviedb.org/movie/1198746",
+   "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
+   "news": [
+    {
+     "quelle": "The Hollywood Reporter",
+     "art": "film",
+     "titel": "‘Above the Below’ Review: Idris Elba Headlines and Co-Directs a Sea-Set B-Movie That Barely Makes a Ripple",
+     "link": "https://www.hollywoodreporter.com/movies/movie-reviews/above-the-below-review-idris-elba-1236769713/",
+     "datum": "2026-12-04T20:32:33.000Z"
+    },
+    {
+     "quelle": "Variety",
+     "art": "film",
+     "titel": "‘Above the Below’ Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller",
+     "link": "https://variety.com/2026/film/reviews/above-the-below-review-1236965234/",
+     "datum": "2026-12-04T01:52:10.000Z"
+    }
+   ]
+  },
   "movie-1165369": {
    "titel": "De Gaulle - Zeit der Freiheit",
    "original": "La Bataille de Gaulle : J'écris ton nom",
@@ -2646,15 +2847,7 @@
    "trailer": "https://www.youtube.com/watch?v=gDJ-ini7fF0",
    "link": "https://www.themoviedb.org/movie/1147572",
    "bild": "https://image.tmdb.org/t/p/w500/dKJ6ownJGWwSReCGRQWimXf700v.jpg",
-   "news": [
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "Bekannte Schauspielerin wird zu Aslan in „Das Wunder von Narnia“ – so reagiert Vorgänger Liam Neeson",
-     "link": "https://www.serienjunkies.de/news/film/das-wunder-von-narnia-auf-netflix-meryl-streep-spielt-aslan-liam-neeson-reagiert-94574963.html",
-     "datum": "2026-11-05T08:52:45.000Z"
-    }
-   ],
+   "news": [],
    "sprache": "en"
   },
   "movie-1404684": {
@@ -2754,50 +2947,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/8ESrQhJW1q3a96CkQ4TZjCIo91r.jpg",
    "news": []
   },
-  "movie-1198746": {
-   "titel": "Above the Below",
-   "original": "Above the Below",
-   "leitsatz": null,
-   "handlung": "Sechzig Meilen über der Erde gerät eine Raumkapsel außer Kontrolle. An Board kämpfen Kapitän Jackson und seine beiden Mitastronauten Brooks und Rhodes verzweifelt darum, den Absturz zu verhindern - doch die Kapsel schlägt in den endlosen Weiten des Ozeans auf.",
-   "genres": [
-    "Action",
-    "Thriller",
-    "Science Fiction"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 27 Min"
-    ],
-    [
-     "Regie",
-     "Martin Owen, Idris Elba"
-    ],
-    [
-     "Mit",
-     "Idris Elba, Caitlin FitzGerald, Hero Fiennes Tiffin, Isla Jackson-Ritchie"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=iv15pVtCjK0",
-   "link": "https://www.themoviedb.org/movie/1198746",
-   "bild": "https://image.tmdb.org/t/p/w500/lWOq6zGdkynmssPrk3HVz8zE1U5.jpg",
-   "news": [
-    {
-     "quelle": "The Hollywood Reporter",
-     "art": "film",
-     "titel": "‘Above the Below’ Review: Idris Elba Headlines and Co-Directs a Sea-Set B-Movie That Barely Makes a Ripple",
-     "link": "https://www.hollywoodreporter.com/movies/movie-reviews/above-the-below-review-idris-elba-1236769713/",
-     "datum": "2026-12-04T20:32:33.000Z"
-    },
-    {
-     "quelle": "Variety",
-     "art": "film",
-     "titel": "‘Above the Below’ Review: Idris Elba Directs and Stars in a Budget but Better-Than-Expected Survival Thriller",
-     "link": "https://variety.com/2026/film/reviews/above-the-below-review-1236965234/",
-     "datum": "2026-12-04T01:52:10.000Z"
-    }
-   ]
-  },
   "movie-1372443": {
    "titel": "Ein Leben für einen Traum - Mr. Irrelevant",
    "original": "Mr. Irrelevant",
@@ -2825,96 +2974,6 @@
    "bild": "https://image.tmdb.org/t/p/w500/v9xESDLVKXw9CqzbzA7MNWs1ROT.jpg",
    "news": [],
    "sprache": "en"
-  },
-  "movie-1096228": {
-   "titel": "Musk",
-   "original": "Musk",
-   "leitsatz": "Ein schonungsloser Blick auf den ungezügeltesten Mann der Erde.",
-   "handlung": "Eine schonungslose Analyse von Elon Musk, dem Technologie-Milliardär und CEO von Tesla, SpaceX und Twitter.",
-   "genres": [
-    "Dokumentarfilm"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "3 Std 58 Min"
-    ],
-    [
-     "Regie",
-     "Alex Gibney"
-    ],
-    [
-     "Mit",
-     "Elon Musk, Alex Gibney, Justine Musk, Ashley St. Clair"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.7 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=eY_8SyndC10",
-   "link": "https://www.themoviedb.org/movie/1096228",
-   "bild": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-   "news": []
-  },
-  "movie-1629109": {
-   "titel": "Unholy Night",
-   "original": "Unholy Night",
-   "leitsatz": null,
-   "handlung": "Als wäre der Weihnachtsabend in einer italienischen Großfamilie nicht anstrengend genug: Als plötzlich Ginos vor Jahren verstorbene Nonna reichlich verwest in der Küche steht, ist schnelles Handeln gefragt. Die tote Oma hat schlechte Laune, was der K.-o.-Schlag von Onkel Bruno mittels einer Bratpfanne belegt. Schließlich fehlt im Nudelwasser das Salz und die Jugend von heute hat vor nichts mehr Respekt. Wer zum Teufel hat es gewagt, ihr Haus zu verkaufen? Ein paar Kämpfe und Leichen später kann Nonna Pina im Keller unschädlich gemacht werden. Zunächst. Denn sie ist nicht die einzige Untote, die sich an diesem Heiligen Abend aus dem Grab erhebt.",
-   "genres": [
-    "Horror",
-    "Komödie"
-   ],
-   "fakten": [
-    [
-     "Laufzeit",
-     "1 Std 31 Min"
-    ],
-    [
-     "Regie",
-     "Michael Gabriele"
-    ],
-    [
-     "Mit",
-     "Marc Bendavid, Shailene Garnett, Jacqueline Robbins, Ron Lea"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NK6jh04qNyY",
-   "link": "https://www.themoviedb.org/movie/1629109",
-   "bild": "https://image.tmdb.org/t/p/w500/ciistWOpV69FicybWfmN36xyIUF.jpg",
-   "news": []
-  },
-  "movie-458896": {
-   "titel": "Die Nachtigall",
-   "original": "The Nightingale",
-   "leitsatz": null,
-   "handlung": "Basierend auf dem weltweiten Bestseller von Kristin Hannah, erzählt DIE NACHTIGALL die bewegende Geschichte zweier Schwestern, die während des Zweiten Weltkriegs auf unterschiedliche, aber gleichermaßen mutige Wege geraten. Inmitten von Krieg und Widerstand kämpfen sie für ihr Überleben und ihre Freiheit. Die mehrfach ausgezeichneten Schauspielerinnen und Schwestern Elle Fanning und Dakota Fanning stehen dafür erstmals gemeinsam vor der Kamera.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Regie",
-     "Michael Morris"
-    ],
-    [
-     "Mit",
-     "Elle Fanning, Dakota Fanning, Mark Rylance, Shira Haas"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=t_zHjNW_Cjs",
-   "link": "https://www.themoviedb.org/movie/458896",
-   "bild": "https://image.tmdb.org/t/p/w500/mAdIrA5V1fjoyN04UCIxsBzdJlO.jpg",
-   "news": [
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Everything We Know About ‘The Nightingale’ Movie So Far: Release Date, Stars  More",
-     "link": "https://deadline.com/feature/the-nightingale-movie-news-updates-kristin-hannah-book-1236690359/",
-     "datum": "2026-11-19T21:40:48.000Z"
-    }
-   ]
   },
   "movie-539745": {
    "titel": "Animal Farm",
@@ -3149,6 +3208,37 @@
     }
    ],
    "sprache": "en"
+  },
+  "movie-1096228": {
+   "titel": "Musk",
+   "original": "Musk",
+   "leitsatz": "Ein schonungsloser Blick auf den ungezügeltesten Mann der Erde.",
+   "handlung": "Eine schonungslose Analyse von Elon Musk, dem Technologie-Milliardär und CEO von Tesla, SpaceX und Twitter.",
+   "genres": [
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Laufzeit",
+     "3 Std 58 Min"
+    ],
+    [
+     "Regie",
+     "Alex Gibney"
+    ],
+    [
+     "Mit",
+     "Elon Musk, Alex Gibney, Justine Musk, Ashley St. Clair"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.8 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=eY_8SyndC10",
+   "link": "https://www.themoviedb.org/movie/1096228",
+   "bild": "https://image.tmdb.org/t/p/w500/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+   "news": []
   },
   "movie-1074074": {
    "titel": "The Beloved - Mein liebster Mensch",
@@ -3408,16 +3498,16 @@
    "titel": "Train",
    "original": "ட்ரெயின்",
    "leitsatz": null,
-   "handlung": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
+   "handlung": "A grieving man is pulled into a deadly murder investigation aboard a speeding express train.",
    "genres": [
     "Action",
     "Thriller",
-    "Drama"
+    "Mystery"
    ],
    "fakten": [
     [
      "Laufzeit",
-     "2 Std 26 Min"
+     "2 Std 27 Min"
     ],
     [
      "Regie",
@@ -3469,7 +3559,7 @@
    "titel": "Stolz und Vorurteil",
    "original": "Pride and Prejudice",
    "leitsatz": "„Es ist eine allgemein anerkannte Wahrheit, … “",
-   "handlung": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+   "handlung": "In dieser frischen, aber originalgetreuen Adaption des Romanklassikers entwickelt sich nach ersten voreiligen Eindrücken etwas viel Tieferes zwischen Elizabeth Bennet und Mr Darcy.",
    "genres": [
     "Drama"
    ],
@@ -3493,7 +3583,7 @@
    ],
    "trailer": "https://www.youtube.com/watch?v=d8xtNV-dwTI",
    "link": "https://www.themoviedb.org/tv/288672",
-   "bild": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
+   "bild": "https://image.tmdb.org/t/p/w500/hWBRvMSkuSlcTwmL06EfOYcI6d8.jpg",
    "news": [
     {
      "quelle": "Deadline",
@@ -3530,8 +3620,38 @@
      "link": "https://www.serienjunkies.de/news/serien/deutsche-serienstarts-im-dezember-2026-teil-maxton-hall-only-murders-in-the-building-pride-and-prejudice-94615492.html",
      "datum": "2026-11-30T15:00:00.000Z"
     }
+   ]
+  },
+  "tv-233732": {
+   "titel": "Jo Bachay Hain Sang Samait Lo",
+   "original": "Jo Bachay Hain Sang Samait Lo",
+   "leitsatz": null,
+   "handlung": "Über drei Generationen suchen Paare die Liebe, ringen um ihre Ehen und stemmen sich gegen Familiendruck, während alte Entscheidungen ihr Glück prägen.",
+   "genres": [
+    "Drama"
    ],
-   "sprache": "en"
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 7 Folgen"
+    ],
+    [
+     "Von",
+     "Momina Duraid"
+    ],
+    [
+     "Mit",
+     "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali"
+    ],
+    [
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=HGY8x0qy0aI",
+   "link": "https://www.themoviedb.org/tv/233732",
+   "bild": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
+   "news": []
   },
   "tv-337372": {
    "titel": "Eşref Tek",
@@ -3634,41 +3754,40 @@
     }
    ]
   },
-  "tv-343798": {
-   "titel": "Der Zweite Weltkrieg - Hinter feindlichen Linien",
-   "original": "World War II: Behind Enemy Lines",
+  "tv-340516": {
+   "titel": "The December Breeze",
+   "original": "En diciembre llegaban las brisas",
    "leitsatz": null,
-   "handlung": "Anhand restaurierter Aufnahmen, bislang unveröffentlichten Archivmaterials und Zeitzeugenberichten wird die Geschichte rund um die 101. US-Luftlandedivision mit ihren waghalsigen Missionen im nationalistischen Europa erzählt. Von der Landung in der Normandie bis hin zum Ende des Zweiten Weltkriegs werden die damaligen Ereignisse zum Leben erweckt.",
+   "handlung": "This is a love story: the love between friends. Four women from Colombian high society defy norms and discover that to desire is to shape their destiny.",
    "genres": [
-    "Dokumentarfilm",
-    "War & Politics"
+    "Drama"
    ],
    "fakten": [
     [
      "Umfang",
-     "1 Staffel, 4 Folgen"
+     "1 Staffel, 8 Folgen"
     ],
     [
      "Mit",
-     "Josh Brolin"
+     "Daniella Reyes, Francisca Estevez, Melanie Dell’Olmo, Valentina Duque"
     ],
     [
      "Sender/Dienst",
      "Netflix"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=7eqt8zY3D0Y",
-   "link": "https://www.themoviedb.org/tv/343798",
-   "bild": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
-   "news": []
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/340516",
+   "bild": "https://image.tmdb.org/t/p/w500/tczZnjpluajsheBCBdRNkk4akk2.jpg",
+   "news": [],
+   "sprache": "en"
   },
-  "tv-341091": {
-   "titel": "Der perfekte Chef",
-   "original": "Il capo perfetto",
+  "tv-281722": {
+   "titel": "O Saathi Re",
+   "original": "ओ साथी रे",
    "leitsatz": null,
-   "handlung": "Im Herzen der italienischen Autoindustrie ringt der eigensinnige Leiter einer Lenkradfabrik um die Kontrolle über den Familienbetrieb – und sein eigenes Leben.",
+   "handlung": "Als Karan herausfindet, dass seine Frau Roshni eine Affäre hat, steht er trotzdem zu ihr - obwohl er daran zerbricht.",
    "genres": [
-    "Komödie",
     "Drama"
    ],
    "fakten": [
@@ -3677,17 +3796,21 @@
      "1 Staffel, 6 Folgen"
     ],
     [
+     "Von",
+     "Imtiaz Ali"
+    ],
+    [
      "Mit",
-     "Luca Zingaretti, Francesco Colella, Giovanni Esposito, Alessia Giuliani"
+     "अदिति राव हैदरी, Arjun Rampal, Avinash Tiwary, Ahsaas Channa"
     ],
     [
      "Sender/Dienst",
      "Netflix"
     ]
    ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/341091",
-   "bild": "https://image.tmdb.org/t/p/w500/o50sQ5IGbtY19WH733xqyQsvrNH.jpg",
+   "trailer": "https://www.youtube.com/watch?v=ONcwarkfq90",
+   "link": "https://www.themoviedb.org/tv/281722",
+   "bild": "https://image.tmdb.org/t/p/w500/sCyHl416RTlkDPVs5zvgOuDfqUr.jpg",
    "news": []
   },
   "tv-270596": {
@@ -3731,36 +3854,37 @@
    ],
    "sprache": "en"
   },
-  "tv-233732": {
-   "titel": "Jo Bachay Hain Sang Samait Lo",
-   "original": "Jo Bachay Hain Sang Samait Lo",
+  "tv-300398": {
+   "titel": "Alice",
+   "original": "Alice",
    "leitsatz": null,
-   "handlung": "Über drei Generationen suchen Paare die Liebe, ringen um ihre Ehen und stemmen sich gegen Familiendruck, während alte Entscheidungen ihr Glück prägen.",
+   "handlung": "From Paris's Belle Époque to New-York and early Hollywood, follow the remarkable journey of a visionary artist who defied conventions and expectations as a filmmaker, entrepreneur, wife, and mother. Her loves, her battles, and her relentless pursuit of recognition unfold against the birth of modern cinema.",
    "genres": [
     "Drama"
    ],
    "fakten": [
     [
      "Umfang",
-     "1 Staffel, 7 Folgen"
+     "1 Staffel, 6 Folgen"
     ],
     [
      "Von",
-     "Momina Duraid"
+     "Claire Lemaréchal, Tim Loane"
     ],
     [
      "Mit",
-     "Fawad Khan, Mahira Khan, Ahad Raza Mir, Maya Ali"
+     "Bérénice Bejo, Thibaut Évrard, Oscar Lesage, Irène Jacob"
     ],
     [
      "Sender/Dienst",
-     "Netflix"
+     "HBO Max"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=HGY8x0qy0aI",
-   "link": "https://www.themoviedb.org/tv/233732",
-   "bild": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-   "news": []
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/300398",
+   "bild": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
+   "news": [],
+   "sprache": "en"
   },
   "tv-274395": {
    "titel": "The Land",
@@ -3824,35 +3948,6 @@
    "news": [],
    "sprache": "en"
   },
-  "tv-283220": {
-   "titel": "Quiztopia",
-   "original": "国民クイズ",
-   "leitsatz": null,
-   "handlung": "Bei einem Sieg werden Wünsche wahr. Bei einer Niederlage folgt Zwangsarbeit. In einem alternativen Japan bricht Chaos aus, als Rebellen einen Quizshow-Moderator anvisieren.",
-   "genres": [
-    "Sci-Fi & Fantasy",
-    "Action & Adventure",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Mit",
-     "山田孝之, 倉科カナ, 石田莉子, 瀬戸康史"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/283220",
-   "bild": "https://image.tmdb.org/t/p/w500/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
-   "news": []
-  },
   "tv-243214": {
    "titel": "Criminal",
    "original": "Criminal",
@@ -3904,7 +3999,7 @@
    "titel": "The Twin",
    "original": "The Twin",
    "leitsatz": null,
-   "handlung": "Suffocating in a loveless marriage to Adam, Nicola’s life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, struggling to maintain a web of secrets and lies. Though they can’t ignore their feelings for each other, they both know they’re living on borrowed time.",
+   "handlung": "After a tragic accident, a desperate man turns to his estranged twin brother and sister-in-law for help, only to set off a devastating chain of events.",
    "genres": [
     "Krimi"
    ],
@@ -3928,12 +4023,14 @@
    "news": [],
    "sprache": "en"
   },
-  "tv-300398": {
-   "titel": "Alice",
-   "original": "Alice",
+  "tv-283220": {
+   "titel": "Quiztopia",
+   "original": "国民クイズ",
    "leitsatz": null,
-   "handlung": "From Paris's Belle Époque to New-York and early Hollywood, follow the remarkable journey of a visionary artist who defied conventions and expectations as a filmmaker, entrepreneur, wife, and mother. Her loves, her battles, and her relentless pursuit of recognition unfold against the birth of modern cinema.",
+   "handlung": "Bei einem Sieg werden Wünsche wahr. Bei einer Niederlage folgt Zwangsarbeit. In einem alternativen Japan bricht Chaos aus, als Rebellen einen Quizshow-Moderator anvisieren.",
    "genres": [
+    "Sci-Fi & Fantasy",
+    "Action & Adventure",
     "Drama"
    ],
    "fakten": [
@@ -3942,12 +4039,36 @@
      "1 Staffel, 6 Folgen"
     ],
     [
-     "Von",
-     "Claire Lemaréchal, Tim Loane"
+     "Mit",
+     "山田孝之, 倉科カナ, 石田莉子, 瀬戸康史"
     ],
     [
-     "Mit",
-     "Bérénice Bejo, Thibaut Évrard, Oscar Lesage, Irène Jacob"
+     "Sender/Dienst",
+     "Netflix"
+    ]
+   ],
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/283220",
+   "bild": "https://image.tmdb.org/t/p/w500/bxXkZhCj5CVLgkEP1Mh4mdy8wM6.jpg",
+   "news": []
+  },
+  "tv-328128": {
+   "titel": "Seveso: Das Dioxin-Desaster",
+   "original": "Seveso: il disastro della diossina",
+   "leitsatz": null,
+   "handlung": "Im Juli 1976 tritt bei einem Störfall in einer Chemiefabrik nahe Mailand hochgiftiges Dioxin aus und verseucht die Kleinstadt Seveso. Mit Archivmaterial und Interviews erzählt \"Seveso: The Dioxin Disaster\" von zögernden Behörden, einer erbitterten Abtreibungsdebatte und einer Schuldfrage, die bis heute offen ist. Die Katastrophe war eine Warnung, zehn Jahre vor Tschernobyl.",
+   "genres": [
+    "Drama",
+    "Dokumentarfilm"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 3 Folgen"
+    ],
+    [
+     "Von",
+     "Fabio Ragazzo, Matteo Liuzzi"
     ],
     [
      "Sender/Dienst",
@@ -3955,42 +4076,49 @@
     ]
    ],
    "trailer": null,
-   "link": "https://www.themoviedb.org/tv/300398",
-   "bild": "https://image.tmdb.org/t/p/w500/oytDugo3QJg35XRmmJlABmeNotU.jpg",
-   "news": [],
-   "sprache": "en"
+   "link": "https://www.themoviedb.org/tv/328128",
+   "bild": "https://image.tmdb.org/t/p/w500/liRisI2mW9eIz9V9TYb5yjpRHt9.jpg",
+   "news": []
   },
-  "tv-285887": {
-   "titel": "Bloodaxe",
-   "original": "Bloodaxe",
+  "tv-283437": {
+   "titel": "Westend Girl",
+   "original": "Westend Girl",
    "leitsatz": null,
-   "handlung": "Follow Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings as they fight for the throne of Norway, the land is torn apart by fierce rivals, shifting loyalties, and bloody betrayals. With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavian countries, and even a powerful English ruler, the stage is set for a thundering, cataclysmic, compelling and utterly magical new Viking Saga.",
+   "handlung": "Ronja wohlbehütet aufgewachsen in einer Villengegend in Düsseldorf wird gezwungen, über Nacht erwachsen zu werden, als ihre Bilderbuch-Eltern plötzlich verhaftet und beschuldigt werden, den größten Kokain-Ring der Stadt zu leiten.",
    "genres": [
-    "Drama"
+    "Drama",
+    "Krimi"
    ],
    "fakten": [
     [
      "Umfang",
-     "1 Staffel, 8 Folgen"
+     "1 Staffel, 6 Folgen"
     ],
     [
      "Von",
-     "Michael Hirst, Horatio Hirst"
+     "Pola Beck, Richard Kropf"
     ],
     [
      "Mit",
-     "Xavier Molyneux, Jessica Madsen, Karlis Arnolds Avots, Rod Hallett"
+     "Lucas Gregorowicz, Helena Zengel, Luise Heyer, Frederic Balonier"
     ],
     [
      "Sender/Dienst",
-     "Prime Video"
+     "ARTE"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=nT8Mdw5nKd0",
-   "link": "https://www.themoviedb.org/tv/285887",
-   "bild": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
-   "news": [],
-   "sprache": "en"
+   "trailer": "https://www.youtube.com/watch?v=G50wvtm-tpU",
+   "link": "https://www.themoviedb.org/tv/283437",
+   "bild": "https://image.tmdb.org/t/p/w500/hIcXmSejGRDJa4542kVSi0YWXOX.jpg",
+   "news": [
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "Helena Zengel in \"Westend Girl\": Im Macker-Zirkus Kriminalität",
+     "link": "https://www.dwdl.de/meinungen/108821/helena_zengel_in_westend_girl_im_mackerzirkus_kriminalitaet/",
+     "datum": "2026-12-03T15:55:00.000Z"
+    }
+   ]
   },
   "tv-334919": {
    "titel": "Call the Midwife: Sisters in Arms",
@@ -4025,13 +4153,13 @@
    "news": [],
    "sprache": "en"
   },
-  "tv-331822": {
-   "titel": "Sunshine Girls",
-   "original": "Sunshine Girls",
+  "tv-334629": {
+   "titel": "Love Is Blind: South Africa",
+   "original": "Love Is Blind: South Africa",
    "leitsatz": null,
-   "handlung": "Nach dem plötzlichen Umzug von New York nach Kalifornien landet die ehrgeizige Olivia an der Valley High. Influencerin Riley und Pferdefan Taylor mischen ihr erstes Jahr auf.",
+   "handlung": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
    "genres": [
-    "Drama"
+    "Reality"
    ],
    "fakten": [
     [
@@ -4040,17 +4168,50 @@
     ],
     [
      "Mit",
-     "Alma Marian, Isabella Fowler, Erin Rose Park, Richard Flippo"
+     "Dineo Langa, Solo Langa"
     ],
     [
      "Sender/Dienst",
      "Netflix"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=K6QAxqjr_0s",
-   "link": "https://www.themoviedb.org/tv/331822",
-   "bild": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
-   "news": []
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/334629",
+   "bild": "https://image.tmdb.org/t/p/w500/dP2wGaEjAD2VgraSGFzVo8HhtzF.jpg",
+   "news": [],
+   "sprache": "en"
+  },
+  "tv-285887": {
+   "titel": "Bloodaxe",
+   "original": "Bloodaxe",
+   "leitsatz": null,
+   "handlung": "Follow Erik Bloodaxe, and his formidable wife, Gunnhild, Mother of Kings as they fight for the throne of Norway, the land is torn apart by fierce rivals, shifting loyalties, and bloody betrayals. With war looming and chaos consuming the kingdom, drawing in the ruthless Kings of other Scandinavian countries, and even a powerful English ruler, the stage is set for a thundering, cataclysmic, compelling and utterly magical new Viking Saga.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "1 Staffel, 8 Folgen"
+    ],
+    [
+     "Von",
+     "Michael Hirst, Horatio Hirst"
+    ],
+    [
+     "Mit",
+     "Xavier Molyneux, Jessica Madsen, Karlis Arnolds Avots, Rod Hallett"
+    ],
+    [
+     "Sender/Dienst",
+     "Prime Video"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=nT8Mdw5nKd0",
+   "link": "https://www.themoviedb.org/tv/285887",
+   "bild": "https://image.tmdb.org/t/p/w500/3dWNyzYFQfuL7pj3OdlSjyOr6yN.jpg",
+   "news": [],
+   "sprache": "en"
   },
   "tv-342644": {
    "titel": "My Favorite Murder: Mein Lieblingsmord aus der Heimat",
@@ -4091,37 +4252,6 @@
      "datum": "2026-12-02T04:12:34.000Z"
     }
    ]
-  },
-  "tv-281722": {
-   "titel": "O Saathi Re",
-   "original": "ओ साथी रे",
-   "leitsatz": null,
-   "handlung": "Als Karan herausfindet, dass seine Frau Roshni eine Affäre hat, steht er trotzdem zu ihr - obwohl er daran zerbricht.",
-   "genres": [
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "1 Staffel, 6 Folgen"
-    ],
-    [
-     "Von",
-     "Imtiaz Ali"
-    ],
-    [
-     "Mit",
-     "अदिति राव हैदरी, Arjun Rampal, Avinash Tiwary, Ahsaas Channa"
-    ],
-    [
-     "Sender/Dienst",
-     "Netflix"
-    ]
-   ],
-   "trailer": null,
-   "link": "https://www.themoviedb.org/tv/281722",
-   "bild": "https://image.tmdb.org/t/p/w500/eX2DKTgy9BFD0YWqUShhJsDf14P.jpg",
-   "news": []
   },
   "tv-79744": {
    "titel": "The Rookie",
@@ -4250,6 +4380,65 @@
    "bild": "https://image.tmdb.org/t/p/w500/ixcfyK7it6FjRM36Te4OdblAq4X.jpg",
    "news": []
   },
+  "tv-4656": {
+   "titel": "Raw",
+   "original": "Raw",
+   "leitsatz": null,
+   "handlung": "Bei \"RAW\" treffen WWE-Superstars wie Roman Reigns, Brock Lesnar und viele mehr aufeinander.",
+   "genres": [
+    "Reality"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "35 Staffeln, 1756 Folgen"
+    ],
+    [
+     "Von",
+     "Vince McMahon"
+    ],
+    [
+     "Sender/Dienst",
+     "USA Network, Spike"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.7 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=FVO6mUQMon8",
+   "link": "https://www.themoviedb.org/tv/4656",
+   "bild": "https://image.tmdb.org/t/p/w500/fstEe6RsyNyPUnMwNcL20iNl0nE.jpg",
+   "news": []
+  },
+  "tv-3034": {
+   "titel": "Tatort",
+   "original": "Tatort",
+   "leitsatz": null,
+   "handlung": "Unter dem Titel Tatort sind streng genommen Dutzende von Krimiserien vereint. Jede ARD-Anstalt produziert innerhalb der Tatort-Reihe 90 Minuten lange Filme mit eigenen Ermittlern, die in der Regel Mordfälle aufzuklären haben. Auch das Schweizer und das Österreichische Fernsehen schicken eigene Polizisten ins Rennen.",
+   "genres": [
+    "Drama",
+    "Krimi"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "58 Staffeln, 1352 Folgen"
+    ],
+    [
+     "Sender/Dienst",
+     "ORF 1, Das Erste"
+    ],
+    [
+     "TMDB-Wertung",
+     "6.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=25xwL4s_tQU",
+   "link": "https://www.themoviedb.org/tv/3034",
+   "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+   "news": []
+  },
   "tv-4419": {
    "titel": "Real Time with Bill Maher",
    "original": "Real Time with Bill Maher",
@@ -4280,34 +4469,6 @@
    "trailer": null,
    "link": "https://www.themoviedb.org/tv/4419",
    "bild": "https://image.tmdb.org/t/p/w500/pbpoLLp4kvnYVfnEGiEhagpJuVZ.jpg",
-   "news": []
-  },
-  "tv-3034": {
-   "titel": "Tatort",
-   "original": "Tatort",
-   "leitsatz": null,
-   "handlung": "Unter dem Titel Tatort sind streng genommen Dutzende von Krimiserien vereint. Jede ARD-Anstalt produziert innerhalb der Tatort-Reihe 90 Minuten lange Filme mit eigenen Ermittlern, die in der Regel Mordfälle aufzuklären haben. Auch das Schweizer und das Österreichische Fernsehen schicken eigene Polizisten ins Rennen.",
-   "genres": [
-    "Drama",
-    "Krimi"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "58 Staffeln, 1352 Folgen"
-    ],
-    [
-     "Sender/Dienst",
-     "ORF 1, Das Erste"
-    ],
-    [
-     "TMDB-Wertung",
-     "6.2 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=25xwL4s_tQU",
-   "link": "https://www.themoviedb.org/tv/3034",
-   "bild": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
    "news": []
   },
   "tv-456": {
@@ -4345,6 +4506,49 @@
    "link": "https://www.themoviedb.org/tv/456",
    "bild": "https://image.tmdb.org/t/p/w500/bVkuU5MMGu9Bvmmeb9uvPV7j4z3.jpg",
    "news": []
+  },
+  "tv-1416": {
+   "titel": "Grey's Anatomy",
+   "original": "Grey's Anatomy",
+   "leitsatz": "Das Leben, das Sie retten, kann Ihr eigenes sein.",
+   "handlung": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
+   "genres": [
+    "Drama"
+   ],
+   "fakten": [
+    [
+     "Umfang",
+     "23 Staffeln, 467 Folgen"
+    ],
+    [
+     "Von",
+     "Shonda Rhimes"
+    ],
+    [
+     "Mit",
+     "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone"
+    ],
+    [
+     "Sender/Dienst",
+     "ABC"
+    ],
+    [
+     "TMDB-Wertung",
+     "8.2 / 10"
+    ]
+   ],
+   "trailer": "https://www.youtube.com/watch?v=hc0ZFCHbR40",
+   "link": "https://www.themoviedb.org/tv/1416",
+   "bild": "https://image.tmdb.org/t/p/w500/4Cl0JlrdtFFKwrzKoa9zf13U6zM.jpg",
+   "news": [
+    {
+     "quelle": "Serienjunkies",
+     "art": "film",
+     "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
+     "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
+     "datum": "2026-11-12T09:51:24.000Z"
+    }
+   ]
   },
   "tv-81723": {
    "titel": "The Gilded Age",
@@ -4417,46 +4621,76 @@
     }
    ]
   },
-  "tv-1416": {
-   "titel": "Grey's Anatomy",
-   "original": "Grey's Anatomy",
-   "leitsatz": "Das Leben, das Sie retten, kann Ihr eigenes sein.",
-   "handlung": "Die Serie erzählt die Geschichte von fünf jungen Assistenzärzten des fiktiven Krankenhauses Seattle Grace Hospital in Seattle. Im Mittelpunkt steht die junge Ärztin Meredith Grey, die zusammen mit ihren Kollegen Cristina Yang, Isobel „Izzie“ Stevens, George O’Malley und Alex Karev ihre Ausbildung in der Chirurgie absolviert. Im Kern der Handlung stehen die verschiedenen Beziehungen der Assistenzärzte untereinander und mit ihren Stationsoberärzten.",
+  "tv-4614": {
+   "titel": "Navy CIS",
+   "original": "NCIS",
+   "leitsatz": null,
+   "handlung": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden. Das Hauptquartier befindet sich in Washington D.C. und steht unter der Leitung von Special Agent Leroy Jethro Gibbs. Er selbst ist ein Veteran aus dem Irak-Krieg und hat mit moderner Technik wenig zu tun. Aus diesem Grund ermittelt er gemeinsam mit einem Elite-Team, bestehend aus dem Ballistik-Experten Tony DiNozzo, dem Technikspezialisten Tim McGee, der Forensikspezialistin Abby Sciuto sowie dem Gerichtsmediziner Ducky Mallard.",
    "genres": [
-    "Drama"
+    "Krimi",
+    "Drama",
+    "Action & Adventure"
    ],
    "fakten": [
     [
      "Umfang",
-     "23 Staffeln, 467 Folgen"
+     "24 Staffeln, 527 Folgen"
     ],
     [
      "Von",
-     "Shonda Rhimes"
+     "Don McGill, Donald P. Bellisario"
     ],
     [
      "Mit",
-     "Ellen Pompeo, Chandra Wilson, James Pickens Jr., Caterina Scorsone"
+     "Sean Murray, Michael Weatherly, Wilmer Valderrama, Katrina Law"
     ],
     [
      "Sender/Dienst",
-     "ABC"
+     "CBS"
     ],
     [
      "TMDB-Wertung",
-     "8.2 / 10"
+     "7.6 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=hc0ZFCHbR40",
-   "link": "https://www.themoviedb.org/tv/1416",
-   "bild": "https://image.tmdb.org/t/p/w500/4Cl0JlrdtFFKwrzKoa9zf13U6zM.jpg",
+   "trailer": "https://www.youtube.com/watch?v=BhtDgn31XZo",
+   "link": "https://www.themoviedb.org/tv/4614",
+   "bild": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
    "news": [
     {
-     "quelle": "Serienjunkies",
+     "quelle": "DWDL",
      "art": "film",
-     "titel": "Nach „Station 19“: ABC bestellt neues Texas-Spin-off von „Grey's Anatomy“ mit Karla Souza",
-     "link": "https://www.serienjunkies.de/news/serien/grey-anatomy-karla-souza-fuehrt-neues-spin-off-bei-abc-an-94586505.html",
-     "datum": "2026-11-12T09:51:24.000Z"
+     "titel": "\"Criminal Minds\" in Sat.1 deutlich schwächer als \"Navy CIS\"",
+     "link": "https://www.dwdl.de/zahlenzentrale/108697/criminal_minds_in_sat1_deutlich_schwaecher_als_navy_cis/",
+     "datum": "2026-11-25T08:24:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "‘NCIS’ Spin-Off Series “Cannot Go Out Like This” Amid Renewal Uncertainty",
+     "link": "https://collider.com/ncis-origins-season-4-renewal-kyle-schmid-season-3-finale/",
+     "datum": "2026-11-24T13:00:12.000Z"
+    },
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "Neue Spin-Offs von \"Navy CIS\" und \"Tulsa King\" ab Dezember",
+     "link": "https://www.dwdl.de/nachrichten/108643/neue_spinoffs_von_navy_cis_und_tulsa_king_ab_dezember/",
+     "datum": "2026-11-20T09:56:00.000Z"
+    },
+    {
+     "quelle": "Collider",
+     "art": "film",
+     "titel": "CBS’s Forgotten ‘NCIS’ Action Series Replacement Doesn’t Have a Single Bad Episode 17 Years Later",
+     "link": "https://collider.com/cbs-ncis-replacement-the-unit-perfect-action-series/",
+     "datum": "2026-11-18T20:29:12.000Z"
+    },
+    {
+     "quelle": "DWDL",
+     "art": "film",
+     "titel": "\"Navy CIS\" verabschiedet sich mit leicht steigenden Quoten",
+     "link": "https://www.dwdl.de/zahlenzentrale/108606/navy_cis_verabschiedet_sich_mit_leicht_steigenden_quoten/",
+     "datum": "2026-11-18T08:11:00.000Z"
     }
    ]
   },
@@ -4545,79 +4779,6 @@
      "titel": "Law & Order: SVU, Folge 600: Olivia Benson rollt alten Fall neu auf",
      "link": "https://www.serienjunkies.de/news/serien/law-order-svu-folge-600-olivia-benson-rollt-alten-fall-neu-auf-94589021.html",
      "datum": "2026-11-13T13:45:00.000Z"
-    }
-   ]
-  },
-  "tv-4614": {
-   "titel": "Navy CIS",
-   "original": "NCIS",
-   "leitsatz": null,
-   "handlung": "Der Naval Crime Investigative Service wird dann gerufen, wenn Verbrechen begangen werden, die gegen den Uniform Code of Military Justice verstoßen und innerhalb der Navy stattfinden. Das Hauptquartier befindet sich in Washington D.C. und steht unter der Leitung von Special Agent Leroy Jethro Gibbs. Er selbst ist ein Veteran aus dem Irak-Krieg und hat mit moderner Technik wenig zu tun. Aus diesem Grund ermittelt er gemeinsam mit einem Elite-Team, bestehend aus dem Ballistik-Experten Tony DiNozzo, dem Technikspezialisten Tim McGee, der Forensikspezialistin Abby Sciuto sowie dem Gerichtsmediziner Ducky Mallard.",
-   "genres": [
-    "Krimi",
-    "Drama",
-    "Action & Adventure"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "24 Staffeln, 527 Folgen"
-    ],
-    [
-     "Von",
-     "Don McGill, Donald P. Bellisario"
-    ],
-    [
-     "Mit",
-     "Sean Murray, Michael Weatherly, Wilmer Valderrama, Katrina Law"
-    ],
-    [
-     "Sender/Dienst",
-     "CBS"
-    ],
-    [
-     "TMDB-Wertung",
-     "7.6 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=BhtDgn31XZo",
-   "link": "https://www.themoviedb.org/tv/4614",
-   "bild": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-   "news": [
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "\"Criminal Minds\" in Sat.1 deutlich schwächer als \"Navy CIS\"",
-     "link": "https://www.dwdl.de/zahlenzentrale/108697/criminal_minds_in_sat1_deutlich_schwaecher_als_navy_cis/",
-     "datum": "2026-11-25T08:24:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "‘NCIS’ Spin-Off Series “Cannot Go Out Like This” Amid Renewal Uncertainty",
-     "link": "https://collider.com/ncis-origins-season-4-renewal-kyle-schmid-season-3-finale/",
-     "datum": "2026-11-24T13:00:12.000Z"
-    },
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "Neue Spin-Offs von \"Navy CIS\" und \"Tulsa King\" ab Dezember",
-     "link": "https://www.dwdl.de/nachrichten/108643/neue_spinoffs_von_navy_cis_und_tulsa_king_ab_dezember/",
-     "datum": "2026-11-20T09:56:00.000Z"
-    },
-    {
-     "quelle": "Collider",
-     "art": "film",
-     "titel": "CBS’s Forgotten ‘NCIS’ Action Series Replacement Doesn’t Have a Single Bad Episode 17 Years Later",
-     "link": "https://collider.com/cbs-ncis-replacement-the-unit-perfect-action-series/",
-     "datum": "2026-11-18T20:29:12.000Z"
-    },
-    {
-     "quelle": "DWDL",
-     "art": "film",
-     "titel": "\"Navy CIS\" verabschiedet sich mit leicht steigenden Quoten",
-     "link": "https://www.dwdl.de/zahlenzentrale/108606/navy_cis_verabschiedet_sich_mit_leicht_steigenden_quoten/",
-     "datum": "2026-11-18T08:11:00.000Z"
     }
    ]
   },
@@ -4720,65 +4881,8 @@
      "titel": "‘Chicago Fire’ Star’s Long-Awaited Sequel Officially Sets 2027 Release Date",
      "link": "https://collider.com/the-family-stone-2-release-date-november-2027/",
      "datum": "2026-12-03T03:01:12.000Z"
-    },
-    {
-     "quelle": "Serienjunkies",
-     "art": "film",
-     "titel": "„Chicago Fire“ feiert 300. Folge: Joe Miñoso verlässt Serie nach 14 Jahren",
-     "link": "https://www.serienjunkies.de/news/serien/chicago-fire-joe-minoso-steigt-in-folge-300-bei-nbc-aus-94575529.html",
-     "datum": "2026-11-05T12:02:00.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "Joe Miñoso Talks Cruz’s Exit From ‘Chicago Fire,’ Storylines That Almost Happened  Plans To Direct",
-     "link": "https://deadline.com/2026/11/chicago-fire-joe-minoso-exit-interview-1237213901/",
-     "datum": "2026-11-05T03:02:00.000Z"
-    },
-    {
-     "quelle": "Deadline",
-     "art": "film",
-     "titel": "How Joe Miñoso Exits ‘Chicago Fire’ As Cruz In Season 15",
-     "link": "https://deadline.com/2026/11/joe-minoso-exit-cruz-chicago-fire-season-15-recap-1237211554/",
-     "datum": "2026-11-05T03:00:00.000Z"
     }
    ]
-  },
-  "tv-58841": {
-   "titel": "Chicago P.D.",
-   "original": "Chicago P.D.",
-   "leitsatz": null,
-   "handlung": "Der District 21 des Chicago Police Departments besteht aus zwei unterschiedlichen Abteilungen: Einmal gibt es die Uniformed Cops, die ihren Einsatz auf den Straßen der Stadt haben und sich um Kleinkriminelle kümmern. Die Intelligence Unit hingegen bekämpft Straftaten im großen Stil, sei es Drogenschmuggel oder Morde aller Art.",
-   "genres": [
-    "Krimi",
-    "Drama"
-   ],
-   "fakten": [
-    [
-     "Umfang",
-     "14 Staffeln, 274 Folgen"
-    ],
-    [
-     "Von",
-     "Dick Wolf, Matt Olmstead"
-    ],
-    [
-     "Mit",
-     "Jason Beghe, Marina Squerciati, Patrick John Flueger, Benjamin Levy Aguilar"
-    ],
-    [
-     "Sender/Dienst",
-     "NBC"
-    ],
-    [
-     "TMDB-Wertung",
-     "8.4 / 10"
-    ]
-   ],
-   "trailer": "https://www.youtube.com/watch?v=NZcr9IFS9R0",
-   "link": "https://www.themoviedb.org/tv/58841",
-   "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
-   "news": []
   },
   "tv-30983": {
    "titel": "Detektiv Conan",
@@ -4866,78 +4970,72 @@
     }
    ]
   },
-  "tv-80748": {
-   "titel": "FBI",
-   "original": "FBI",
+  "tv-58841": {
+   "titel": "Chicago P.D.",
+   "original": "Chicago P.D.",
    "leitsatz": null,
-   "handlung": "Die Agenten des New Yorker Büro des FBI arbeiten rund um die Uhr daran, die Stadt und ihr Land vor Terror, organisiertem Verbrechen und fremden Spionen zu beschützen. Unter der Leitung von Special Agent in Charge Dana Mosier setzt sich ihr Team aus verschiedenen Spezialisten mit einzigartigen Fähigkeiten zusammen.",
+   "handlung": "Der District 21 des Chicago Police Departments besteht aus zwei unterschiedlichen Abteilungen: Einmal gibt es die Uniformed Cops, die ihren Einsatz auf den Straßen der Stadt haben und sich um Kleinkriminelle kümmern. Die Intelligence Unit hingegen bekämpft Straftaten im großen Stil, sei es Drogenschmuggel oder Morde aller Art.",
    "genres": [
     "Krimi",
-    "Action & Adventure",
     "Drama"
    ],
    "fakten": [
     [
      "Umfang",
-     "9 Staffeln, 167 Folgen"
+     "14 Staffeln, 274 Folgen"
     ],
     [
      "Von",
-     "Dick Wolf, Craig Turk"
+     "Dick Wolf, Matt Olmstead"
     ],
     [
      "Mit",
-     "Missy Peregrym, Zeeko Zaki, John Boyd, Jeremy Sisto"
+     "Jason Beghe, Marina Squerciati, Patrick John Flueger, Benjamin Levy Aguilar"
     ],
     [
      "Sender/Dienst",
-     "CBS"
+     "NBC"
     ],
     [
      "TMDB-Wertung",
-     "7.9 / 10"
+     "8.4 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=r-btgaBL6-4",
-   "link": "https://www.themoviedb.org/tv/80748",
-   "bild": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+   "trailer": "https://www.youtube.com/watch?v=NZcr9IFS9R0",
+   "link": "https://www.themoviedb.org/tv/58841",
+   "bild": "https://image.tmdb.org/t/p/w500/xjaAEVaZEI8qmchnJmfhNdXDuuv.jpg",
    "news": []
   },
-  "tv-65334": {
-   "titel": "Miraculous - Geschichten von Ladybug und Cat Noir",
-   "original": "Miraculous, les aventures de Ladybug et Chat Noir",
+  "tv-41149": {
+   "titel": "Die Rosenheim-Cops",
+   "original": "Die Rosenheim-Cops",
    "leitsatz": null,
-   "handlung": "Marinette und Adrien sind zwei Schüler – fast – wie andere auch. Bei der kleinsten Bedrohung von Paris werden sie zu Ladybug und Cat Noir. Ihre Mission: Die Akumas des mysteriösen Hawk Moth fangen, der die Pariser in Super-Bösewichte verwandelt. Obwohl die beiden Helden ein Team bilden, wissen sie wenig voneinander: Marinette weiß nicht, dass sich hinter Cat Noir Adrien verbirgt, der Junge, in den sie heimlich verliebt ist; und Adrien, dessen Herzen für Ladybug schlägt, ignoriert, dass sich hinter dem Kostüm der Superheldin das nette und zerstreute Mädchen aus seiner Klasse verbirgt",
+   "handlung": "Im Fokus der Serie stehen ein alteingesessener Kommissar und sein junger Kollege aus der Großstadt. Während der eine eher ruhig und gemütlich Probleme löst, ist der andere sehr ehrgeizig und stets darauf bedacht noch Karriere zu machen und endlich Rosenheim hinter sich zu lassen. Während der Ermittlungen zu dem jeweiligen Mordfall ergänzen sich beide aber perfekt und schaffen es oft in den letzten Minuten einen Tatverdächtigen zu entlasten und den wahren Täter aufzuspüren.",
    "genres": [
-    "Action & Adventure",
-    "Animation",
-    "Kids"
+    "Krimi",
+    "Komödie"
    ],
    "fakten": [
     [
      "Umfang",
-     "7 Staffeln, 181 Folgen"
-    ],
-    [
-     "Von",
-     "Thomas Astruc, Jeremy Zag"
+     "26 Staffeln, 605 Folgen"
     ],
     [
      "Mit",
-     "Anouck Hautbois, Benjamin Bollen, Marie Nonnenmacher, Thierry Kazazian"
+     "Max Müller, Igor Jeftic, Karin Thaler, Alexander Duda"
     ],
     [
      "Sender/Dienst",
-     "TF1"
+     "ZDF"
     ],
     [
      "TMDB-Wertung",
-     "8.1 / 10"
+     "6.2 / 10"
     ]
    ],
-   "trailer": "https://www.youtube.com/watch?v=xK9KUNoMQCc",
-   "link": "https://www.themoviedb.org/tv/65334",
-   "bild": "https://image.tmdb.org/t/p/w500/2gIfJXgcz6N2wgOZ4qXoNKh0qFZ.jpg",
+   "trailer": null,
+   "link": "https://www.themoviedb.org/tv/41149",
+   "bild": "https://image.tmdb.org/t/p/w500/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
    "news": []
   }
  }
