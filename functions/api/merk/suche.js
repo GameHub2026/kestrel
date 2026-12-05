@@ -1,7 +1,8 @@
-import { json, erlaubt, suche } from '../../../server/merk.js';
+import { wer, keinZugang } from '../../../server/konto.js';
+import { json, suche } from '../../../server/merk.js';
 
 export async function onRequestGet({ request, env }) {
-  if (!erlaubt(request, env)) return json({ fehler: 'Kein Zugang' }, 401);
+  if (!(await wer(request, env))) return keinZugang(request);
   const u = new URL(request.url);
   const medium = u.searchParams.get('medium');
   const q = (u.searchParams.get('q') || '').trim().slice(0, 100);

@@ -1,7 +1,7 @@
 ---
 // Benachrichtigungen beim Seitenstart: neue Meldungen aus „Ich folge“ als gestapelte Toasts unten in der Mitte.
 // Gestapelt liegen sie hintereinander, beim Überfahren fächern sie sich zur Liste auf (Vorlage: Toasts, die
-// sich stapeln statt sich zu türmen). Nur auf Kevins Geräten (Merkliste-Schlüssel), einmal pro Sitzung,
+// sich stapeln statt sich zu türmen). Nur angemeldet (Konto), einmal pro Sitzung,
 // und jede Meldung nur einmal. Auf „Ich folge“ selbst nicht, dort steht alles unter „Neu für dich“.
 ---
 <section class="meldungen" id="meldungen" aria-label="Benachrichtigungen" aria-live="polite" hidden>
@@ -17,14 +17,13 @@
   const ART: Record<string, string> = { staffel: 'Neuer Termin', ableger: 'Aus dem Universum', trailer: 'Neuer Trailer', news: 'News', status: 'Status' };
 
   (async () => {
-    let token = '';
-    try { token = localStorage.getItem('kestrel-merk-token') || ''; } catch {}
-    if (!token || location.pathname.startsWith('/serien')) return;
+    const angemeldet = /(?:^|;\s*)kp_da=/.test(document.cookie);
+    if (!angemeldet || location.pathname.startsWith('/serien')) return;
     try { if (sessionStorage.getItem(SITZUNG)) return; sessionStorage.setItem(SITZUNG, '1'); } catch {}
 
     let liste: Meldung[] = [];
     try {
-      const r = await fetch('/api/merk/neues?liste=1', { headers: { 'x-merk-token': token } });
+      const r = await fetch('/api/merk/neues?liste=1');
       if (!r.ok) return;
       liste = (await r.json()).liste || [];
     } catch { return; }

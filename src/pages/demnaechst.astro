@@ -93,7 +93,7 @@ const ART = { kino: 'Film', serienstart: 'Serie', staffelstart: 'Serie', folge: 
       <p class="box-handlung" id="box-handlung"></p>
       <dl class="box-fakten" id="box-fakten"></dl>
       <p class="box-knoepfe" id="box-knoepfe"></p>
-      <!-- Nur auf Kevins Geräten (Merkliste-Schlüssel im Browser): direkt merken und folgen -->
+      <!-- Nur angemeldet: direkt merken und folgen -->
       <div class="box-merk" id="box-merk" hidden>
         <button type="button" class="mk" id="b-merk" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1z"/></svg><span>Auf die Merkliste</span></button>
         <button type="button" class="mk" id="b-glocke" aria-pressed="false" title="Neue Staffeln oder Teile, Ableger, Termine, Trailer und News unter „Ich folge“"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>Serie folgen</span></button>
@@ -237,14 +237,14 @@ const ART = { kino: 'Film', serienstart: 'Serie', staffelstart: 'Serie', folge: 
   $('box-zu').addEventListener('click', () => box.close());
   box.addEventListener('click', (e) => { if (e.target === box) box.close(); }); // Klick neben die Box schließt
 
-  // Direkt merken und folgen (nur mit Merkliste-Schlüssel auf diesem Gerät)
+  // Direkt merken und folgen (nur angemeldet)
   type ME = { id: string };
-  let token = ''; try { token = localStorage.getItem('kestrel-merk-token') || ''; } catch {}
+  const token = /(?:^|;\s*)kp_da=/.test(document.cookie); // angemeldet (Konto)
   let meine = new Map<string, ME>();
   let folgeIch = new Set<string>();
   const idAus = (info: string) => info.replace(/^movie-/, 'tmdb-movie:').replace(/^tv-/, 'tmdb-tv:');
   const infoAus = (id: string) => id.replace('tmdb-movie:', 'movie-').replace('tmdb-tv:', 'tv-');
-  const kopf = () => ({ 'x-merk-token': token, 'content-type': 'application/json' });
+  const kopf = () => ({ 'content-type': 'application/json' });
   async function merkApi(opt: RequestInit = {}) {
     const r = await fetch('/api/merk', { ...opt, headers: kopf() });
     if (!r.ok) throw new Error(r.status === 401 ? 'Kein Zugang' : 'Fehler');

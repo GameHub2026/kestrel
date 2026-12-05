@@ -1,0 +1,231 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ic } from '../../icons';
+import '../../styles/konto.css';
+---
+<Base title="Plex-Wünsche" privat description="Wünsche für Kevins Plex.">
+<div class="kto wue">
+  <header class="page-head wrap">
+    <div class="kopf-schild">
+      <h1>Plex-Wünsche</h1>
+      <p id="unter">Was soll auf Kevins Plex? Such dir einen Film oder eine Serie aus.</p>
+    </div>
+  </header>
+
+  <section class="wrap" id="zugang" hidden>
+    <div class="karte-k">
+      <h2>Melde dich an</h2>
+      <p class="leise-text" style="margin-top:0">Wünsche gehen nur mit Konto, damit Kevin weiß, von wem sie kommen.</p>
+      <p style="margin:16px 0 0"><a class="knopf" href="/konto/?weiter=/wuensche/"><Fragment set:html={ic('person')} /><span>Anmelden</span></a></p>
+    </div>
+  </section>
+
+  <div id="app" hidden>
+    <section class="wrap" aria-labelledby="such-h" id="such-bereich">
+      <h2 id="such-h" class="visually-hidden">Wunsch suchen</h2>
+      <div class="such-zeile">
+        <div class="segment" role="group" aria-label="Was suchst du?">
+          <button type="button" data-m="" aria-pressed="true">Alles</button>
+          <button type="button" data-m="film" aria-pressed="false">Filme</button>
+          <button type="button" data-m="serie" aria-pressed="false">Serien</button>
+        </div>
+        <label class="visually-hidden" for="such-feld">Film oder Serie suchen</label>
+        <input id="such-feld" type="search" autocomplete="off" placeholder="Film oder Serie suchen …" />
+      </div>
+      <p class="leise-text" id="such-status" aria-live="polite"></p>
+      <ul class="karten-w" id="treffer"></ul>
+    </section>
+
+    <section class="wrap" aria-labelledby="liste-h">
+      <div class="liste-kopf-w">
+        <h2 id="liste-h" class="abschnitt">Deine Wünsche</h2>
+        <div class="segment" role="group" aria-label="Stand" id="filter"></div>
+      </div>
+      <ul class="zeilen wl" id="liste"></ul>
+      <p class="leise-text" id="leer" hidden>Noch keine Wünsche.</p>
+    </section>
+  </div>
+
+  <dialog class="w-box" id="w-box" aria-labelledby="w-titel">
+    <form method="dialog" id="f-wunsch">
+      <h2 id="w-titel">Wunsch</h2>
+      <p class="leise-text" id="w-info" style="margin:0"></p>
+      <label>Nachricht an Kevin (freiwillig)<textarea name="notiz" maxlength="300" placeholder="z. B. am liebsten in 4K oder mit deutschem Ton"></textarea></label>
+      <p class="fehler" aria-live="polite"></p>
+      <div class="zeile-k">
+        <button type="submit" value="ok"><Fragment set:html={ic('wunsch')} /><span>Wunsch schicken</span></button>
+        <button type="button" class="leise" id="w-abbruch">Abbrechen</button>
+      </div>
+    </form>
+  </dialog>
+</div>
+</Base>
+
+<script>
+  import { api, angemeldet, KeinZugang, datumKurz } from '../../konto';
+  import { mitIcon } from '../../icons';
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector(s) as T;
+  type Wunsch = { id: string; uid: string; von: string; titelId: string; medium: string; titel: string; jahr?: number | null; bild?: string | null; notiz?: string | null; status: string; antwort?: string | null; erstellt: number; geaendert: number };
+  type Treffer = { id: string; medium: string; titel: string; jahr?: number; info?: string; bild?: string };
+  const STAND: Record<string, string> = { offen: 'Offen', kommt: 'Wird besorgt', da: 'Auf Plex', abgelehnt: 'Abgelehnt' };
+  const MED: Record<string, string> = { film: 'Film', serie: 'Serie' };
+  const el = (t: string, c?: string, x?: string) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const gross = (u?: string | null) => u?.replace('/w154/', '/w342/');
+  function poster(src?: string | null) {
+    const b = el('span', 'poster-w');
+    if (src) { const i = document.createElement('img'); i.src = gross(src)!; i.alt = ''; i.loading = 'lazy'; b.append(i); }
+    return b;
+  }
+
+  let admin = false, wuensche: Wunsch[] = [], filter = 'offen', medium = '';
+
+  async function rufe(pfad: string, opt: RequestInit = {}) {
+    try { const d = await api<{ admin: boolean; wuensche: Wunsch[] }>(pfad, opt); admin = d.admin; wuensche = d.wuensche; zeige(); }
+    catch (e) { if (e instanceof KeinZugang) { $('#app').hidden = true; $('#zugang').hidden = false; } throw e; }
+  }
+
+  function zeigeFilter() {
+    const box = $('#filter'); box.replaceChildren();
+    for (const [k, name] of [['offen', 'Offen'], ['kommt', 'Wird besorgt'], ['da', 'Auf Plex'], ['abgelehnt', 'Abgelehnt'], ['alle', 'Alle']]) {
+      const n = k === 'alle' ? wuensche.length : wuensche.filter((w) => w.status === k).length;
+      const b = el('button', '', n ? `${name} ${n}` : name) as HTMLButtonElement; b.type = 'button';
+      b.setAttribute('aria-pressed', String(filter === k));
+      b.onclick = () => { filter = k; zeige(); };
+      box.append(b);
+    }
+  }
+
+  function zeige() {
+    $('#liste-h').textContent = admin ? 'Alle Wünsche' : 'Deine Wünsche';
+    zeigeFilter();
+    const ul = $('#liste'); ul.replaceChildren();
+    const sicht = wuensche.filter((w) => filter === 'alle' || w.status === filter);
+    $('#leer').hidden = sicht.length > 0;
+    $('#leer').textContent = wuensche.length ? 'Hier ist gerade nichts.' : admin ? 'Noch hat sich niemand etwas gewünscht.' : 'Noch keine Wünsche. Such oben nach einem Film oder einer Serie.';
+    for (const w of sicht) {
+      const li = el('li'); li.dataset.status = w.status;
+      const links = el('div', 'w-links');
+      const text = el('div', 'wer');
+      text.append(el('strong', '', w.titel));
+      text.append(el('small', '', [MED[w.medium], w.jahr, admin ? `von ${w.von}` : '', datumKurz(w.erstellt)].filter(Boolean).join(' · ')));
+      if (w.notiz) { const n = el('p', 'w-notiz', `„${w.notiz}“`); text.append(n); }
+      if (w.antwort && !admin) text.append(el('p', 'w-antwort', `Kevin: ${w.antwort}`));
+      links.append(poster(w.bild), text);
+      const tun = el('div', 'tun');
+      if (admin) {
+        const sel = document.createElement('select'); sel.setAttribute('aria-label', `Stand von ${w.titel}`);
+        for (const [k, name] of Object.entries(STAND)) { const o = new Option(name, k, false, k === w.status); sel.append(o); }
+        sel.onchange = () => rufe('/api/wuensche', { method: 'PATCH', body: JSON.stringify({ id: w.id, status: sel.value }) }).catch(() => {});
+        const antwort = document.createElement('input'); antwort.type = 'text'; antwort.placeholder = 'Antwort (freiwillig)'; antwort.value = w.antwort || ''; antwort.maxLength = 300;
+        antwort.setAttribute('aria-label', `Antwort zu ${w.titel}`);
+        antwort.onchange = () => rufe('/api/wuensche', { method: 'PATCH', body: JSON.stringify({ id: w.id, antwort: antwort.value }) }).catch(() => {});
+        const weg = el('button', 'leise', 'Löschen') as HTMLButtonElement; weg.type = 'button';
+        weg.onclick = () => { if (confirm(`Wunsch „${w.titel}“ löschen?`)) rufe(`/api/wuensche?id=${w.id}`, { method: 'DELETE' }).catch(() => {}); };
+        tun.append(sel, antwort, weg);
+      } else {
+        tun.append(el('span', `marke-k stand-${w.status}`, STAND[w.status]));
+        if (w.status === 'offen') {
+          const weg = el('button', 'leise', 'Zurückziehen') as HTMLButtonElement; weg.type = 'button';
+          weg.onclick = () => { if (confirm(`Wunsch „${w.titel}“ zurückziehen?`)) rufe(`/api/wuensche?id=${w.id}`, { method: 'DELETE' }).catch(() => {}); };
+          tun.append(weg);
+        }
+      }
+      li.append(links, tun); ul.append(li);
+    }
+  }
+
+  // Suche (TMDB über die Merkliste-Suche)
+  let timer = 0, nr = 0;
+  async function suche() {
+    const q = ($('#such-feld') as HTMLInputElement).value.trim();
+    const ul = $('#treffer'), status = $('#such-status');
+    if (q.length < 2) { ul.replaceChildren(); status.textContent = ''; return; }
+    const meine = ++nr; status.textContent = 'Suche …';
+    const arten = medium ? [medium] : ['film', 'serie'];
+    const teile: Treffer[][] = await Promise.all(arten.map((m) => api<Treffer[]>(`/api/merk/suche?medium=${m}&q=${encodeURIComponent(q)}`).catch(() => [])));
+    if (meine !== nr) return;
+    const treffer: Treffer[] = []; for (let i = 0; i < 8; i++) for (const t of teile) if (t[i]) treffer.push(t[i]);
+    status.textContent = treffer.length ? '' : 'Nichts gefunden.';
+    ul.replaceChildren(...treffer.map((t) => {
+      const li = el('li', 'karte-w');
+      const schon = wuensche.find((w) => w.titelId === t.id && ['offen', 'kommt', 'da'].includes(w.status));
+      const b = el('button', schon ? 'leise' : '') as HTMLButtonElement; b.type = 'button';
+      mitIcon(b, schon ? 'ok' : 'wunsch', schon ? STAND[schon.status] : 'Wünschen'); b.disabled = !!schon;
+      b.onclick = () => oeffne(t);
+      const info = el('div', 'karte-w-text'); info.append(el('strong', '', t.titel), el('small', '', [MED[t.medium], t.jahr].filter(Boolean).join(' · ')));
+      li.append(poster(t.bild), info, b); return li;
+    }));
+  }
+  $('#such-feld').addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(suche, 350); });
+  document.querySelectorAll<HTMLButtonElement>('[data-m]').forEach((b) => b.addEventListener('click', () => {
+    medium = b.dataset.m || '';
+    document.querySelectorAll('[data-m]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    ($('#such-feld') as HTMLInputElement).placeholder = medium === 'film' ? 'Film suchen …' : medium === 'serie' ? 'Serie suchen …' : 'Film oder Serie suchen …';
+    suche();
+  }));
+
+  // Wunsch-Dialog mit Nachricht an Kevin
+  const box = $<HTMLDialogElement>('#w-box'), fw = $<HTMLFormElement>('#f-wunsch');
+  let gewaehlt: Treffer | null = null;
+  function oeffne(t: Treffer) {
+    gewaehlt = t; fw.reset(); fw.querySelector('.fehler')!.textContent = '';
+    $('#w-titel').textContent = t.titel; $('#w-info').textContent = [MED[t.medium], t.jahr].filter(Boolean).join(' · ');
+    box.showModal();
+  }
+  $('#w-abbruch').onclick = () => box.close();
+  box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+  fw.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!gewaehlt) return;
+    const knopf = fw.querySelector<HTMLButtonElement>('button[type=submit]')!; knopf.disabled = true;
+    try {
+      await rufe('/api/wuensche', { method: 'POST', body: JSON.stringify({ titelId: gewaehlt.id, medium: gewaehlt.medium, titel: gewaehlt.titel, jahr: gewaehlt.jahr, notiz: new FormData(fw).get('notiz') }) });
+      box.close(); filter = 'offen'; zeige(); suche();
+    } catch (err) { fw.querySelector('.fehler')!.textContent = (err as Error).message; }
+    knopf.disabled = false;
+  });
+
+  (async () => {
+    if (!angemeldet()) { $('#zugang').hidden = false; return; }
+    try { await rufe('/api/wuensche'); } catch { return; }
+    $('#app').hidden = false;
+    if (admin) {
+      $('#unter').textContent = 'Was sich deine Gäste für deinen Plex wünschen. Stand setzen, kurz antworten, fertig.';
+      $('#such-bereich').hidden = true;
+      try { sessionStorage.removeItem('kestrel-neu'); } catch {}
+    }
+  })();
+</script>
+
+<style is:global>
+  .wue .such-zeile { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+  .wue .such-zeile input { flex: 1 1 280px; width: auto; }
+  .wue .segment { display: inline-flex; flex-wrap: wrap; gap: 6px; }
+  .wue .segment button { background: var(--fill); color: var(--ink); height: 34px; padding: 0 14px; font-size: 14px; }
+  .wue .segment button:hover { background: color-mix(in srgb, var(--fill) 70%, var(--ink-3)); }
+  .wue .segment button[aria-pressed='true'] { background: var(--ink); color: var(--ground); }
+  .wue .liste-kopf-w { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; margin: 48px 0 16px; }
+  .wue .liste-kopf-w .abschnitt { margin: 0; }
+  .wue .karten-w { list-style: none; margin: 12px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; }
+  .wue .karte-w { display: grid; grid-template-columns: 48px 1fr auto; gap: 12px; align-items: center; background: var(--paper); border-radius: 16px; padding: 8px 10px 8px 8px; box-shadow: var(--shadow); }
+  .wue .karte-w-text { display: grid; gap: 2px; min-width: 0; }
+  .wue .karte-w-text strong { font-weight: 600; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .wue .karte-w-text small, .wue .wer small { color: var(--ink-2); font-size: 13px; }
+  .wue .karte-w button { height: 34px; padding: 0 12px; font-size: 14px; }
+  .wue .poster-w { width: 48px; height: 68px; border-radius: 8px; overflow: hidden; display: block; background: var(--fill); flex: none; }
+  .wue .poster-w img { width: 100%; height: 100%; object-fit: cover; }
+  .wue .wl > li { grid-template-columns: 1fr auto; }
+  .wue .w-links { display: flex; gap: 14px; align-items: center; min-width: 0; }
+  .wue .w-notiz, .wue .w-antwort { margin: 6px 0 0; font-size: 14px; color: var(--ink); }
+  .wue .w-antwort { color: var(--blue); }
+  .wue .tun select, .wue .tun input { height: 34px; padding: 0 10px; font-size: 14px; width: auto; border-radius: 10px; }
+  .wue .tun input { width: 200px; }
+  .wue .stand-offen { background: var(--fill); }
+  .wue .stand-kommt { background: color-mix(in srgb, #ff9f0a 22%, transparent); }
+  .wue .stand-da { background: color-mix(in srgb, #30d158 24%, transparent); }
+  .wue .stand-abgelehnt { background: color-mix(in srgb, #d70015 14%, transparent); }
+  .wue .w-box { border: 0; border-radius: 22px; padding: 28px; width: min(460px, calc(100vw - 32px)); background: var(--paper); color: var(--ink); box-shadow: 0 24px 80px rgb(0 0 0 / 0.3); }
+  .wue .w-box::backdrop { background: rgb(0 0 0 / 0.4); }
+  .wue .w-box h2 { margin: 0; font-size: 21px; }
+  @media (max-width: 640px) { .wue .tun input { width: 100%; } }
+</style>

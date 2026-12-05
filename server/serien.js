@@ -9,8 +9,10 @@ import { tmdb, tmdbBild, igdb, igdbBild } from './merk.js';
 import { passt, buendeln, KONTEXT } from './news-match.js';
 
 const TAG = 864e5;
-export const ladeSerien = async (env) => (await env.MERK.get('serien', 'json')) || { stand: 0, gesehen: Date.now() - 7 * TAG, serien: [] };
-export const speichereSerien = (env, d) => env.MERK.put('serien', JSON.stringify(d));
+// Ohne Konto (oder Admin): Kevins Liste unter "serien"; jedes andere Konto hat "serien:<id>".
+const serienKey = (k) => `serien${!k || k.rolle === 'admin' ? '' : `:${k.id}`}`;
+export const ladeSerien = async (env, k) => (await env.MERK.get(serienKey(k), 'json')) || { stand: 0, gesehen: Date.now() - 7 * TAG, serien: [] };
+export const speichereSerien = (env, d, k) => env.MERK.put(serienKey(k), JSON.stringify(d));
 
 // Neu ist, was nach dem letzten "Alles gesehen" aufgetaucht ist (beim allerersten Mal: die letzte Woche).
 export function mitNeu(d) {

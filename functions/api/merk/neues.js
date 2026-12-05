@@ -1,13 +1,16 @@
-import { json, erlaubt } from '../../../server/merk.js';
+import { json, wer, keinZugang } from '../../../server/konto.js';
 import { ladeSerien, neuAnzahl, mitNeu, pruefbar } from '../../../server/serien.js';
 
 // Zahl der neuen Hinweise für die Leiste (Punkt + Zahl bei "Ich folge"). Auge und Glocke sind zusammengelegt,
 // alles Neue kommt jetzt aus "Ich folge". Mit ?liste=1 zusätzlich die neuesten Meldungen für die Toasts beim Seitenstart.
 export async function onRequest({ request, env }) {
-  if (!erlaubt(request, env)) return json({ fehler: 'Kein Zugang' }, 401);
-  const d = await ladeSerien(env);
+  const k = await wer(request, env);
+  if (!k) return keinZugang(request);
+  const d = await ladeSerien(env, k);
   const n = neuAnzahl(d);
-  const antwort = { anzahl: n, merk: 0, serien: n };
+  // Für den Admin: offene Plex-Wünsche zählen mit (Punkt an „Wünsche“ in der Leiste)
+  const w = k.rolle === 'admin' ? ((await env.MERK.get('wuensche', 'json')) || []).filter((x) => x.status === 'offen').length : 0;
+  const antwort = { anzahl: n + w, merk: 0, serien: n, wuensche: w };
   if (new URL(request.url).searchParams.get('liste')) {
     const doppelt = new Set();
     const termin = (p) => (['staffel', 'ableger'].includes(p.art) ? 0 : 1);

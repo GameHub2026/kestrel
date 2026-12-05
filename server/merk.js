@@ -17,8 +17,10 @@ export function erlaubt(request, env, token = request.headers.get('x-merk-token'
   return diff === 0;
 }
 
-export const ladeListe = async (env) => (await env.MERK.get('liste', 'json')) || [];
-export const speichereListe = (env, liste) => env.MERK.put('liste', JSON.stringify(liste));
+// Ohne Konto (oder Admin): Kevins Liste unter "liste"; jedes andere Konto hat "liste:<id>" (siehe server/konto.js).
+const listenKey = (k) => `liste${!k || k.rolle === 'admin' ? '' : `:${k.id}`}`;
+export const ladeListe = async (env, k) => (await env.MERK.get(listenKey(k), 'json')) || [];
+export const speichereListe = (env, liste, k) => env.MERK.put(listenKey(k), JSON.stringify(liste));
 
 // ---------- IGDB (Spiele) ----------
 async function igdbToken(env) {

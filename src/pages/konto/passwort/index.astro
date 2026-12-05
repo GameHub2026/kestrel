@@ -1,0 +1,49 @@
+---
+import Base from '../../../layouts/Base.astro';
+import '../../../styles/konto.css';
+---
+<Base title="Neues Passwort" privat description="Neues Passwort für Kestrel Press setzen.">
+<div class="kto">
+  <header class="page-head wrap">
+    <div class="kopf-schild">
+      <h1>Neues Passwort</h1>
+      <p id="unter">Einen Moment …</p>
+    </div>
+  </header>
+  <section class="wrap" id="ungueltig" hidden>
+    <div class="karte-k">
+      <h2>Dieser Link gilt nicht mehr</h2>
+      <p class="leise-text" style="margin-top:0">Er ist abgelaufen oder wurde schon benutzt. Frag Kevin nach einem neuen.</p>
+    </div>
+  </section>
+  <section class="wrap" id="setzen" hidden>
+    <div class="karte-k">
+      <form id="f-pw">
+        <label>Neues Passwort (mindestens 10 Zeichen)<input type="password" name="passwort" autocomplete="new-password" minlength="10" required /></label>
+        <p class="fehler" aria-live="polite"></p>
+        <button type="submit">Speichern und anmelden</button>
+      </form>
+    </div>
+  </section>
+</div>
+</Base>
+
+<script>
+  import { api, leisteNeu } from '../../../konto';
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector(s) as T;
+  const code = location.hash.slice(1);
+  (async () => {
+    const r = await api<{ gueltig: boolean; name?: string; email?: string }>(`/api/konto/passwort?code=${encodeURIComponent(code)}`).catch(() => ({ gueltig: false } as { gueltig: boolean; name?: string; email?: string }));
+    if (!r.gueltig) { $('#unter').textContent = 'Der Link ist nicht mehr gültig.'; $('#ungueltig').hidden = false; return; }
+    $('#unter').textContent = `Für ${r.name} (${r.email}).`;
+    $('#setzen').hidden = false;
+  })();
+  const f = $<HTMLFormElement>('#f-pw');
+  f.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const knopf = f.querySelector('button')!; const fehler = f.querySelector('.fehler')!;
+    knopf.disabled = true; fehler.textContent = '';
+    try { await api('/api/konto/passwort', { method: 'POST', body: JSON.stringify({ code, passwort: new FormData(f).get('passwort') }) }); leisteNeu(); location.replace('/konto/'); }
+    catch (err) { fehler.textContent = (err as Error).message; knopf.disabled = false; }
+  });
+</script>

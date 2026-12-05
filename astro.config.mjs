@@ -15,7 +15,7 @@ const ohneFragen = () => (tree) => {
 // https://astro.build/config
 export default defineConfig({
   site: 'https://kestrelpress.org',
-  integrations: [sitemap({ filter: (seite) => !seite.includes('/merkliste') && !seite.includes('/serien/') })],
+  integrations: [sitemap({ filter: (seite) => !/\/(merkliste|serien|konto|admin|wuensche)\//.test(seite) })],
   markdown: { remarkPlugins: [ohneFragen] },
   // node_modules ist eine Verknüpfung auf node_modules.nosync (iCloud synchronisiert den Ordner nicht).
   vite: { resolve: { preserveSymlinks: true } },

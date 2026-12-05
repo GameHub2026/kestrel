@@ -42,9 +42,18 @@ Jeder `git push` auf `main` baut die Seite bei Cloudflare Pages neu. Öffentlich
 
 Bekommt das Projekt eine andere Adresse als `kestrel-2tf.pages.dev` (Name vergeben), in `astro.config.mjs` den Wert `site` anpassen.
 
+## Konten (nur mit Einladung)
+
+Anmelden mit Mail und Passwort oder mit Google unter `/konto/`. Jedes Konto hat eigene Merkliste, „Ich folge“ (ohne Trakt), Kalender-Abo und Plex-Wünsche (`/wuensche/`). Der Admin (Kevin) lädt unter `/admin/` ein, sperrt, löscht und erzeugt Links zum Passwort-Setzen; er sieht alle Plex-Wünsche und setzt ihren Stand.
+
+- Einmalig nach dem ersten Deploy: `/konto/einrichten/` mit dem alten Merkliste-Schlüssel (`MERK_TOKEN`) öffnen. Das Admin-Konto übernimmt Kevins bisherige Daten (`liste`, `serien` im KV); andere Konten liegen unter `liste:<id>`, `serien:<id>`.
+- Server-Code: `server/konto.js`, `functions/api/konto/`, `functions/api/admin/`, `functions/api/wuensche/`. Sitzung im Keks `kp_sitzung` (HttpOnly), `kp_da` ist nur der Hinweis für die Leiste.
+- Google: `GOOGLE_CLIENT_ID` und `GOOGLE_CLIENT_SECRET` als Pages-Secrets (`tools/secrets-setzen.sh`). Ohne sie bleibt der Google-Knopf aus.
+- `MERK_TOKEN` im Kopf `x-merk-token` gilt weiter als Admin (GitHub-Lauf), die alte Kalender-Adresse damit auch.
+
 ## Merkliste (privat)
 
-`kestrel-2tf.pages.dev/merkliste/` ist privat (nicht verlinkt, nicht in Suchmaschinen, nur mit Zugangsschlüssel). Suchen, merken, Termine verfolgen; Termine kommen von IGDB (Spiele) und TMDB (Filme, Serien) und werden alle 12 Stunden beim Abruf erneuert. Der Kalender lässt sich in Apple Kalender abonnieren.
+`kestrelpress.org/merkliste/` ist privat (nicht in Suchmaschinen, nur mit Konto). Suchen, merken, Termine verfolgen; Termine kommen von IGDB (Spiele) und TMDB (Filme, Serien) und werden alle 12 Stunden beim Abruf erneuert. Der Kalender lässt sich in Apple Kalender abonnieren.
 
 - Daten: Cloudflare-KV `MERK` (siehe `wrangler.toml`), Server-Code in `server/merk.js` und `functions/`.
 - Schlüssel: stehen in `api-keys.txt` der Spiele-Bibliothek und werden mit `tools/secrets-setzen.sh` ins Pages-Projekt übertragen (danach einmal neu deployen).

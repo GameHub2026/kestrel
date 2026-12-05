@@ -1,0 +1,125 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ic } from '../../icons';
+import '../../styles/konto.css';
+---
+<Base title="Verwaltung" privat description="Einladungen und Konten von Kestrel Press.">
+<div class="kto">
+  <header class="page-head wrap">
+    <div class="kopf-schild">
+      <h1>Verwaltung</h1>
+      <p>Wer bei Kestrel Press ein Konto hat und wer eingeladen ist.</p>
+    </div>
+  </header>
+  <p class="wrap kto-meldung fehler-m" id="kein-admin" hidden><span>Diese Seite ist nur für den Admin. <a href="/konto/">Zum Konto</a></span></p>
+
+  <div id="app" hidden>
+    <section class="wrap" aria-labelledby="einladen-h">
+      <h2 id="einladen-h" class="abschnitt">Einladen</h2>
+      <div class="karte-k">
+        <form id="f-einladen">
+          <label>Mail (freiwillig: dann gilt die Einladung nur für diese Adresse)<input type="email" name="email" autocomplete="off" /></label>
+          <label>Für wen? (nur für dich, zum Wiederfinden)<input type="text" name="notiz" maxlength="80" placeholder="z. B. Jonas" /></label>
+          <p class="fehler" aria-live="polite"></p>
+          <button type="submit"><Fragment set:html={ic('plus')} /><span>Einladung erstellen</span></button>
+        </form>
+        <div id="neu-link" hidden></div>
+      </div>
+      <p class="leise-text">Eine Einladung gilt 30 Tage und nur für ein Konto. Schick den Link per Nachricht oder Mail.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="offen-h">
+      <h2 id="offen-h" class="abschnitt">Offene Einladungen</h2>
+      <ul class="zeilen" id="einladungen"></ul>
+      <p class="leise-text" id="keine-einladungen" hidden>Keine offenen Einladungen.</p>
+    </section>
+
+    <section class="wrap" aria-labelledby="konten-h">
+      <h2 id="konten-h" class="abschnitt">Konten</h2>
+      <ul class="zeilen" id="konten"></ul>
+      <div id="reset-link" hidden></div>
+    </section>
+  </div>
+</div>
+</Base>
+
+<script>
+  import { api, istAdmin, anmeldenLink, KeinZugang, datumKurz, type Konto } from '../../konto';
+  import { mitIcon } from '../../icons';
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector(s) as T;
+  type Einladung = { code: string; email?: string | null; notiz?: string | null; erstellt?: number; ablauf?: number | null };
+  const el = (t: string, c?: string, x?: string) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
+  const knopf = (text: string, klasse = 'leise', tun?: () => void) => { const b = el('button', klasse, text) as HTMLButtonElement; b.type = 'button'; if (tun) b.onclick = tun; return b; };
+  const einladeLink = (code: string) => `${location.origin}/konto/einladung/#${code}`;
+
+  // Link zum Weitergeben: kopieren, teilen (Handy) oder per Mail
+  function linkBox(ziel: HTMLElement, link: string, titel: string, mail?: string | null, text = '') {
+    ziel.hidden = false; ziel.replaceChildren();
+    const box = el('div', 'linkbox'); const code = el('code', '', link);
+    const kopieren = knopf('Kopieren', 'leise'); kopieren.onclick = async () => { try { await navigator.clipboard.writeText(link); mitIcon(kopieren, 'ok', 'Kopiert'); } catch {} };
+    box.append(code, kopieren);
+    if (navigator.share) box.append(knopf('Teilen', 'leise', () => navigator.share({ title: titel, text, url: link }).catch(() => {})));
+    const m = el('a', 'knopf leise', 'Per Mail') as HTMLAnchorElement;
+    m.href = `mailto:${mail || ''}?subject=${encodeURIComponent(titel)}&body=${encodeURIComponent(`${text}\n\n${link}`)}`;
+    box.append(m);
+    ziel.append(box);
+  }
+
+  async function laden() {
+    const d = await api<{ konten: Konto[]; einladungen: Einladung[] }>('/api/admin');
+    const ul = $('#einladungen'); ul.replaceChildren();
+    $('#keine-einladungen').hidden = d.einladungen.length > 0;
+    for (const e of d.einladungen) {
+      const li = el('li'); const wer = el('div', 'wer');
+      wer.append(el('strong', '', e.notiz || e.email || 'Einladung'));
+      wer.append(el('small', '', [e.email && e.notiz ? e.email : '', `erstellt ${datumKurz(e.erstellt || null)}`, e.ablauf ? `gilt bis ${datumKurz(e.ablauf)}` : ''].filter(Boolean).join(' · ')));
+      const tun = el('div', 'tun');
+      tun.append(
+        knopf('Link', 'leise', () => { linkBox($('#neu-link'), einladeLink(e.code), 'Einladung zu Kestrel Press', e.email, 'Hier ist deine Einladung zu Kestrel Press:'); $('#f-einladen').scrollIntoView({ behavior: 'smooth', block: 'center' }); }),
+        knopf('Zurückziehen', 'leise', async () => { if (!confirm('Einladung zurückziehen? Der Link funktioniert dann nicht mehr.')) return; await api(`/api/admin/einladung?code=${e.code}`, { method: 'DELETE' }); laden(); }),
+      );
+      li.append(wer, tun); ul.append(li);
+    }
+    const kl = $('#konten'); kl.replaceChildren();
+    for (const k of d.konten) {
+      const li = el('li'); const wer = el('div', 'wer');
+      const kopf = el('strong', '', k.name); wer.append(kopf);
+      if (k.rolle === 'admin') { const m = el('span', 'marke-k blau', 'Admin'); m.style.marginLeft = '8px'; wer.append(m); }
+      if (k.gesperrt) { const m = el('span', 'marke-k', 'Gesperrt'); m.style.marginLeft = '8px'; wer.append(m); }
+      wer.append(el('small', '', [k.email, k.google ? 'Google' : '', k.passwort ? 'Passwort' : '', `seit ${datumKurz(k.erstellt)}`, `zuletzt ${datumKurz(k.zuletzt)}`].filter(Boolean).join(' · ')));
+      const tun = el('div', 'tun');
+      tun.append(knopf('Passwort-Link', 'leise', async () => {
+        const r = await api<{ code: string }>('/api/admin/konto', { method: 'POST', body: JSON.stringify({ id: k.id }) });
+        linkBox($('#reset-link'), `${location.origin}/konto/passwort/#${r.code}`, 'Neues Passwort für Kestrel Press', k.email, 'Mit diesem Link setzt du ein neues Passwort (2 Tage gültig):');
+        $('#reset-link').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }));
+      if (k.rolle !== 'admin') {
+        tun.append(
+          knopf(k.gesperrt ? 'Entsperren' : 'Sperren', 'leise', async () => { await api('/api/admin/konto', { method: 'PATCH', body: JSON.stringify({ id: k.id, gesperrt: !k.gesperrt }) }); laden(); }),
+          knopf('Löschen', 'gefahr', async () => { if (!confirm(`Konto von ${k.name} mit allen Listen und Wünschen endgültig löschen?`)) return; await api(`/api/admin/konto?id=${k.id}`, { method: 'DELETE' }); laden(); }),
+        );
+      }
+      li.append(wer, tun); kl.append(li);
+    }
+  }
+
+  const f = $<HTMLFormElement>('#f-einladen');
+  f.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const b = f.querySelector<HTMLButtonElement>('button[type=submit]')!; const fehler = f.querySelector('.fehler')!;
+    b.disabled = true; fehler.textContent = '';
+    try {
+      const d = Object.fromEntries(new FormData(f)) as Record<string, string>;
+      const e = await api<Einladung>('/api/admin/einladung', { method: 'POST', body: JSON.stringify(d) });
+      linkBox($('#neu-link'), einladeLink(e.code), 'Einladung zu Kestrel Press', e.email, 'Hier ist deine Einladung zu Kestrel Press:');
+      f.reset(); laden();
+    } catch (err) { fehler.textContent = (err as Error).message; }
+    b.disabled = false;
+  });
+
+  (async () => {
+    if (!istAdmin()) { $('#kein-admin').hidden = false; return; }
+    try { await laden(); $('#app').hidden = false; }
+    catch (err) { if (err instanceof KeinZugang) location.replace(anmeldenLink()); else { $('#kein-admin').hidden = false; } }
+  })();
+</script>

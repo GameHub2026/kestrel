@@ -13,12 +13,8 @@ import { ic } from '../../icons';
   </header>
 
   <section class="wrap zugang" id="zugang" hidden>
-    <p>Für diese Seite brauchst du deinen Zugangsschlüssel.</p>
-    <form id="zugang-form">
-      <label class="visually-hidden" for="zugang-feld">Zugangsschlüssel</label>
-      <input id="zugang-feld" type="password" autocomplete="current-password" placeholder="Zugangsschlüssel" required />
-      <button type="submit"><Fragment set:html={ic('schluessel')} /><span>Öffnen</span></button>
-    </form>
+    <p>Die Merkliste gehört zu deinem Konto.</p>
+    <a class="knopf" href="/konto/?weiter=/merkliste/"><Fragment set:html={ic('person')} /><span>Anmelden</span></a>
   </section>
 
   <div id="app" hidden>
@@ -68,7 +64,7 @@ import { ic } from '../../icons';
 
 <script>
   import { ic, mitIcon } from '../../icons';
-  const SPEICHER = 'kestrel-merk-token';
+  import { angemeldet, istAdmin, api as kontoApi, KeinZugang } from '../../konto';
   const $ = (s: string) => document.querySelector(s) as HTMLElement;
   const PLATZ = { alle: 'Spiel, Film oder Serie suchen …', spiel: 'Spiel suchen …', film: 'Film suchen …', serie: 'Serie suchen …' } as Record<string, string>;
   const MEDIUM: Record<string, string> = { spiel: 'Spiel', film: 'Film', serie: 'Serie' };
@@ -78,13 +74,9 @@ import { ic } from '../../icons';
   const GLOCKE = ic('glocke');
   const gross = (u?: string) => u?.replace('/w154/', '/w342/').replace('t_cover_small', 't_cover_big');
 
-  // Schlüssel aus #t=… übernehmen (Link einmal pro Gerät öffnen), danach aus dem Speicher.
-  let token = '';
-  try {
-    const h = new URLSearchParams(location.hash.slice(1)).get('t');
-    if (h) { localStorage.setItem(SPEICHER, h); history.replaceState(null, '', location.pathname); }
-    token = localStorage.getItem(SPEICHER) || '';
-  } catch {}
+  // Zugang über das Konto (Keks). Der alte Zugangsschlüssel im Browser wird nicht mehr gebraucht.
+  try { localStorage.removeItem('kestrel-merk-token'); } catch {}
+  let kalenderPfad = '';
 
   let medium = 'alle';
   let liste: Eintrag[] = [];
@@ -93,20 +85,11 @@ import { ic } from '../../icons';
   try { ansicht = localStorage.getItem('kestrel-merk-ansicht') === 'kacheln' ? 'kacheln' : 'liste'; } catch {}
 
   async function api(pfad: string, opt: RequestInit = {}) {
-    const r = await fetch(pfad, { ...opt, headers: { 'x-merk-token': token, 'content-type': 'application/json', ...(opt.headers || {}) } });
-    if (r.status === 401) { zeigeZugang(); throw new Error('Kein Zugang'); }
-    const d = await r.json();
-    if (!r.ok) throw new Error(d.fehler || 'Fehler');
-    return d;
+    try { return await kontoApi(pfad, opt); }
+    catch (e) { if (e instanceof KeinZugang) zeigeZugang(); throw e; }
   }
 
   function zeigeZugang() { $('#app').hidden = true; $('#zugang').hidden = false; }
-  $('#zugang-form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    token = ($('#zugang-feld') as HTMLInputElement).value.trim();
-    try { localStorage.setItem(SPEICHER, token); } catch {}
-    start();
-  });
 
   const datumDe = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', year: 'numeric' });
   const heute = new Date().toISOString().slice(0, 10);
@@ -151,6 +134,7 @@ import { ic } from '../../icons';
     const lab2 = el('label', 'schalter'); const cb2 = document.createElement('input'); cb2.type = 'checkbox'; cb2.checked = e.oeffentlich === true;
     cb2.addEventListener('change', async () => { liste = await api('/api/merk', { method: 'PATCH', body: JSON.stringify({ id: e.id, oeffentlich: cb2.checked }) }); });
     lab2.append(cb2, el('span', '', 'Öffentlich'));
+    lab2.hidden = !istAdmin(); // „Öffentlich“ (unter Demnächst zeigen) gibt es nur für Kevins Liste
     const weg = mitIcon(el('button', 'weg') as HTMLButtonElement, 'minus', 'Entfernen'); weg.type = 'button';
     weg.addEventListener('click', async () => { if (!confirm(`„${e.titel}" von der Merkliste nehmen?`)) return; liste = await api(`/api/merk?id=${encodeURIComponent(e.id)}`, { method: 'DELETE' }); nachher(); zeigeListe(); });
     rechts.append(auge, lab, lab2, weg);
@@ -344,14 +328,18 @@ import { ic } from '../../icons';
     zeigeListe(); suche();
   }));
 
-  function kalenderAdresse() { return `${location.host}/kalender/${token}.ics`; }
+  function kalenderAdresse() { return `${location.host}${kalenderPfad}`; }
   $('#abo-kopieren').addEventListener('click', async () => {
     try { await navigator.clipboard.writeText(`https://${kalenderAdresse()}`); mitIcon($('#abo-kopieren'), 'ok', 'Kopiert'); } catch {}
   });
 
   async function start() {
-    if (!token) return zeigeZugang();
-    try { liste = await api('/api/merk'); } catch { return; }
+    if (!angemeldet()) return zeigeZugang();
+    try {
+      const [l, ich] = await Promise.all([api('/api/merk'), api('/api/konto')]);
+      liste = l; kalenderPfad = ich.konto?.kalender || '';
+    } catch { return; }
+    if (!istAdmin()) $('.kopf-fakt').textContent = 'Glocke: Neues unter „Ich folge“';
     $('#zugang').hidden = true; $('#app').hidden = false;
     ($('#abo-link') as HTMLAnchorElement).href = `webcal://${kalenderAdresse()}`;
     zeigeListe();

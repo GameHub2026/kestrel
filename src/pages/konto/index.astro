@@ -1,0 +1,227 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ic } from '../../icons';
+import { GOOGLE_G } from '../../konto';
+import '../../styles/konto.css';
+---
+<Base title="Konto" privat description="Bei Kestrel Press anmelden und das eigene Konto verwalten.">
+<div class="kto">
+  <header class="page-head wrap">
+    <div class="kopf-schild">
+      <h1 id="titel">Konto</h1>
+      <p id="unter">Merkliste, „Ich folge“ und Plex-Wünsche an einem Ort.</p>
+    </div>
+  </header>
+  <p class="wrap kto-meldung" id="meldung" role="status" hidden><span></span></p>
+
+  <!-- Nicht angemeldet -->
+  <section class="wrap" id="anmelden" hidden aria-labelledby="anmelden-h">
+    <div class="karte-k">
+      <h2 id="anmelden-h">Mit deinem Konto</h2>
+      <div id="google-block" hidden>
+        <a class="knopf google" id="google" href="/api/konto/google/start"><Fragment set:html={GOOGLE_G} /><span>Mit Google anmelden</span></a>
+        <p class="oder">oder mit Mail</p>
+      </div>
+      <form id="f-anmelden">
+        <label>Mail<input type="email" name="email" autocomplete="email" required /></label>
+        <label>Passwort<input type="password" name="passwort" autocomplete="current-password" required /></label>
+        <p class="fehler" aria-live="polite"></p>
+        <button type="submit">Anmelden</button>
+      </form>
+    </div>
+    <p class="leise-text">Konten gibt es nur mit Einladung von Kevin. Passwort vergessen? Sag Kevin Bescheid, er schickt dir einen Link, mit dem du ein neues setzt.</p>
+    <p class="leise-text" id="einrichten" hidden>Es gibt noch kein Admin-Konto. <a href="/konto/einrichten/">Admin-Konto einrichten</a></p>
+  </section>
+
+  <!-- Angemeldet -->
+  <div id="profil" hidden>
+    <section class="wrap" aria-label="Schnellzugriff">
+      <ul class="schnell">
+        <li><a href="/merkliste/"><Fragment set:html={ic('merken')} /><strong>Merkliste</strong><span>Was du spielen und schauen willst</span></a></li>
+        <li><a href="/serien/"><Fragment set:html={ic('glocke')} /><strong>Ich folge</strong><span>Neue Staffeln, Termine, Trailer</span></a></li>
+        <li><a href="/wuensche/"><Fragment set:html={ic('wunsch')} /><strong>Plex-Wünsche</strong><span id="wunsch-unter">Was auf Kevins Plex soll</span></a></li>
+        <li id="admin-kachel" hidden><a href="/admin/"><Fragment set:html={ic('admin')} /><strong>Verwaltung</strong><span>Einladungen und Konten</span></a></li>
+      </ul>
+    </section>
+
+    <section class="wrap" aria-labelledby="profil-h">
+      <h2 id="profil-h" class="abschnitt">Profil</h2>
+      <div class="karte-k">
+        <form id="f-profil">
+          <label>Name<input type="text" name="name" autocomplete="name" maxlength="60" required /></label>
+          <label>Mail<input type="email" name="email" autocomplete="email" required /></label>
+          <label id="profil-pw" hidden>Dein Passwort (nötig, um die Mail zu ändern)<input type="password" name="passwortAlt" autocomplete="current-password" /></label>
+          <p class="fehler" aria-live="polite"></p>
+          <button type="submit">Speichern</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="anmeldung-h">
+      <h2 id="anmeldung-h" class="abschnitt">Anmeldung</h2>
+      <div class="karte-k">
+        <h2 id="pw-h">Passwort ändern</h2>
+        <form id="f-passwort">
+          <label id="pw-alt">Bisheriges Passwort<input type="password" name="passwortAlt" autocomplete="current-password" /></label>
+          <label>Neues Passwort (mindestens 10 Zeichen)<input type="password" name="passwortNeu" autocomplete="new-password" minlength="10" required /></label>
+          <p class="fehler" aria-live="polite"></p>
+          <button type="submit">Passwort speichern</button>
+        </form>
+      </div>
+      <div class="karte-k" id="google-karte" hidden>
+        <h2>Google</h2>
+        <p class="zeile-k" id="google-stand"></p>
+        <p class="fehler" id="google-fehler" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="kal-h">
+      <h2 id="kal-h" class="abschnitt">Kalender</h2>
+      <div class="karte-k">
+        <p class="leise-text" style="margin-top:0">Termine aus Merkliste und „Ich folge“ als Abo für Apple Kalender, Google Kalender oder Outlook. Die Adresse ist dein privater Schlüssel, gib sie nicht weiter.</p>
+        <p class="zeile-k" style="margin-top:16px">
+          <a class="knopf" id="abo" href="#"><Fragment set:html={ic('kalenderPlus')} /><span>Abonnieren</span></a>
+          <button type="button" class="leise" id="abo-kopieren"><Fragment set:html={ic('kopieren')} /><span>Adresse kopieren</span></button>
+        </p>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="daten-h">
+      <h2 id="daten-h" class="abschnitt">Deine Daten</h2>
+      <div class="karte-k">
+        <p class="zeile-k" style="margin:0">
+          <a class="knopf leise" href="/api/konto/daten" download><Fragment set:html={ic('laden')} /><span>Alles herunterladen</span></a>
+          <button type="button" class="leise" id="abmelden"><Fragment set:html={ic('abmelden')} /><span>Abmelden</span></button>
+        </p>
+        <p class="leise-text" id="seit"></p>
+      </div>
+      <div class="karte-k" id="loeschen-karte" hidden>
+        <h2>Konto löschen</h2>
+        <p class="leise-text" style="margin-top:0">Löscht dein Konto mit Merkliste, „Ich folge“ und Plex-Wünschen. Das lässt sich nicht rückgängig machen.</p>
+        <form id="f-loeschen" style="margin-top:16px">
+          <label>Tippe LÖSCHEN<input type="text" name="bestaetigung" autocomplete="off" required /></label>
+          <label id="loeschen-pw">Dein Passwort<input type="password" name="passwort" autocomplete="current-password" /></label>
+          <p class="fehler" aria-live="polite"></p>
+          <button type="submit" class="gefahr"><Fragment set:html={ic('loeschen')} /><span>Konto endgültig löschen</span></button>
+        </form>
+      </div>
+    </section>
+  </div>
+</div>
+</Base>
+
+<script>
+  import { api, leisteNeu, datumKurz, FEHLER, GOOGLE_G, type Konto } from '../../konto';
+  import { mitIcon } from '../../icons';
+  const $ = <T extends HTMLElement = HTMLElement>(s: string) => document.querySelector(s) as T;
+  const q = new URLSearchParams(location.search);
+  const weiter = (() => { const w = q.get('weiter') || ''; return /^\/(?!\/)/.test(w) ? w : ''; })();
+
+  function meldung(text: string, fehler = false) {
+    const m = $('#meldung'); m.hidden = false; m.classList.toggle('fehler-m', fehler); m.querySelector('span')!.textContent = text;
+  }
+  if (q.get('fehler')) meldung(FEHLER[q.get('fehler')!] || 'Das hat nicht geklappt.', true);
+  if (q.has('willkommen')) meldung('Willkommen bei Kestrel Press. Dein Konto ist fertig.');
+  if (q.has('fehler') || q.has('willkommen')) history.replaceState(null, '', location.pathname + (weiter ? `?weiter=${encodeURIComponent(weiter)}` : ''));
+
+  // Formular abschicken: Daten als Objekt, Fehler unter dem Formular, Knopf solange gesperrt
+  function formular(f: HTMLFormElement, tun: (d: Record<string, string>) => Promise<void>) {
+    f.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const knopf = f.querySelector<HTMLButtonElement>('button[type=submit]')!; const fehler = f.querySelector('.fehler')!;
+      fehler.textContent = ''; fehler.classList.remove('gut'); knopf.disabled = true;
+      try { await tun(Object.fromEntries(new FormData(f)) as Record<string, string>); }
+      catch (err) { fehler.textContent = (err as Error).message; }
+      finally { knopf.disabled = false; }
+    });
+  }
+  const gut = (f: HTMLFormElement, text: string) => { const p = f.querySelector('.fehler')!; p.textContent = text; p.classList.add('gut'); };
+
+  let ich: Konto | null = null;
+
+  async function start() {
+    const d = await api<{ konto: Konto | null; google: boolean; eingerichtet: boolean }>('/api/konto');
+    ich = d.konto;
+    if (!ich) {
+      $('#anmelden').hidden = false; $('#profil').hidden = true;
+      $('#titel').textContent = 'Anmelden';
+      $('#google-block').hidden = !d.google;
+      if (weiter) $<HTMLAnchorElement>('#google').href = `/api/konto/google/start?weiter=${encodeURIComponent(weiter)}`;
+      $('#einrichten').hidden = d.eingerichtet;
+      return;
+    }
+    if (weiter) { location.replace(weiter); return; }
+    $('#anmelden').hidden = true; $('#profil').hidden = false;
+    $('#titel').textContent = `Hallo, ${ich.name}`;
+    $('#unter').textContent = ich.rolle === 'admin' ? 'Du bist der Admin von Kestrel Press.' : 'Merkliste, „Ich folge“ und Plex-Wünsche an einem Ort.';
+    $('#admin-kachel').hidden = ich.rolle !== 'admin';
+    if (ich.rolle === 'admin') $('#wunsch-unter').textContent = 'Alle Wünsche deiner Gäste';
+    const fp = $<HTMLFormElement>('#f-profil');
+    (fp.elements.namedItem('name') as HTMLInputElement).value = ich.name;
+    (fp.elements.namedItem('email') as HTMLInputElement).value = ich.email;
+    $('#profil-pw').hidden = true;
+    $('#pw-h').textContent = ich.passwort ? 'Passwort ändern' : 'Passwort anlegen';
+    $('#pw-alt').hidden = !ich.passwort;
+    $('#loeschen-karte').hidden = ich.rolle === 'admin';
+    $('#loeschen-pw').hidden = !ich.passwort;
+    $('#seit').textContent = `Konto seit ${datumKurz(ich.erstellt)}.`;
+    const abo = `${location.host}${ich.kalender}`;
+    $<HTMLAnchorElement>('#abo').href = `webcal://${abo}`;
+    $('#abo-kopieren').onclick = async () => { try { await navigator.clipboard.writeText(`https://${abo}`); mitIcon($('#abo-kopieren'), 'ok', 'Kopiert'); } catch {} };
+    zeigeGoogle(d.google);
+  }
+
+  function zeigeGoogle(an: boolean) {
+    if (!ich) return;
+    $('#google-karte').hidden = !an && !ich.google;
+    const p = $('#google-stand'); p.replaceChildren();
+    if (ich.google) {
+      const m = document.createElement('span'); m.className = 'marke-k blau'; m.innerHTML = `${GOOGLE_G}`; m.append('Verbunden'); m.querySelector('svg')!.setAttribute('style', 'width:14px;height:14px');
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'leise'; b.textContent = 'Trennen';
+      b.onclick = async () => {
+        try { const r = await api<{ konto: Konto }>('/api/konto/google/trennen', { method: 'POST' }); ich = r.konto; zeigeGoogle(an); }
+        catch (err) { $('#google-fehler').textContent = (err as Error).message; }
+      };
+      p.append(m, b);
+    } else {
+      const a = document.createElement('a'); a.className = 'knopf google'; a.style.width = 'auto'; a.href = '/api/konto/google/start?verbinden=1';
+      a.innerHTML = GOOGLE_G; a.append('Mit Google verbinden');
+      p.append(a);
+    }
+  }
+
+  formular($('#f-anmelden'), async (d) => {
+    await api('/api/konto/anmelden', { method: 'POST', body: JSON.stringify(d) });
+    leisteNeu();
+    location.replace(weiter || '/konto/');
+  });
+
+  // Mail geändert: dann wird das Passwort gebraucht
+  $<HTMLFormElement>('#f-profil').elements.namedItem('email')!.addEventListener('input', (e) => {
+    $('#profil-pw').hidden = !ich?.passwort || (e.target as HTMLInputElement).value.trim().toLowerCase() === ich.email;
+  });
+  formular($('#f-profil'), async (d) => {
+    const body: Record<string, string> = { name: d.name };
+    if (d.email.trim().toLowerCase() !== ich!.email) { body.email = d.email; body.passwortAlt = d.passwortAlt || ''; }
+    const r = await api<{ konto: Konto }>('/api/konto', { method: 'PATCH', body: JSON.stringify(body) });
+    ich = r.konto; $('#titel').textContent = `Hallo, ${ich.name}`; $('#profil-pw').hidden = true;
+    gut($('#f-profil'), 'Gespeichert.');
+  });
+  formular($('#f-passwort'), async (d) => {
+    const r = await api<{ konto: Konto }>('/api/konto', { method: 'PATCH', body: JSON.stringify({ passwortAlt: d.passwortAlt || '', passwortNeu: d.passwortNeu }) });
+    ich = r.konto; $<HTMLFormElement>('#f-passwort').reset();
+    $('#pw-h').textContent = 'Passwort ändern'; $('#pw-alt').hidden = false; $('#loeschen-pw').hidden = false;
+    gut($('#f-passwort'), 'Neues Passwort gespeichert.');
+  });
+  formular($('#f-loeschen'), async (d) => {
+    if (!confirm('Konto wirklich endgültig löschen?')) return;
+    await api('/api/konto', { method: 'DELETE', body: JSON.stringify(d) });
+    leisteNeu(); location.replace('/');
+  });
+  $('#abmelden').addEventListener('click', async () => {
+    try { await api('/api/konto/abmelden', { method: 'POST' }); } catch {}
+    leisteNeu(); location.replace('/konto/');
+  });
+
+  start().catch((err) => meldung(`Die Seite konnte dein Konto nicht laden: ${(err as Error).message}`, true));
+</script>

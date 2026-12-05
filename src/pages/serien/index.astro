@@ -7,7 +7,7 @@ import { ic } from '../../icons';
   <header class="page-head wrap">
     <div class="kopf-schild">
       <h1>Ich folge</h1>
-      <p>Alles aus Plex und alles mit Glocke, täglich auf Neues geprüft.</p>
+      <p id="ser-unter">Alles aus Plex und alles mit Glocke, täglich auf Neues geprüft.</p>
       <p class="kopf-fakt mono">Neue Staffeln und Teile · Termine · Ableger · Trailer · News</p>
     </div>
     <div class="ansicht kopf-rechts" id="ansicht" role="group" aria-label="Ansicht" hidden>
@@ -17,12 +17,8 @@ import { ic } from '../../icons';
   </header>
 
   <section class="wrap zugang" id="zugang" hidden>
-    <p>Für diese Seite brauchst du deinen Zugangsschlüssel.</p>
-    <form id="zugang-form">
-      <label class="visually-hidden" for="zugang-feld">Zugangsschlüssel</label>
-      <input id="zugang-feld" type="password" autocomplete="current-password" placeholder="Zugangsschlüssel" required />
-      <button type="submit"><Fragment set:html={ic('schluessel')} /><span>Öffnen</span></button>
-    </form>
+    <p>„Ich folge“ gehört zu deinem Konto.</p>
+    <a class="knopf" href="/konto/?weiter=/serien/"><Fragment set:html={ic('person')} /><span>Anmelden</span></a>
   </section>
 
   <div id="app" hidden>
@@ -78,30 +74,19 @@ import { ic } from '../../icons';
 
 <script>
   import { ic, mitIcon } from '../../icons';
-  const SPEICHER = 'kestrel-merk-token';
+  import { angemeldet, istAdmin, api as kontoApi, KeinZugang } from '../../konto';
   const $ = (s: string) => document.querySelector(s) as HTMLElement;
   type Punkt = { art: 'staffel' | 'status' | 'trailer' | 'news' | 'ableger'; titel: string; link?: string; quelle?: string; auch?: string[]; datum: string; termin?: string; neu: boolean };
   type Serie = { id: string; medium?: string; reihe?: string; titel: string; bild?: string; status?: string; quelle: 'trakt' | 'hand'; aus?: boolean; ausGrund?: string | null; anbieter?: string[]; naechste?: { staffel?: number; text?: string; datum: string | null } | null; naechsteFolge?: { datum: string; text: string } | null; punkte: Punkt[]; geprueft?: number };
   type Daten = { stand: number; gesehen: number; serien: Serie[] };
 
-  let token = '';
-  try { token = localStorage.getItem(SPEICHER) || ''; } catch {}
   let daten: Daten = { stand: 0, gesehen: 0, serien: [] };
 
   async function api(pfad: string, opt: RequestInit = {}) {
-    const r = await fetch(pfad, { ...opt, headers: { 'x-merk-token': token, 'content-type': 'application/json' } });
-    if (r.status === 401) { zeigeZugang(); throw new Error('Kein Zugang'); }
-    const d = await r.json();
-    if (!r.ok) throw new Error(d.fehler || 'Fehler');
-    return d;
+    try { return await kontoApi(pfad, opt); }
+    catch (e) { if (e instanceof KeinZugang) zeigeZugang(); throw e; }
   }
   function zeigeZugang() { $('#app').hidden = true; $('#ansicht').hidden = true; $('#zugang').hidden = false; }
-  $('#zugang-form').addEventListener('submit', (e) => {
-    e.preventDefault();
-    token = ($('#zugang-feld') as HTMLInputElement).value.trim();
-    try { localStorage.setItem(SPEICHER, token); } catch {}
-    start();
-  });
 
   const el = (t: string, c?: string, x?: string) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
   const datumDe = (d: string) => new Date(d + 'T12:00:00').toLocaleDateString('de-DE', { weekday: 'short', day: '2-digit', month: '2-digit', year: 'numeric' });
@@ -318,7 +303,9 @@ import { ic } from '../../icons';
 
   async function laden() { daten = await api('/api/serien'); zeige(); }
   async function start() {
-    if (!token) return zeigeZugang();
+    if (!angemeldet()) return zeigeZugang();
+    // Trakt (alles aus Plex) und der tägliche Morgenlauf gibt es nur für Kevins Konto
+    if (!istAdmin()) $('#ser-unter').textContent = 'Alles mit Glocke, beim Öffnen auf Neues geprüft.';
     try { await laden(); } catch { return; }
     $('#zugang').hidden = true; $('#app').hidden = false; $('#ansicht').hidden = false;
     pruefeAutomatisch();
