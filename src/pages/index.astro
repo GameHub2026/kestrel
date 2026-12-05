@@ -11,9 +11,9 @@ const texte = await alleTexte();
 const [neuester, ...rest] = texte;
 const weitere = rest.slice(0, 6);
 const saetze = [
-  'Alles, was ich spiele und schaue, bekommt hier eine Zahl.',
-  'Eine 8 ist bei Spielen dieselbe 8 wie bei Filmen und Serien.',
-  'Sehe ich es später anders, kommt ein Nachtrag dazu. Die alte Zahl bleibt stehen.',
+  'Gute Geschichten laufen weiter, auch wenn der Bildschirm längst aus ist.',
+  'Hier erzähle ich von Spielen, Filmen und Serien: was mich packt, was mich nervt und was hängen bleibt.',
+  'Lies rein, bevor du deinen nächsten Abend verplanst. Oder danach, um zu sehen, ob wir uns einig sind.',
 ];
 
 // Je Medium: Anzahl der Texte und durchschnittliche Wertung (auf ganze Zahlen gerundet).
@@ -75,7 +75,7 @@ const karten: Karte[] = [
   <section class="manifest" aria-label="Über Kestrel">
     <div class="wrap manifest-innen">
       {saetze.map((s) => <p data-aufleuchten>{s}</p>)}
-      <a class="mehr" href="/wie-ich-werte/">So werte ich</a>
+      <a class="mehr" href="/texte/">Texte lesen</a>
     </div>
   </section>
 
