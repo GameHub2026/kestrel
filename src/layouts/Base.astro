@@ -10,7 +10,7 @@ interface Props {
   description?: string;
   privat?: boolean; // nicht in Suchmaschinen
 }
-const { title, privat = false, description = 'Spiele, Filme und Serien, ehrlich bewertet auf einer Skala von 1 bis 10. Dazu kostenlose Guides und Karten zum Abhaken.' } = Astro.props;
+const { title, privat = false, description = 'Spiele, Filme und Serien, die hängen bleiben. Dazu kostenlose Guides und Karten zum Abhaken.' } = Astro.props;
 const fullTitle = title ? `${title} · Kestrel Press` : 'Kestrel Press · On point.';
 const path = Astro.url.pathname;
 const canonical = new URL(path, Astro.site);
